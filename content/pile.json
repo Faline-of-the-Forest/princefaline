@@ -212,10 +212,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/410316/brindlewood-bay-kickstarter-edition"
       },
       "read": false
+    },
+    {
+      "id": "htk1h6w7uazd",
+      "added": 1796246589721,
+      "title": "Warhammer Fantasy Roleplay: Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Warhammer Fantasy Roleplay",
+      "edition": "4e",
+      "link": "https://www.drivethrurpg.com/en/product/248284/warhammer-fantasy-roleplay-core-rulebook",
+      "desc": "Warhammer Fantasy Roleplay takes you back to the Old World. Get the gang together, create your (anti)heroes, and set off to face vile corruption, scheming plotters, and terrifying creatures intent on destruction.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/54/248284.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/248284/warhammer-fantasy-roleplay-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Warhammer Fantasy Roleplay: Core Rulebook</b>",
+      "at": 1796246589721
+    },
     {
       "t": "Added <b>Brindlewood Bay</b>",
       "at": 1796246547601
