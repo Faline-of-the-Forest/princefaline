@@ -716,10 +716,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/243966/modern-age-basic-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "zpp6bgw759j0",
+      "added": 1796248780668,
+      "title": "Memento Mori",
+      "type": "Core Rulebook",
+      "system": "Memento Mori",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/475720/memento-mori",
+      "desc": "Memento Mori is a role-playing game in which Players come together to recreate the adventures of a group of Drifters. Drifters are people sick with the plague who, despite their condition and the terrible reality of 14th century Europe, are determined to fulfill their Dream.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/475720.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/475720/memento-mori"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Memento Mori</b>",
+      "at": 1796248780668
+    },
     {
       "t": "Added <b>Modern AGE Basic Rulebook</b>",
       "at": 1796248738901
