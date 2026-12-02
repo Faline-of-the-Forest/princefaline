@@ -680,10 +680,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/106783/night-s-black-agents"
       },
       "read": false
+    },
+    {
+      "id": "q948o0mo3ltn",
+      "added": 1796248703291,
+      "title": "Mutant City Blues 2nd Edition",
+      "type": "Core Rulebook",
+      "system": "GUMSHOE",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/309559/mutant-city-blues-2nd-edition",
+      "desc": "Ever since the Sudden Mutation Event, people have been able to fly. Phase through walls. Read minds. Shoot bolts of energy from their fingertips. Walk into dreams.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/309559.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/309559/mutant-city-blues-2nd-edition"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Mutant City Blues 2nd Edition</b>",
+      "at": 1796248703291
+    },
     {
       "t": "Added <b>Night&#39;s Black Agents</b>",
       "at": 1796248607066
