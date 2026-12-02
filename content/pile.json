@@ -320,10 +320,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/501425/tidal-blades-the-roleplaying-game"
       },
       "read": false
+    },
+    {
+      "id": "jj1m42p56s27",
+      "added": 1796247171727,
+      "title": "Threefold: A Modern AGE Campaign Setting",
+      "type": "Core Rulebook",
+      "system": "AGE System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/284574/threefold-a-modern-age-campaign-setting",
+      "desc": "Beyond the modern world, with its magical and technological secrets, other planes of existence beckon. Gates connect alternate Earths to mystic Otherworlds and demon-ruled Netherworlds.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/536/284574.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/284574/threefold-a-modern-age-campaign-setting"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Threefold: A Modern AGE Campaign Setting</b>",
+      "at": 1796247171727
+    },
     {
       "t": "Edited <b>Cloud Empress: Rulebook</b>",
       "at": 1796247115042
