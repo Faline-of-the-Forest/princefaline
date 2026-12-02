@@ -698,10 +698,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/309559/mutant-city-blues-2nd-edition"
       },
       "read": false
+    },
+    {
+      "id": "eovx83yi4dat",
+      "added": 1796248738901,
+      "title": "Modern AGE Basic Rulebook",
+      "type": "Core Rulebook",
+      "system": "AGE System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/243966/modern-age-basic-rulebook",
+      "desc": "The Modern AGE roleplaying game allows you to shape the setting to suit your style—whether it’s gritty action or high adventure, urban fantasy or a dystopian future.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/536/243966.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/243966/modern-age-basic-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Modern AGE Basic Rulebook</b>",
+      "at": 1796248738901
+    },
     {
       "t": "Added <b>Mutant City Blues 2nd Edition</b>",
       "at": 1796248703291
