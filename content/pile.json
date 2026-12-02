@@ -590,10 +590,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/373406/root-the-roleplaying-game"
       },
       "read": false
+    },
+    {
+      "id": "61io6hodvo30",
+      "added": 1796248332972,
+      "title": "Punk Is Dead",
+      "type": "Core Rulebook",
+      "system": "Mörk Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/499817/punk-is-dead",
+      "desc": "A TTRPG set in the Un-united Kingdom where the world is going to sh*t in a sack cart, and music is all you've got left. Just like those four brave bozos on the Titanic, you're gonna keep playing until your last amp falls into the abyss.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/23137/499817.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/499817/punk-is-dead"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Punk Is Dead</b>",
+      "at": 1796248332972
+    },
     {
       "t": "Added <b>Root: The Roleplaying Game</b>",
       "at": 1796248241038
