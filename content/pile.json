@@ -68,10 +68,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/380265/the-longest-night-a-jumpstart-for-world-of-darkness-ghost-hunters"
       },
       "read": false
+    },
+    {
+      "id": "06sj3kdoewic",
+      "added": 1796245871124,
+      "title": "Strange Adventures: Volume Two",
+      "type": "Core Rulebook",
+      "system": "Kids on Bikes",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/290354/strange-adventures-volume-two",
+      "desc": "A book of adventure hooks and story guidelines for people exploring the world of Kids on Bikes.  It features 17 brand new towns to explore and 3 Adventure prompts that can be added to your existing game!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/290354.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/290354/strange-adventures-volume-two"
+      },
+      "read": true
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Strange Adventures: Volume Two</b>",
+      "at": 1796245871124
+    },
     {
       "t": "Added <b>The Longest Night</b>",
       "at": 1796245788121
