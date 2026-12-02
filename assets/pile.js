@@ -36,7 +36,7 @@
   var loaded = false, dirty = false, saveT = 0, saving = false;
   var ui = Object.assign({
     view: "materials",
-    m: { layout: "grid", filter: "active", type: "", system: "", own: "", sort: "added", dir: -1, q: "" },
+    m: { layout: "grid", f: {}, type: "", system: "", own: "", sort: "added", dir: -1, q: "" },
     c: { layout: "grid", filter: "all", kind: "", length: "", sort: "added", dir: -1, q: "" }
   }, JSON.parse(localStorage.getItem(UIKEY) || "{}"));
   function saveUI() { try { localStorage.setItem(UIKEY, JSON.stringify(ui)); } catch (e) {} }
@@ -250,17 +250,19 @@
   function mGet(m, k) {
     return { added: m.added, title: m.title.toLowerCase(), system: (m.system || "~").toLowerCase(), type: TYPES.indexOf(m.type), status: ST.indexOf(status(m)), rev: isRev(m) ? (revOf(m).stars || 0) + 1 : 0, camps: campsFor(m.id).length }[k];
   }
+  // Four independent questions, each optional; click a chip again to drop it.
+  var hasCamp = function (m, done) { return campsFor(m.id).some(function (c) { return done === undefined || (c.status === "completed") === done; }); };
+  var FILTERS = {
+    use: { used: { label: "Used", test: function (m) { return status(m) === "used"; } }, unused: { label: "Unused", test: function (m) { return status(m) !== "used"; } } },
+    read: { read: { label: "Read", test: function (m) { return m.read || isRev(m); } }, unread: { label: "Unread", test: function (m) { return !(m.read || isRev(m)); } } },
+    asg: { unassigned: { label: "Unassigned", test: function (m) { return !hasCamp(m); } }, assigned: { label: "Assigned", test: function (m) { return hasCamp(m) && !hasCamp(m, true); } }, inuse: { label: "Used", test: function (m) { return hasCamp(m, true); } } },
+    rev: { reviewed: { label: "Reviewed", test: isRev }, notrev: { label: "Not reviewed", test: function (m) { return !isRev(m); } } }
+  };
   function vMaterials() {
     var s = ui.m, cnt = counts();
-    var list = db.materials.filter(function (m) {
-      var st = status(m);
-      if (s.filter === "active") return st !== "passed";
-      if (s.filter === "unused") return ["unread", "read", "assigned"].indexOf(st) >= 0;
-      if (s.filter === "reviewed") return isRev(m);
-      if (s.filter === "usednorev") return st === "used" && !isRev(m);
-      if (s.filter === "notrev") return st !== "passed" && !isRev(m);
-      return st === s.filter;
-    });
+    s.f = s.f || {};
+    var live = db.materials.filter(function (m) { return !m.pass; });   // passed ones have their own tab
+    var list = live.filter(function (m) { return Object.keys(s.f).every(function (g) { return !s.f[g] || FILTERS[g][s.f[g]].test(m); }); });
     if (s.type) list = list.filter(function (m) { return m.type === s.type; });
     if (s.system) list = list.filter(function (m) { return m.system === s.system; });
     if (s.own === "owned") list = list.filter(function (m) { return m.own && m.own.length; });
@@ -268,7 +270,11 @@
     if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (m) { return [m.title, m.system, m.edition].join(" ").toLowerCase().indexOf(q) >= 0; }); }
     sortBy(list, s.sort, s.dir, mGet);
     var systems = db.materials.map(function (m) { return m.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort();
-    var F = [["active", "All", db.materials.length - cnt.passed], ["unused", "Unused", cnt.unused], ["unread", "Unread", cnt.unread], ["read", "Read", cnt.read], ["assigned", "Assigned", cnt.assigned], ["used", "Used", cnt.used], ["reviewed", "Reviewed", cnt.reviewed], ["usednorev", "Used, not reviewed", cnt.usedNoRev], ["notrev", "Not reviewed", db.materials.length - cnt.passed - cnt.reviewed]];
+    var groupsHtml = Object.keys(FILTERS).map(function (g) {
+      return '<div class="pl-fgroup" data-g="' + g + '">' + Object.keys(FILTERS[g]).map(function (k) {
+        return '<button type="button" class="pl-chip ' + (s.f[g] === k ? "on" : "") + '" data-k="' + k + '">' + FILTERS[g][k].label + '<span class="c">' + live.filter(FILTERS[g][k].test).length + "</span></button>";
+      }).join("") + "</div>";
+    }).join("");
     var body;
     if (!list.length) body = '<div class="pl-empty">' + (db.materials.length ? "Nothing matches these filters." : "The pile is empty. Add the first book that caught your eye.") + "</div>";
     else if (s.layout === "grid") body = '<div class="pl-grid">' + list.map(tome).join("") + "</div>";
@@ -279,14 +285,19 @@
       }).join("") + "</tbody></table>";
     $("#pl-view").innerHTML =
       '<div class="pl-head"><h2>Materials</h2><button type="button" class="pl-btn dash" id="pl-add">+ New material</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
-      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + F.map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
+      '<div class="pl-filters" id="pl-chips">' + groupsHtml + '</div><div class="pl-controls">' +
       '<span class="grow"></span><select id="pl-tf">' + opt("", "All types", s.type) + TYPES.map(function (t) { return opt(t, t, s.type); }).join("") + "</select>" +
       '<select id="pl-sf">' + opt("", "All systems", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
       '<select id="pl-of">' + opt("", "Owned + wishlist", s.own) + opt("owned", "Owned", s.own) + opt("wish", "Wishlist", s.own) + "</select>" +
       '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "System"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
       '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
     $("#pl-add").onclick = function () { editMaterial(); };
-    $("#pl-chips").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (b) { s.filter = b.dataset.f; saveUI(); vMaterials(); } };
+    $("#pl-chips").onclick = function (e) {
+      var b = e.target.closest(".pl-chip"); if (!b) return;
+      var g = b.parentNode.dataset.g, k = b.dataset.k;
+      s.f[g] = s.f[g] === k ? "" : k;   // click again to clear
+      saveUI(); vMaterials();
+    };
     $("#pl-tf").onchange = function (e) { s.type = e.target.value; saveUI(); vMaterials(); };
     $("#pl-sf").onchange = function (e) { s.system = e.target.value; saveUI(); vMaterials(); };
     $("#pl-of").onchange = function (e) { s.own = e.target.value; saveUI(); vMaterials(); };

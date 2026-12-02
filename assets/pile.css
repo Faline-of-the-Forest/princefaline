@@ -30,6 +30,10 @@
 .pl-head h2{font-size:34px;font-weight:800}
 
 /* controls */
+.pl-filters{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:12px}
+.pl-fgroup{display:inline-flex;gap:2px;background:#efe4bf;border-radius:22px;padding:3px}
+.pl-fgroup .pl-chip{font-size:14px}
+.pl-fgroup .pl-chip:hover{color:var(--red)}
 .pl-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:24px}
 .pl-controls select,.pl-controls input[type=search]{height:36px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:0 10px;font-size:14px;color:var(--ink);max-width:190px}
 .pl-controls input[type=search]{width:220px;border-radius:18px;padding-left:14px}
