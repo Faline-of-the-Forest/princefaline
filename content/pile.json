@@ -284,10 +284,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/260788/trinity-continuum-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "84m7ltrq1zwr",
+      "added": 1796246948619,
+      "title": "Transformers Roleplaying Game Core Book",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book",
+      "desc": "In the Transformers Roleplaying game, create your own Autobot character and wage your battle to destroy the evil forces of the Decepticons!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/439745.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Transformers Roleplaying Game Core Book</b>",
+      "at": 1796246948619
+    },
     {
       "t": "Added <b>Trinity Continuum Core Rulebook</b>",
       "at": 1796246906754
