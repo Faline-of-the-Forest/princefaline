@@ -131,7 +131,7 @@
       "system": "Dungeons & Dragons",
       "edition": "0e",
       "link": "https://www.drivethrurpg.com/en/product/309791/the-misty-isles-classic-reprint",
-      "desc": "",
+      "desc": "The Misty Isles briefly describes the people and events for nine islands, and includes maps for each. Each is full of inter-related danger, intrigue, and adventure that can be woven into entire fantasy campaigns.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/32/309791.webp",
       "own": [
         "DriveThruRPG"
@@ -162,6 +162,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>The Misty Isles</b>",
+      "at": 1796246255499
+    },
     {
       "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796246226939
