@@ -1112,10 +1112,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/429340/public-access"
       },
       "read": false
+    },
+    {
+      "id": "ai0nwrnzwx9z",
+      "added": 1796250071159,
+      "title": "4D Mixtape",
+      "type": "Core Rulebook",
+      "system": "d100",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/565167/4d-mixtape",
+      "desc": "This exciting collection of games, scenarios, and essays is written for in-character play and fast resolution. Using the same simple d100 system, these entries put roleplay first.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/16792/565167.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/565167/4d-mixtape"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>4D Mixtape</b>",
+      "at": 1796250071159
+    },
     {
       "t": "Added <b>Public Access</b>",
       "at": 1796250031604
