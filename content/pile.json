@@ -446,10 +446,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/331560/the-yokai-compendium"
       },
       "read": false
+    },
+    {
+      "id": "loby5m0lipjo",
+      "added": 1796247728340,
+      "title": "Symbaroum - Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Symbaroum",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/163293/symbaroum-core-rulebook",
+      "desc": "A dark fantasy setting where knights collide with barbarians, elves collide with humans and religion collides with magic. A politically charged game of clashing cultures against the backdrop of a grim and perilous world full of weird and mysterious magic just beyond the city walls.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/163293.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/163293/symbaroum-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Symbaroum - Core Rulebook</b>",
+      "at": 1796247728340
+    },
     {
       "t": "Added <b>The Yokai Compendium</b>",
       "at": 1796247533723
