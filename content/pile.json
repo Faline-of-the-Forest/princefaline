@@ -356,10 +356,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/300642/they-came-from-beneath-the-sea"
       },
       "read": false
+    },
+    {
+      "id": "5z01addc8m1g",
+      "added": 1796247257236,
+      "title": "The Witcher",
+      "type": "Core Rulebook",
+      "system": "The Witcher",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/248538/the-witcher-trpg",
+      "desc": "In the midst of the 3rd Nilfgaardian War Geralt of Rivia, the White Wolf, scours the Continent for traces of his lost love! But this is not the only tale.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/248538.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/248538/the-witcher-trpg"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Witcher</b>",
+      "at": 1796247257236
+    },
     {
       "t": "Added <b>They Came From Beneath the Sea!</b>",
       "at": 1796247214148
