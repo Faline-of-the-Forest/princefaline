@@ -968,10 +968,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/289943/cypher-system-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "o3gr20xwp7qn",
+      "added": 1796249711471,
+      "title": "Cyberpunk RED",
+      "type": "Core Rulebook",
+      "system": "Cyberpunk",
+      "edition": "4th",
+      "link": "https://www.drivethrurpg.com/en/product/333585/cyberpunk-red",
+      "desc": "Cyberpunk RED is the latest edition of the classic tabletop roleplaying game of the Dark Future and encompasses everything you need to explore the post-War world of the Time of the Red, including:",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/333585.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/333585/cyberpunk-red"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Cyberpunk RED</b>",
+      "at": 1796249711471
+    },
     {
       "t": "Added <b>Cypher System Rulebook</b>",
       "at": 1796249652934
