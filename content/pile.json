@@ -86,10 +86,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/290354/strange-adventures-volume-two"
       },
       "read": true
+    },
+    {
+      "id": "4tbbe7rli115",
+      "added": 1796246016953,
+      "title": "House on Poplar Court",
+      "type": "Module",
+      "system": "Kids on Bikes",
+      "edition": "1e",
+      "link": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/290352.webp",
+      "desc": "Theo Easton has called together a meeting of the Investigations Club. Tonight, he has decided it’s time to investigate the strange, abandoned house at the end of Poplar Court before the residential neighborhood gives way to vast cornfields.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/290352.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/290352.webp"
+      },
+      "read": true
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>House on Poplar Court</b>",
+      "at": 1796246016953
+    },
     {
       "t": "Edited <b>The Longest Night</b>",
       "at": 1796245905061
