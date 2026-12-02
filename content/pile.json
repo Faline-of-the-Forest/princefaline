@@ -392,10 +392,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/445146/the-wildsea-core-rules"
       },
       "read": false
+    },
+    {
+      "id": "niiwe5aiat39",
+      "added": 1796247359685,
+      "title": "The Devil's Dandy Dogs",
+      "type": "Core Rulebook",
+      "system": "The Devil's Dandy Dogs",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/460479/the-devil-s-dandy-dogs",
+      "desc": "You are one of the Devil’s Dandy Dogs, a creature made of the Devil’s shadow, and as such you are tasked with one thing: collecting souls. You’ll face myriad people, places, creatures, experiences, and conundrums—not to mention temptations. And when you’re done, the Devil will want a rousing story of your exploits.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/460479.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/460479/the-devil-s-dandy-dogs"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Devil&#39;s Dandy Dogs</b>",
+      "at": 1796247359685
+    },
     {
       "t": "Added <b>The Wildsea</b>",
       "at": 1796247289935
