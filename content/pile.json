@@ -734,10 +734,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/475720/memento-mori"
       },
       "read": false
+    },
+    {
+      "id": "wzwsvfq6686q",
+      "added": 1796248825586,
+      "title": "Mazes Fantasy Roleplaying",
+      "type": "Core Rulebook",
+      "system": "Polymorph",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/404181/mazes-fantasy-roleplaying",
+      "desc": "Mazes is a return to the classic sword and sorcery dungeon crawler with award-winning, yet delightfully simple modern rules.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4797/404181.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/404181/mazes-fantasy-roleplaying"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Mazes Fantasy Roleplaying</b>",
+      "at": 1796248825586
+    },
     {
       "t": "Added <b>Memento Mori</b>",
       "at": 1796248780668
