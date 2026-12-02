@@ -518,10 +518,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/500294/sentai-sensibility"
       },
       "read": false
+    },
+    {
+      "id": "gtdk8ehkogf4",
+      "added": 1796247996448,
+      "title": "Scion Second Edition Book One: Origin",
+      "type": "Core Rulebook",
+      "system": "Scion",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/246765/scion-second-edition-book-one-origin",
+      "desc": "Scion is a game about Gods and humanity, and everything in between. It’s a game about mythic Deeds and the reasons people talk about those mythic Deeds. Scion: Origin details the Scions when they’re still (mostly) human, before the Visitation that introduces them to the divine World.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/246765.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/246765/scion-second-edition-book-one-origin"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Scion Second Edition Book One: Origin</b>",
+      "at": 1796247996449
+    },
     {
       "t": "Added <b>Sentai &amp; Sensibility</b>",
       "at": 1796247950024
