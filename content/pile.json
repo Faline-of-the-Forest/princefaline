@@ -41,7 +41,7 @@
       "system": "",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/486319/quartershots-woodlands-waterfalls",
-      "desc": "",
+      "desc": "Woodlands & Waterfalls is filled with surprises your players will have in the great outdoors, whether they're tricked into abandoning a perfectly good ship, dropped into a battle-royale where the PC's own weapons are used against them, or the subjects of dimension-hopping, time-bending Fay mind-f***ery.",
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPKcEtX6sYLXzkPFfcEp0JQroNPlbetcekjipCeqTzw&s",
       "own": [
         "DriveThruRPG"
@@ -162,6 +162,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
+      "at": 1796246226939
+    },
     {
       "t": "Added <b>Be Like a Crow</b>",
       "at": 1796246165679
