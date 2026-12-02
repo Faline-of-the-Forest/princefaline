@@ -1166,10 +1166,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/93409/houses-of-the-blooded-coronets-but-never-crowns"
       },
       "read": false
+    },
+    {
+      "id": "ttsr4h5kzhe3",
+      "added": 1796250190539,
+      "title": "Houses of the Blooded",
+      "type": "Core Rulebook",
+      "system": "Houses of the Blooded",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/61061/houses-of-the-blooded",
+      "desc": "Houses of the Blooded is a game about tragic obsession. Set in the fantastic world of ven myth and legend, players take the roles of powerful characters bent on conquering their world, destroying their enemies and possessing all they desire.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/622/61061.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/61061/houses-of-the-blooded"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Houses of the Blooded</b>",
+      "at": 1796250190539
+    },
     {
       "t": "Added <b>Coronets But Never Crowns</b>",
       "at": 1796250157027
