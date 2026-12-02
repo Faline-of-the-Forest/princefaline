@@ -126,8 +126,6 @@
 .pl-feed li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
 .pl-feed time{color:var(--ink2);font-size:13px;min-width:48px;padding-top:1px}
 
-.pl-foot{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
-.pl-foot button{text-decoration:underline;color:var(--ink2);font-size:14px}
 
 /* dialogs (the dialog lives on <body>, so it is styled by its own class) */
 dialog.pl-dlg{margin:auto;border:0;padding:0;background:transparent;width:min(840px,94vw);max-width:none;color:var(--ink)}
@@ -172,7 +170,7 @@ dialog.pl-dlg::backdrop{background:rgba(40,25,12,.72)}
 .pl-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .pl-pick{max-height:300px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
 .pl-pick label{display:grid;grid-template-columns:22px 32px 1fr 124px;gap:8px;align-items:center;padding:6px 10px;border-bottom:1px solid var(--line);font-size:15px;cursor:pointer}
-.pl-pick label.two{grid-template-columns:22px 1fr 124px}
+.pl-pick.two label{grid-template-columns:22px 1fr 124px}
 .pl-pick .pl-cov{width:30px;height:40px}
 .pl-pick select{padding:3px 6px;font-size:13px}
 

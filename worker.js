@@ -154,7 +154,7 @@ async function loadCampaignsIndex(env) {
   const entries = await listDir("content/campaigns", env);
   return Promise.all(entries.filter(e => e.name.endsWith(".json")).map(async e => {
     const f = await getFile(`content/campaigns/${e.name}`, env);
-    return { slug: f.content.slug, name: f.content.name, status: f.content.status, sys: f.content.sys, ed: f.content.ed || "" };
+    return { slug: f.content.slug, name: f.content.name, status: f.content.status, sys: f.content.sys, ed: f.content.ed || "", materials: f.content.materials || [] };
   }));
 }
 
@@ -291,6 +291,8 @@ async function handleApi(request, env, url) {
       if (body.n) {
         const idx = sessions.findIndex(s => String(s.n) === String(body.n));
         if (idx === -1) return json({ error: "session not found" }, 404);
+        // Materials are set from the Pile, not the session form: keep them.
+        if (sessions[idx].materials && !rec.campaignSlug) rec.materials = sessions[idx].materials;
         sessions[idx] = { n: sessions[idx].n, ...rec };
       } else {
         const nextN = sessions.length ? Math.max(...sessions.map(s => s.n)) + 1 : 1;
@@ -399,6 +401,28 @@ async function handleApi(request, env, url) {
       if (!existing) return json({ error: "not found" }, 404);
       await deleteFile(`content/reviews/${slug}.json`, existing.sha, `Delete review: ${slug}`, env);
       return json({ ok: true });
+    }
+
+    // ---------- MATERIALS used by a campaign or one-shot (set from the Pile) ----------
+    if (path === "/api/materials" && request.method === "POST") {
+      const body = await request.json();
+      const names = (Array.isArray(body.materials) ? body.materials : []).map(x => String(x).trim()).filter(Boolean);
+      if (body.kind === "campaign") {
+        const f = await getFile(`content/campaigns/${body.id}.json`, env);
+        if (!f) return json({ error: "campaign not found" }, 404);
+        f.content.materials = names;
+        await putFile(`content/campaigns/${body.id}.json`, f.content, f.sha, `Materials for campaign: ${f.content.name}`, env);
+        return json({ ok: true });
+      }
+      if (body.kind === "oneshot") {
+        const f = await getFile("content/sessions.json", env);
+        const rec = f.content.sessions.find(x => String(x.n) === String(body.id) && !x.campaignSlug);
+        if (!rec) return json({ error: "one-shot not found" }, 404);
+        if (names.length) rec.materials = names; else delete rec.materials;
+        await putFile("content/sessions.json", f.content, f.sha, `Materials for one-shot: ${rec.t}`, env);
+        return json({ ok: true });
+      }
+      return json({ error: "unknown kind" }, 400);
     }
 
     // ---------- PILE (admin-only reading list; one file, the whole thing in and out) ----------

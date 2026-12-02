@@ -410,6 +410,7 @@ function renderSystemPage(sy) {
 }
 function renderOneShotDetail(s) {
   const rev = reviewBySys(s.sys);
+  const shotMats = [rev, ...(s.raw.materials || []).map(n => reviews.find(r => same(r.t, n)))].filter((r, i, a) => r && a.indexOf(r) === i);
   const body = `<div class="wrap page"><a class="back dark" href="${sysHref(s.sys)}">${esc(s.sys)}</a>
   <article class="review"${editAttr("session", s.n, s.title)}><div class="rv-cover">${pic(s.img, s.title, "p45")}</div>
    <div class="rv-main">
@@ -417,7 +418,7 @@ function renderOneShotDetail(s) {
     <h1>${esc(s.title)}</h1>
     ${s.writeup.length ? s.writeup.map(p => `<p class="rv-thoughts">${esc(p)}</p>`).join("") : `<p class="rv-thoughts ph">No write-up yet.</p>`}
     ${s.cast.length ? `<h2>Cast</h2><ul class="shot-cast">${s.cast.map(c => `<li><b>${esc(c.name)}</b>${c.player ? `<span>Played by ${PLAYERS[c.player] ? `<a href="${playerHref(c.player)}"><i>${esc(c.player)}</i></a>` : `<i>${esc(c.player)}</i>`}</span>` : ""}</li>`).join("")}</ul>` : ""}
-    ${rev ? `<h2>Materials</h2><div class="rv-feat"><a href="/reviews/${rev.slug}/">${pic(bookCover(rev), rev.t, "sq tiny contain")}<span><b>${esc(rev.t)}</b><small>${esc(TYPE_LABEL(rev.type))}</small></span></a></div>` : ""}
+    ${shotMats.length ? `<h2>Materials</h2><div class="rv-feat">${shotMats.map(r => `<a href="/reviews/${r.slug}/">${pic(bookCover(r), r.t, "sq tiny contain")}<span><b>${esc(r.t)}</b><small>${esc(TYPE_LABEL(r.type))}</small></span></a>`).join("")}</div>` : ""}
    </div></article></div>`;
   write(`one-shots/${s.slug}/index.html`, layout({ title: s.title + " — Prince Faline's RPG Diaries", active: "One-shots", body }));
 }
@@ -444,7 +445,7 @@ function renderReviewDetail(r) {
   const isSys = r.type === "System";
   const edOk = c => !r.ed || !c.ed || same(c.ed, r.ed);
   const camps = campaigns.filter(c => used.some(u => same(c.name, u)) || (c.materials || []).some(m => same(m, r.t)) || (isSys && same(c.sys, r.t) && edOk(c)));
-  const shots = OS.filter(s => (isSys && same(s.sys, r.t)) || (used.some(u => same(u, "One-Shots")) && same(s.sys, r.sys)));
+  const shots = OS.filter(s => (isSys && same(s.sys, r.t)) || (s.raw.materials || []).some(m => same(m, r.t)) || (used.some(u => same(u, "One-Shots")) && same(s.sys, r.sys)));
   const body = `<div class="wrap page"><a class="back dark" href="/reviews/">Shelf</a>
   <article class="review"${editAttr("review", r.slug, r.t)}><div class="rv-cover">${pic(bookCover(r), r.t, "p34 contain")}</div>
    <div class="rv-main">

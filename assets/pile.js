@@ -31,12 +31,13 @@
 
   /* ---------- state ---------- */
   var db = { materials: [], campaigns: [], log: [] };
+  var site = [];                  // real campaigns + one-shots from the site (not stored in the pile file)
   var shelf = {};                 // slug -> review record, as the Shelf has it
   var loaded = false, dirty = false, saveT = 0, saving = false;
   var ui = Object.assign({
     view: "materials",
     m: { layout: "grid", filter: "active", type: "", system: "", own: "", sort: "added", dir: -1, q: "" },
-    c: { layout: "grid", filter: "all", length: "", sort: "length", dir: 1, q: "" }
+    c: { layout: "grid", filter: "all", kind: "", length: "", sort: "added", dir: -1, q: "" }
   }, JSON.parse(localStorage.getItem(UIKEY) || "{}"));
   function saveUI() { try { localStorage.setItem(UIKEY, JSON.stringify(ui)); } catch (e) {} }
 
@@ -47,7 +48,8 @@
   var uid = function () { return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); };
   var token = function () { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } };
   var mat = function (id) { return db.materials.find(function (m) { return m.id === id; }); };
-  var campsFor = function (id) { return db.campaigns.filter(function (c) { return c.items.some(function (i) { return i.id === id; }); }); };
+  var camps = function () { return site.concat(db.campaigns); };
+  var campsFor = function (id) { return camps().filter(function (c) { return c.items.some(function (i) { return i.id === id; }); }); };
   var revOf = function (m) { return m.shelf ? shelf[m.shelf] : null; };
   var isRev = function (m) { return !!revOf(m); };
   function status(m) {
@@ -58,7 +60,7 @@
     return m.read || isRev(m) ? "read" : "unread";
   }
   var stars = function (n) { n = n || 0; return '<span class="pl-stars">' + "★".repeat(n) + '<span class="o">' + "★".repeat(5 - n) + "</span></span>"; };
-  var pill = function (s) { return '<span class="pl-pill ' + s + '">' + s + "</span>"; };
+  var pill = function (s, label) { return '<span class="pl-pill ' + s + '">' + esc(label || s) + "</span>"; };
   var fmtD = function (t) { return new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" }); };
   var curMonth = function () { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 7); };
   function addLog(t) { db.log.unshift({ t: t, at: Date.now() }); db.log = db.log.slice(0, 80); }
@@ -150,8 +152,9 @@
     if (loaded) return;
     root.innerHTML = '<header class="page-h"><h1>The Pile</h1><p>Opening…</p></header>';
     try {
-      var got = await Promise.all([api("GET", "/api/pile"), api("GET", "/api/list?type=reviews&full=1")]);
+      var got = await Promise.all([api("GET", "/api/pile"), api("GET", "/api/list?type=reviews&full=1"), api("GET", "/api/list?type=sessions")]);
       sync(got[0].pile || {}, got[1].items || []);
+      syncSite(got[2].campaigns || [], got[2].items || []);
       loaded = true;
       shell(); render();
       if (dirty) saveSoon();
@@ -182,30 +185,31 @@
       if (!m.type || TO_SHELF[m.type] !== r.type) m.type = FROM_SHELF[r.type] || "Other";
     });
   }
+  // Real campaigns and one-shots, with the materials each already lists on the site. Names that match no
+  // pile material are kept aside (extra) so saving never drops them.
+  function syncSite(campaigns, sessions) {
+    var find = function (name) { return db.materials.find(function (m) { return m.title.trim().toLowerCase() === String(name).trim().toLowerCase(); }); };
+    var link = function (names) {
+      var items = [], extra = [];
+      (names || []).forEach(function (n) { var m = find(n); if (m) { if (!items.some(function (i) { return i.id === m.id; })) items.push({ id: m.id, role: m.type === "Core Rulebook" ? "core" : "supp" }); } else extra.push(n); });
+      return { items: items, extra: extra };
+    };
+    var last = {};
+    sessions.forEach(function (x) { if (x.campaignSlug) last[x.campaignSlug] = Math.max(last[x.campaignSlug] || 0, Date.parse(x.d) || 0); });
+    site = campaigns.map(function (c) {
+      var l = link(c.materials), running = c.status === "running";
+      return { id: "c:" + c.slug, site: true, kind: "campaign", slug: c.slug, name: c.name, sys: c.sys + (c.ed ? " " + c.ed : ""), status: running ? "planned" : "completed", label: running ? "running" : "concluded", added: last[c.slug] || 0, items: l.items, extra: l.extra };
+    }).concat(sessions.filter(function (x) { return !x.campaignSlug; }).map(function (x) {
+      var l = link(x.materials);
+      return { id: "o:" + x.n, site: true, kind: "oneshot", n: x.n, name: x.t, sys: x.s + (x.ed ? " " + x.ed : ""), status: "completed", label: "one-shot", added: Date.parse(x.d) || 0, href: x.slug ? "/one-shots/" + x.slug + "/" : "/one-shots/", items: l.items, extra: l.extra };
+    }));
+  }
   function shell() {
-    root.innerHTML = '<header class="page-h"><h1 id="pl-title"></h1><p id="pl-sub"></p></header>' +
+    root.innerHTML = '<header class="page-h"><h1 id="pl-title"></h1></header>' +
       '<div class="pl-stats" id="pl-stats"></div>' +
       '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
-      '<div id="pl-view"></div>' +
-      '<footer class="pl-foot"><span id="pl-sync">Saved</span> · <button type="button" id="pl-exp">Export backup</button> · <button type="button" id="pl-imp">Import backup</button><input type="file" id="pl-impf" accept="application/json" hidden></footer>';
+      '<div id="pl-view"></div>';
     $("#pl-tabs").onclick = function (e) { var b = e.target.closest("button"); if (!b) return; ui.view = b.dataset.v; saveUI(); render(); };
-    $("#pl-exp").onclick = function () {
-      var b = new Blob([JSON.stringify(db, null, 1)], { type: "application/json" });
-      var a = document.createElement("a"); a.href = URL.createObjectURL(b);
-      a.download = "the-pile-" + new Date().toISOString().slice(0, 10) + ".json"; a.click();
-    };
-    $("#pl-imp").onclick = function () { $("#pl-impf").click(); };
-    $("#pl-impf").onchange = function (e) {
-      var f = e.target.files[0]; if (!f) return;
-      f.text().then(function (t) {
-        try {
-          var d = JSON.parse(t); if (!d.materials) throw 0;
-          if (!confirm("Replace the Pile with this backup? Shelf reviews are not touched.")) return;
-          sync({ materials: d.materials, campaigns: d.campaigns, log: d.log }, Object.keys(shelf).map(function (k) { return shelf[k]; }));
-          saveSoon(); render(); toast("Backup restored");
-        } catch (x) { toast("That file isn't a backup from the Pile"); }
-      });
-    };
   }
 
   /* ---------- routing / hero ---------- */
@@ -222,10 +226,10 @@
     $$("#pl-tabs button").forEach(function (b) { b.classList.toggle("on", b.dataset.v === ui.view); });
     var cnt = counts();
     var H = { materials: ["The Pile", "Every book that caught my eye, owned or wished for. Reviewed ones live on the Shelf too."],
-      campaigns: ["Tables to come", "The tables the pile is bound for, planned and completed."],
+      campaigns: ["Campaigns", "The tables the pile is bound for, planned and completed."],
       passed: ["Passed", "Left on the shelf, and why."], log: ["The Log", "The state of the pile."] }[ui.view];
-    $("#pl-title").textContent = H[0]; $("#pl-sub").textContent = H[1];
-    $("#pl-stats").innerHTML = ui.view === "log" ? "" : [["In the pile", db.materials.length], ["Unread", cnt.unread], ["Unused", cnt.unused], ["Used", cnt.used], ["Reviewed", cnt.reviewed], ["Campaigns", db.campaigns.length]]
+    $("#pl-title").textContent = H[0];
+    $("#pl-stats").innerHTML = ui.view === "log" ? "" : [["In the pile", db.materials.length], ["Unread", cnt.unread], ["Unused", cnt.unused], ["Used", cnt.used], ["Reviewed", cnt.reviewed], ["Campaigns", camps().length]]
       .map(function (p) { return "<div><b>" + p[1] + "</b>" + p[0] + "</div>"; }).join("");
     ({ materials: vMaterials, campaigns: vCampaigns, passed: vPassed, log: vLog })[ui.view]();
   }
@@ -305,7 +309,7 @@
       '<dl class="pl-kv">' + row("Type", m.type) + row("System", m.system) +
       row("Owned", m.own && m.own.length ? m.own.map(function (o) { return m.ownLinks && m.ownLinks[o] ? '<a href="' + esc(m.ownLinks[o]) + '" target="_blank" rel="noopener">' + esc(o) + " ↗</a>" : esc(o); }).join(", ") : "Wishlist", true) +
       (m.link ? row("Link", '<a href="' + esc(m.link) + '" target="_blank" rel="noopener">' + esc(m.link.replace(/^https?:\/\//, "").slice(0, 46)) + "</a>", true) : "") +
-      row("Campaigns", cs.map(function (c) { return esc(c.name) + " " + pill(c.status); }).join("<br>"), true) +
+      row("Used in", cs.map(function (c) { return esc(c.name) + " " + pill(c.status, c.label); }).join("<br>"), true) +
       (m.pass ? row("Passed", m.pass.why) : "") + "</dl>" +
       (r ? '<div class="pl-revbox"><div class="top"><span class="pl-pill shelf">On the Shelf</span>' + stars(r.stars) + '<span class="pl-dim">' + esc(r.date) + '</span><a href="/reviews/' + esc(r.slug) + '/" class="pl-shelf-link">Open it on the Shelf ↗</a></div>' + (r.body ? '<div class="body">' + esc(r.body) + "</div>" : "") + "</div>" : "") +
       (m.desc ? '<div class="pl-desc">' + esc(m.desc) + "</div>" : "") +
@@ -401,7 +405,7 @@
       var why = $("#pw").value.trim();
       if (!why) { $("#pw").focus(); toast("Give one line of reason"); return; }
       m.pass = { why: why, at: Date.now() };
-      var cs = campsFor(m.id); cs.forEach(function (c) { c.items = c.items.filter(function (i) { return i.id !== m.id; }); });
+      var cs = campsFor(m.id).filter(function (c) { return !c.site; }); cs.forEach(function (c) { c.items = c.items.filter(function (i) { return i.id !== m.id; }); });
       addLog("Passed on <b>" + esc(m.title) + "</b> — " + esc(why)); saveSoon(); close(); render();
       toast("Passed" + (cs.length ? " and removed from campaigns" : ""));
     }
@@ -410,58 +414,81 @@
   }
 
   /* ---------- assign ---------- */
+  // One pick list serves both directions: "add this book to some tables" and "which books did this table use".
+  function pickRow(c, it) {
+    var core = !c.site && it && it.role === "core";
+    return '<label data-t="' + esc((c.name + " " + (c.sys || "")).toLowerCase()) + '"><input type="checkbox" data-c="' + c.id + '" ' + (it ? "checked" : "") + "><span>" + esc(c.name) + " <small>· " + esc(c.label || c.length) + (c.sys && c.site ? " · " + esc(c.sys) : "") + "</small></span>" +
+      (c.site ? "<i></i>" : '<select data-r="' + c.id + '"><option value="core" ' + (core ? "selected" : "") + '>Core rules</option><option value="supp" ' + (!core ? "selected" : "") + ">Supplement</option></select>") + "</label>";
+  }
   function assignTo(m) {
-    var cs = db.campaigns;
+    var cs = camps();
     open('<button type="button" class="x" data-close>×</button><h2>Add “' + esc(m.title) + "” to…</h2>" +
-      (cs.length ? '<div class="pl-pick">' + cs.map(function (c) {
-        var it = c.items.find(function (i) { return i.id === m.id; });
-        return '<label class="two"><input type="checkbox" data-c="' + c.id + '" ' + (it ? "checked" : "") + "><span>" + esc(c.name) + " <small>· " + esc(c.length) + " · " + c.status + '</small></span><select data-r="' + c.id + '"><option value="core" ' + (it && it.role === "core" ? "selected" : "") + '>Core rules</option><option value="supp" ' + (!it || it.role === "supp" ? "selected" : "") + ">Supplement</option></select></label>";
-      }).join("") + "</div>" : '<div class="pl-empty">No campaigns yet.</div>') +
-      '<div class="pl-foot-row"><button type="button" class="pl-btn dash l" id="newc">+ New campaign with this</button><button type="button" class="pl-btn ghost" data-close>Cancel</button>' + (cs.length ? '<button type="button" class="pl-btn" id="aok">Save</button>' : "") + "</div>");
+      (cs.length ? '<input type="search" id="pl-cf2" placeholder="Filter campaigns and one-shots…" style="margin-bottom:8px"><div class="pl-pick two">' + cs.map(function (c) { return pickRow(c, c.items.find(function (i) { return i.id === m.id; })); }).join("") + "</div>" : '<div class="pl-empty">No campaigns yet.</div>') +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn dash l" id="newc">+ New planned campaign with this</button><button type="button" class="pl-btn ghost" data-close>Cancel</button>' + (cs.length ? '<button type="button" class="pl-btn" id="aok">Save</button>' : "") + "</div>");
+    var f = $("#pl-cf2"); if (f) f.oninput = function (e) { var q = e.target.value.toLowerCase(); $$("#pl-sheet .pl-pick label").forEach(function (l) { l.style.display = l.dataset.t.indexOf(q) >= 0 ? "" : "none"; }); };
     bind("#newc", function () { editCampaign(null, [{ id: m.id, role: m.type === "Core Rulebook" ? "core" : "supp" }]); });
-    bind("#aok", function () {
+    bind("#aok", async function () {
+      var changed = [];
       cs.forEach(function (c) {
-        var on = $('[data-c="' + c.id + '"]').checked, role = $('[data-r="' + c.id + '"]').value, has = c.items.find(function (i) { return i.id === m.id; });
-        if (on && !has) { c.items.push({ id: m.id, role: role }); addLog("Assigned <b>" + esc(m.title) + "</b> to <b>" + esc(c.name) + "</b>"); }
-        else if (on && has) has.role = role;
-        else if (!on && has) c.items = c.items.filter(function (i) { return i.id !== m.id; });
+        var box = $('[data-c="' + c.id + '"]'), on = box.checked, sel = $('[data-r="' + c.id + '"]'), role = sel ? sel.value : (m.type === "Core Rulebook" ? "core" : "supp");
+        var has = c.items.find(function (i) { return i.id === m.id; });
+        if (on && !has) { c.items.push({ id: m.id, role: role }); addLog("Assigned <b>" + esc(m.title) + "</b> to <b>" + esc(c.name) + "</b>"); changed.push(c); }
+        else if (on && has) { if (has.role !== role) { has.role = role; changed.push(c); } }
+        else if (!on && has) { c.items = c.items.filter(function (i) { return i.id !== m.id; }); changed.push(c); }
       });
-      saveSoon(); render(); showMaterial(m.id); toast("Campaigns updated");
+      close(); render(); toast("Saving…");
+      for (var k = 0; k < changed.length; k++) await commitItems(changed[k]);
+      saveSoon(); toast("Used in updated");
     });
+  }
+  // Pile-only tables live in the pile file; real campaigns and one-shots keep their materials on the site itself,
+  // which is what the Shelf's "Featured in" reads.
+  async function commitItems(c) {
+    if (!c.site) return;
+    var names = c.items.map(function (i) { return mat(i.id); }).filter(Boolean).map(function (x) { return x.title; }).concat(c.extra || []);
+    try { await api("POST", "/api/materials", { kind: c.kind, id: c.kind === "campaign" ? c.slug : c.n, materials: names }); }
+    catch (e) { toast("Couldn't save to the site: " + e.message, 6000); }
   }
 
   /* ---------- campaigns ---------- */
-  function cGet(c, k) { return { length: LORD.indexOf(c.length), name: c.name.toLowerCase(), added: c.added, status: c.status === "completed" ? 1 : 0, count: c.items.length, done: c.done || 0 }[k]; }
+  var KINDS = [["", "Everything"], ["campaign", "Campaigns"], ["oneshot", "One-shots"], ["planned", "Planned tables"]];
+  var kindOf = function (c) { return c.site ? c.kind : "planned"; };
+  function cGet(c, k) { return { length: LORD.indexOf(c.length), name: c.name.toLowerCase(), added: c.added || 0, status: c.status === "completed" ? 1 : 0, count: c.items.length, done: c.done || 0 }[k]; }
   function vCampaigns() {
-    var s = ui.c;
-    var list = db.campaigns.filter(function (c) { return s.filter === "all" || c.status === s.filter; });
+    var s = ui.c, all = camps();
+    var list = all.filter(function (c) { return s.filter === "all" || c.status === s.filter; });
+    if (s.kind) list = list.filter(function (c) { return kindOf(c) === s.kind; });
     if (s.length) list = list.filter(function (c) { return c.length === s.length; });
-    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (c) { return (c.name + " " + (c.pitch || "") + " " + c.items.map(function (i) { var x = mat(i.id); return x ? x.title : ""; }).join(" ")).toLowerCase().indexOf(q) >= 0; }); }
+    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (c) { return (c.name + " " + (c.pitch || "") + " " + (c.sys || "") + " " + c.items.map(function (i) { var x = mat(i.id); return x ? x.title : ""; }).join(" ")).toLowerCase().indexOf(q) >= 0; }); }
     sortBy(list, s.sort, s.dir, cGet);
-    var n = function (k) { return db.campaigns.filter(function (c) { return c.status === k; }).length; };
+    var n = function (k) { return all.filter(function (c) { return c.status === k; }).length; };
     var items = function (c) { return c.items.slice().sort(function (a, b) { return (a.role === "core" ? 0 : 1) - (b.role === "core" ? 0 : 1); }); };
+    var sub = function (c) { return c.site ? esc(c.sys || "") : esc(c.length) + " · " + esc((LENGTHS.find(function (l) { return l[0] === c.length; }) || [])[1] || ""); };
+    var link = function (c) { return c.site ? '<a class="pl-shelf-link" href="' + (c.kind === "campaign" ? "/campaigns/" + esc(c.slug) + "/" : c.href) + '">Open ↗</a>' : ""; };
     var body;
-    if (!list.length) body = '<div class="pl-empty">' + (db.campaigns.length ? "Nothing matches these filters." : "No campaigns planned. Start one, then bind books to it.") + "</div>";
+    if (!list.length) body = '<div class="pl-empty">' + (all.length ? "Nothing matches these filters." : "No campaigns yet.") + "</div>";
     else if (s.layout === "grid") body = '<div class="pl-camps">' + list.map(function (c) {
-      return '<div class="pl-camp ' + c.status + '"><div class="band"></div><div class="in"><div class="tagrow">' + pill(c.status) + "<span>" + esc(c.length) + " · " + esc((LENGTHS.find(function (l) { return l[0] === c.length; }) || [])[1] || "") + "</span>" + (c.done ? "<span>· done " + fmtD(c.done) + "</span>" : "") + "</div><h3>" + esc(c.name) + "</h3>" + (c.pitch ? "<p>" + esc(c.pitch) + "</p>" : "") +
-        '<div class="covers">' + (items(c).map(function (i) { return cov(mat(i.id), i.role === "core" ? "core" : ""); }).join("") || '<span class="pl-dim">No materials yet</span>') + '</div></div><div class="acts"><button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Mark completed") + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button></div></div>';
+      return '<div class="pl-camp ' + c.status + '"><div class="band"></div><div class="in"><div class="tagrow">' + pill(c.status, c.label) + "<span>" + sub(c) + "</span>" + (c.done ? "<span>· done " + fmtD(c.done) + "</span>" : "") + '<span class="grow"></span>' + link(c) + "</div><h3>" + esc(c.name) + "</h3>" + (c.pitch ? "<p>" + esc(c.pitch) + "</p>" : "") +
+        '<div class="covers">' + (items(c).map(function (i) { return cov(mat(i.id), i.role === "core" ? "core" : ""); }).join("") || '<span class="pl-dim">No materials yet</span>') + '</div></div><div class="acts">' +
+        (c.site ? '<button type="button" class="pl-btn sm" data-e="' + c.id + '">Materials</button>' :
+          '<button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Mark completed") + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button>') + "</div></div>";
     }).join("") + "</div>";
-    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + th(s, "length", "Length") + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Added", "hide-m") + "<th></th></tr></thead><tbody>" +
+    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + '<th class="hide-m">System</th>' + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Latest", "hide-m") + "</tr></thead><tbody>" +
       list.map(function (c) {
         var core = c.items.filter(function (i) { return i.role === "core"; }).map(function (i) { var x = mat(i.id); return x && x.title; }).filter(Boolean);
-        return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + "</td><td>" + esc(c.length) + "</td><td>" + pill(c.status) + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + fmtD(c.added) + '</td><td style="text-align:right"><button type="button" class="pl-btn ghost sm" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Complete") + "</button></td></tr>";
+        return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + '</td><td class="hide-m">' + (c.site ? esc(c.sys || "") : esc(c.length)) + "</td><td>" + pill(c.status, c.label) + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + (c.added ? fmtD(c.added) : "—") + "</td></tr>";
       }).join("") + "</tbody></table>";
     $("#pl-view").innerHTML =
-      '<div class="pl-head"><h2>Campaigns</h2><button type="button" class="pl-btn dash" id="pl-addc">+ New campaign</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
-      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + [["all", "All", db.campaigns.length], ["planned", "Planned", n("planned")], ["completed", "Completed", n("completed")]].map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
-      '<span class="grow"></span><select id="pl-lf">' + opt("", "All lengths", s.length) + LORD.map(function (l) { return opt(l, l, s.length); }).join("") + "</select>" +
-      '<select id="pl-sort">' + [["length|1", "Length, short first"], ["length|-1", "Length, long first"], ["added|-1", "Newest"], ["name|1", "Name A–Z"], ["count|-1", "Most materials"], ["status|1", "Planned first"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
+      '<div class="pl-head"><h2>Campaigns</h2><button type="button" class="pl-btn dash" id="pl-addc">+ New planned campaign</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
+      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + [["all", "All", all.length], ["planned", "Planned / running", n("planned")], ["completed", "Completed", n("completed")]].map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
+      '<span class="grow"></span><select id="pl-kf">' + KINDS.map(function (k) { return opt(k[0], k[1], s.kind || ""); }).join("") + "</select>" +
+      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["name|1", "Name A–Z"], ["count|-1", "Most materials"], ["status|1", "Planned first"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
       '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
     $("#pl-addc").onclick = function () { editCampaign(); };
     $("#pl-chips").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (b) { s.filter = b.dataset.f; saveUI(); vCampaigns(); } };
-    $("#pl-lf").onchange = function (e) { s.length = e.target.value; saveUI(); vCampaigns(); };
+    $("#pl-kf").onchange = function (e) { s.kind = e.target.value; saveUI(); vCampaigns(); };
     wireCommon(s, vCampaigns);
-    var C = function (id) { return db.campaigns.find(function (c) { return c.id === id; }); };
+    var C = function (id) { return camps().find(function (c) { return c.id === id; }); };
     $$("#pl-view [data-e]").forEach(function (b) { b.onclick = function () { editCampaign(C(b.dataset.e)); }; });
     $$("#pl-view [data-t]").forEach(function (b) { b.onclick = function (ev) { ev.stopPropagation(); toggleDone(C(b.dataset.t)); }; });
     $$("#pl-view [data-d]").forEach(function (b) {
@@ -473,38 +500,47 @@
     $$("#pl-view .covers [data-m]").forEach(function (l) { l.onclick = function () { showMaterial(l.dataset.m); }; });
   }
   function toggleDone(c) {
-    if (c.status === "completed") { c.status = "planned"; delete c.done; addLog("Reopened <b>" + esc(c.name) + "</b>"); toast("Reopened"); }
-    else { c.status = "completed"; c.done = Date.now(); addLog("Completed <b>" + esc(c.name) + "</b> — " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + " marked used"); toast("Completed · " + c.items.length + " marked used"); }
+    if (c.status === "completed") { c.status = "planned"; c.label = ""; delete c.done; addLog("Reopened <b>" + esc(c.name) + "</b>"); toast("Reopened"); }
+    else { c.status = "completed"; c.label = ""; c.done = Date.now(); addLog("Completed <b>" + esc(c.name) + "</b> — " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + " marked used"); toast("Completed · " + c.items.length + " marked used"); }
     saveSoon(); render();
   }
   function editCampaign(c, preset) {
+    var isSite = !!(c && c.site);
     var items = c ? c.items.map(function (i) { return Object.assign({}, i); }) : (preset || []);
     var avail = db.materials.filter(function (m) { return !m.pass; }).sort(function (a, b) { return (a.type === "Core Rulebook" ? 0 : 1) - (b.type === "Core Rulebook" ? 0 : 1) || a.title.localeCompare(b.title); });
     var len = (c && c.length) || "Short", st = (c && c.status) || "planned";
-    open('<button type="button" class="x" data-close>×</button><h2>' + (c ? "Edit campaign" : "New campaign") + "</h2>" +
-      '<div class="pl-form"><label class="f full">Name<input type="text" id="cn" value="' + esc(c && c.name) + '" placeholder="Working title…"></label>' +
-      '<div class="full"><span class="lbl">Length</span><div class="pl-chips" id="cl">' + LENGTHS.map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + ' <span class="c">' + l[1] + "</span></button>"; }).join("") + "</div></div>" +
-      '<div class="full"><span class="lbl">Status</span><div class="pl-chips" id="cs">' + ["planned", "completed"].map(function (k) { return '<button type="button" class="pl-chip ' + (st === k ? "on" : "") + '" data-s="' + k + '">' + k[0].toUpperCase() + k.slice(1) + "</button>"; }).join("") + "</div></div>" +
-      '<label class="f full">Pitch<textarea id="cp" rows="2">' + esc(c && c.pitch) + "</textarea></label>" +
-      '<div class="full"><span class="lbl">Materials <small>one core rulebook and any number of supplements</small></span><input type="search" id="cf" placeholder="Filter…" style="margin:6px 0"><div class="pl-pick" id="cpick">' +
+    var pick = '<div class="full"><span class="lbl">Materials <small>' + (isSite ? "saved on the site; the Shelf shows this table under “Featured in”" : "one core rulebook and any number of supplements") + '</small></span><input type="search" id="cf" placeholder="Filter…" style="margin:6px 0"><div class="pl-pick" id="cpick">' +
       (avail.length ? avail.map(function (m) {
         var it = items.find(function (i) { return i.id === m.id; });
-        return '<label data-t="' + esc((m.title + " " + (m.system || "")).toLowerCase()) + '"><input type="checkbox" value="' + m.id + '" ' + (it ? "checked" : "") + ">" + cov(m) + "<span>" + esc(m.title) + " <small>" + esc(m.type) + '</small></span><select data-r="' + m.id + '"><option value="core" ' + ((it ? it.role === "core" : m.type === "Core Rulebook") ? "selected" : "") + '>Core rules</option><option value="supp" ' + ((it ? it.role === "supp" : m.type !== "Core Rulebook") ? "selected" : "") + ">Supplement</option></select></label>";
-      }).join("") : '<p class="pl-dim" style="padding:10px">Add materials first.</p>') + "</div></div></div>" +
+        return '<label data-t="' + esc((m.title + " " + (m.system || "")).toLowerCase()) + '"><input type="checkbox" value="' + m.id + '" ' + (it ? "checked" : "") + ">" + cov(m) + "<span>" + esc(m.title) + " <small>" + esc(m.type) + "</small></span>" +
+          (isSite ? "<i></i>" : '<select data-r="' + m.id + '"><option value="core" ' + ((it ? it.role === "core" : m.type === "Core Rulebook") ? "selected" : "") + '>Core rules</option><option value="supp" ' + ((it ? it.role === "supp" : m.type !== "Core Rulebook") ? "selected" : "") + ">Supplement</option></select>") + "</label>";
+      }).join("") : '<p class="pl-dim" style="padding:10px">Add materials first.</p>') + "</div></div>";
+    open('<button type="button" class="x" data-close>×</button><h2>' + (isSite ? esc(c.name) : c ? "Edit campaign" : "New planned campaign") + "</h2>" +
+      '<div class="pl-form">' + (isSite ? '<p class="full pl-dim">' + esc(c.label) + (c.sys ? " · " + esc(c.sys) : "") + ' · <a class="pl-shelf-link" href="' + (c.kind === "campaign" ? "/campaigns/" + esc(c.slug) + "/" : c.href) + '">Open on the site ↗</a></p>' :
+        '<label class="f full">Name<input type="text" id="cn" value="' + esc(c && c.name) + '" placeholder="Working title…"></label>' +
+        '<div class="full"><span class="lbl">Length</span><div class="pl-chips" id="cl">' + LENGTHS.map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + ' <span class="c">' + l[1] + "</span></button>"; }).join("") + "</div></div>" +
+        '<div class="full"><span class="lbl">Status</span><div class="pl-chips" id="cs">' + ["planned", "completed"].map(function (k) { return '<button type="button" class="pl-chip ' + (st === k ? "on" : "") + '" data-s="' + k + '">' + k[0].toUpperCase() + k.slice(1) + "</button>"; }).join("") + "</div></div>" +
+        '<label class="f full">Pitch<textarea id="cp" rows="2">' + esc(c && c.pitch) + "</textarea></label>") + pick + "</div>" +
       '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="csave">' + (c ? "Save" : "Create") + "</button></div>");
-    $("#cl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#cl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
-    $("#cs").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; st = b.dataset.s; $$("#cs .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    if ($("#cl")) $("#cl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#cl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    if ($("#cs")) $("#cs").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; st = b.dataset.s; $$("#cs .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
     $("#cf").oninput = function (e) { var q = e.target.value.toLowerCase(); $$("#cpick label").forEach(function (l) { l.style.display = l.dataset.t.indexOf(q) >= 0 ? "" : "none"; }); };
-    $("#csave").onclick = function () {
+    $("#csave").onclick = async function () {
+      var sel = $$("#cpick input:checked").map(function (i) { var r = $('[data-r="' + i.value + '"]'); var m = mat(i.value); return { id: i.value, role: r ? r.value : (m && m.type === "Core Rulebook" ? "core" : "supp") }; });
+      if (isSite) {
+        var before = {}; c.items.forEach(function (i) { before[i.id] = 1; });
+        sel.filter(function (i) { return !before[i.id]; }).forEach(function (i) { addLog("Assigned <b>" + esc(mat(i.id).title) + "</b> to <b>" + esc(c.name) + "</b>"); });
+        c.items = sel; close(); render(); toast("Saving…"); await commitItems(c); saveSoon(); toast("Saved. The Shelf updates once the site rebuilds.", 6000);
+        return;
+      }
       var name = $("#cn").value.trim();
       if (!name) { $("#cn").focus(); toast("Give it a name"); return; }
-      var sel = $$("#cpick input:checked").map(function (i) { return { id: i.value, role: $('[data-r="' + i.value + '"]').value }; });
       var o = Object.assign({ id: uid(), added: Date.now() }, c || {}, { name: name, length: len, status: st, pitch: $("#cp").value.trim(), items: sel });
       if (st === "completed" && !o.done) o.done = Date.now();
       if (st === "planned") delete o.done;
       if (c) {
-        var before = {}; c.items.forEach(function (i) { before[i.id] = 1; });
-        sel.filter(function (i) { return !before[i.id]; }).forEach(function (i) { addLog("Assigned <b>" + esc(mat(i.id).title) + "</b> to <b>" + esc(name) + "</b>"); });
+        var bf = {}; c.items.forEach(function (i) { bf[i.id] = 1; });
+        sel.filter(function (i) { return !bf[i.id]; }).forEach(function (i) { addLog("Assigned <b>" + esc(mat(i.id).title) + "</b> to <b>" + esc(name) + "</b>"); });
         if (c.status !== st) addLog((st === "completed" ? "Completed" : "Reopened") + " <b>" + esc(name) + "</b>");
         Object.assign(c, o);
       } else { db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")"); }
@@ -525,7 +561,7 @@
     var M = db.materials, c = counts(), tot = M.length || 1, owned = M.filter(function (m) { return m.own && m.own.length; }).length;
     var sysCount = {}; M.forEach(function (m) { if (m.system) sysCount[m.system] = (sysCount[m.system] || 0) + 1; });
     var topSys = Object.keys(sysCount).map(function (k) { return [k, sysCount[k]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6), maxS = topSys[0] ? topSys[0][1] : 1;
-    var byLen = LENGTHS.map(function (l) { return [l[0], db.campaigns.filter(function (x) { return x.length === l[0]; }).length]; }), maxL = Math.max.apply(null, [1].concat(byLen.map(function (x) { return x[1]; })));
+    var byLen = LENGTHS.map(function (l) { return [l[0], db.campaigns.concat(site.filter(function (x) { return x.kind === 'oneshot'; }).map(function (x) { return { length: 'One-Shot' }; })).filter(function (x) { return x.length === l[0]; }).length]; }), maxL = Math.max.apply(null, [1].concat(byLen.map(function (x) { return x[1]; })));
     var byType = TYPES.map(function (t) { var r = { t: t }; ST.forEach(function (s) { r[s] = 0; }); M.filter(function (m) { return m.type === t; }).forEach(function (m) { r[status(m)]++; }); return r; }).filter(function (r) { return ST.some(function (s) { return r[s]; }); });
     var z = function (v) { return v ? "<td>" + v + "</td>" : '<td class="z">·</td>'; };
     $("#pl-view").innerHTML =
