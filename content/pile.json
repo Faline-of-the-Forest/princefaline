@@ -932,10 +932,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/307505/dishonored-the-roleplaying-game-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "cbl7jrrhmm42",
+      "added": 1796249590130,
+      "title": "Deadlands: The Weird West - Core Rules",
+      "type": "Setting",
+      "system": "Savage Worlds",
+      "edition": "SWADE",
+      "link": "https://www.drivethrurpg.com/en/product/590050/deadlands-the-weird-west-core-rules-2020",
+      "desc": "Deadlands is the premier Weird West roleplaying game of action-packed horror. It includes all the Edges, gear, infernal devices, and powers players need to blast the tarnation out of those creepy crawlies.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27/590050.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/590050/deadlands-the-weird-west-core-rules-2020"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Deadlands: The Weird West - Core Rules</b>",
+      "at": 1796249590130
+    },
     {
       "t": "Added <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
       "at": 1796249371143
