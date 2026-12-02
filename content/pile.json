@@ -986,10 +986,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/333585/cyberpunk-red"
       },
       "read": false
+    },
+    {
+      "id": "tovfb64hqoup",
+      "added": 1796249780305,
+      "title": "Castle Falkenstein",
+      "type": "Core Rulebook",
+      "system": "Castle Falkenstein",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/2370/castle-falkenstein",
+      "desc": "An amazing journey into a place where Dragons and Steampower rule the skies, Faerie Lords duel atop the battlements, and where the forces of Wizardry and Magick meet the gaslight streets of the Victorian Age.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/2370.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/2370/castle-falkenstein"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Castle Falkenstein</b>",
+      "at": 1796249780305
+    },
     {
       "t": "Added <b>Cyberpunk RED</b>",
       "at": 1796249711471
