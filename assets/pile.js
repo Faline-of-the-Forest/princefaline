@@ -1,0 +1,557 @@
+/* The Pile — Prince Faline's RPG Diaries.
+   Admin-only reading list: every book that caught my eye, which table it is
+   bound for, and what I thought of it. The page itself is public but empty;
+   the data comes from /api/pile with the sign-in token, so only a signed-in
+   admin ever sees it.
+
+   Shelf link: a reviewed material IS a Shelf review (content/reviews/*.json).
+   Reviews are read from, and written back to, the same /api/review endpoint the
+   Shelf's own edit form uses, so the two never drift apart. Everything else
+   (owned, read, passed, campaigns, the log) lives in content/pile.json. */
+(function () {
+  "use strict";
+  var TOKEN_KEY = "pf-admin-token", UIKEY = "pf-pile-ui";
+  var root = document.getElementById("pile");
+  if (!root) return;
+
+  /* ---------- constants ---------- */
+  var TYPES = ["Core Rulebook", "Setting", "Module", "Supplement", "Bestiary", "Toolkit / GM Aid", "Player Option", "Zine", "Quickstart", "Other"];
+  var OWN = ["Physical", "Google Drive", "DriveThruRPG", "itch.io"];
+  var LENGTHS = [["One-Shot", "1 session"], ["Short", "3–5 sessions"], ["Medium", "6–8 sessions"], ["Long", "9–15 sessions"], ["Epic", "16–30 sessions"]];
+  var LORD = LENGTHS.map(function (l) { return l[0]; });
+  var ST = ["unread", "read", "assigned", "used", "passed"];
+  var ST_COL = { unread: "#a99b78", read: "#6f9bbd", assigned: "#9fbf6c", used: "#d1a84a", passed: "#6d6650" };
+  // The Shelf only knows four kinds of material; the Pile keeps its finer one alongside.
+  var TO_SHELF = { "Core Rulebook": "System", Setting: "Supplement", Module: "Module", Supplement: "Supplement", Bestiary: "Supplement", "Toolkit / GM Aid": "Resource", "Player Option": "Supplement", Zine: "Resource", Quickstart: "Module", Other: "Resource" };
+  var FROM_SHELF = { System: "Core Rulebook", Module: "Module", Supplement: "Supplement", Resource: "Toolkit / GM Aid" };
+  var ICON = {
+    grid: '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="1" width="6" height="6" rx="1"/><rect x="9" y="1" width="6" height="6" rx="1"/><rect x="1" y="9" width="6" height="6" rx="1"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>',
+    list: '<svg viewBox="0 0 16 16" fill="currentColor"><rect x="1" y="2" width="14" height="2" rx="1"/><rect x="1" y="7" width="14" height="2" rx="1"/><rect x="1" y="12" width="14" height="2" rx="1"/></svg>'
+  };
+
+  /* ---------- state ---------- */
+  var db = { materials: [], campaigns: [], log: [] };
+  var shelf = {};                 // slug -> review record, as the Shelf has it
+  var loaded = false, dirty = false, saveT = 0, saving = false;
+  var ui = Object.assign({
+    view: "materials",
+    m: { layout: "grid", filter: "active", type: "", system: "", own: "", sort: "added", dir: -1, q: "" },
+    c: { layout: "grid", filter: "all", length: "", sort: "length", dir: 1, q: "" }
+  }, JSON.parse(localStorage.getItem(UIKEY) || "{}"));
+  function saveUI() { try { localStorage.setItem(UIKEY, JSON.stringify(ui)); } catch (e) {} }
+
+  /* ---------- helpers ---------- */
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var uid = function () { return Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4); };
+  var token = function () { try { return localStorage.getItem(TOKEN_KEY) || ""; } catch (e) { return ""; } };
+  var mat = function (id) { return db.materials.find(function (m) { return m.id === id; }); };
+  var campsFor = function (id) { return db.campaigns.filter(function (c) { return c.items.some(function (i) { return i.id === id; }); }); };
+  var revOf = function (m) { return m.shelf ? shelf[m.shelf] : null; };
+  var isRev = function (m) { return !!revOf(m); };
+  function status(m) {
+    if (m.pass) return "passed";
+    var cs = campsFor(m.id);
+    if (cs.some(function (c) { return c.status === "completed"; })) return "used";
+    if (cs.length) return "assigned";
+    return m.read || isRev(m) ? "read" : "unread";
+  }
+  var stars = function (n) { n = n || 0; return '<span class="pl-stars">' + "★".repeat(n) + '<span class="o">' + "★".repeat(5 - n) + "</span></span>"; };
+  var pill = function (s) { return '<span class="pl-pill ' + s + '">' + s + "</span>"; };
+  var fmtD = function (t) { return new Date(t).toLocaleDateString(undefined, { day: "numeric", month: "short" }); };
+  var curMonth = function () { var d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 60000).toISOString().slice(0, 7); };
+  function addLog(t) { db.log.unshift({ t: t, at: Date.now() }); db.log = db.log.slice(0, 80); }
+  var toastEl, toastT;
+  function toast(t, ms) {
+    if (!toastEl) { toastEl = document.createElement("div"); toastEl.className = "pf-toast"; document.body.appendChild(toastEl); }
+    toastEl.textContent = t; toastEl.classList.add("on");
+    clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove("on"); }, ms || 2400);
+  }
+  function cov(m, cls) {
+    return '<div class="pl-cov ' + (cls || "") + '" ' + (m ? 'data-m="' + m.id + '"' : "") + ' title="' + esc(m && m.title) + '">' +
+      (m && m.img ? '<img src="' + esc(m.img) + '" alt="">' : esc(((m && m.title) || "").slice(0, 24))) + "</div>";
+  }
+
+  /* ---------- API ---------- */
+  async function api(method, url, body) {
+    var res = await fetch(url, {
+      method: method,
+      headers: Object.assign({ authorization: "Bearer " + token() }, body ? { "content-type": "application/json" } : {}),
+      body: body ? JSON.stringify(body) : undefined
+    });
+    var out = await res.json().catch(function () { return {}; });
+    if (res.status === 401) {
+      var so = document.getElementById("pf-signout"); if (so) so.click();
+      throw new Error("Your sign-in has expired. Sign in again.");
+    }
+    if (!res.ok || out.error) throw new Error(out.error || res.status + " error");
+    return out;
+  }
+  function fileToBase64(file) {
+    return new Promise(function (resolve, reject) {
+      var r = new FileReader();
+      r.onload = function () { resolve(String(r.result).split(",")[1]); };
+      r.onerror = reject; r.readAsDataURL(file);
+    });
+  }
+  // Covers are shrunk before upload so the repo doesn't fill up with phone-camera originals.
+  function shrinkToBase64(file, max) {
+    return new Promise(function (resolve, reject) {
+      var fr = new FileReader();
+      fr.onerror = reject;
+      fr.onload = function () {
+        var im = new Image();
+        im.onerror = reject;
+        im.onload = function () {
+          var s = Math.min(1, max / Math.max(im.width, im.height));
+          var c = document.createElement("canvas");
+          c.width = Math.round(im.width * s); c.height = Math.round(im.height * s);
+          c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+          resolve(c.toDataURL("image/jpeg", 0.85).split(",")[1]);
+        };
+        im.src = fr.result;
+      };
+      fr.readAsDataURL(file);
+    });
+  }
+  async function uploadCover(file, title) {
+    var name = "pile-" + String(title || "cover").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".jpg";
+    var up = await api("POST", "/api/upload-image", { filename: name, base64: await shrinkToBase64(file, 700) });
+    return up.path;
+  }
+
+  /* ---------- persistence: the pile file, batched so one burst of clicks is one commit ---------- */
+  function setSync(t) { var e = $("#pl-sync"); if (e) e.textContent = t; }
+  function saveSoon() { dirty = true; setSync("Unsaved…"); clearTimeout(saveT); saveT = setTimeout(flush, 1800); }
+  async function flush() {
+    clearTimeout(saveT);
+    if (saving) { saveT = setTimeout(flush, 600); return; }
+    if (!dirty) return;
+    saving = true; dirty = false; setSync("Saving…");
+    try {
+      await api("POST", "/api/pile", { pile: { materials: db.materials, campaigns: db.campaigns, log: db.log } });
+      setSync(dirty ? "Unsaved…" : "Saved");
+    } catch (e) { dirty = true; setSync("Not saved"); toast("Couldn't save the Pile: " + e.message, 6000); }
+    saving = false;
+    if (dirty && !saveT) saveT = setTimeout(flush, 1800);
+  }
+  addEventListener("beforeunload", function (e) { if (dirty || saving) { e.preventDefault(); e.returnValue = ""; } });
+
+  /* ---------- boot ---------- */
+  function gate() {
+    loaded = false;
+    root.innerHTML = '<header class="page-h"><h1>The Pile</h1><p>The reading list behind the Shelf. Private: sign in to open it.</p>' +
+      '<button type="button" class="pl-btn" id="pl-gate">Sign in</button></header>';
+    $("#pl-gate").onclick = function () { var b = document.getElementById("pf-signin"); if (b) b.click(); };
+  }
+  async function boot() {
+    if (!document.body.classList.contains("admin") || !token()) return gate();
+    if (loaded) return;
+    root.innerHTML = '<header class="page-h"><h1>The Pile</h1><p>Opening…</p></header>';
+    try {
+      var got = await Promise.all([api("GET", "/api/pile"), api("GET", "/api/list?type=reviews&full=1")]);
+      sync(got[0].pile || {}, got[1].items || []);
+      loaded = true;
+      shell(); render();
+      if (dirty) saveSoon();
+    } catch (e) {
+      root.innerHTML = '<header class="page-h"><h1>The Pile</h1><p>' + esc(e.message) + '</p><button type="button" class="pl-btn" id="pl-retry">Try again</button></header>';
+      $("#pl-retry").onclick = boot;
+    }
+  }
+  // Reviews win for what they own (title, edition, system, blurb, cover, stars, thoughts);
+  // the pile file owns the rest. Shelf entries with no pile record get one; a pile record
+  // whose review was deleted from the Shelf simply becomes an unreviewed material.
+  function sync(pile, reviews) {
+    shelf = {};
+    reviews.forEach(function (r) { shelf[r.slug] = r; });
+    db.materials = (pile.materials || []).map(function (m) { if (m.shelf && !shelf[m.shelf]) delete m.shelf; return m; });
+    db.campaigns = (pile.campaigns || []).map(function (c) { c.status = c.status || "planned"; c.items = c.items || []; return c; });
+    db.log = pile.log || [];
+    var linked = {};
+    db.materials.forEach(function (m) { if (m.shelf) linked[m.shelf] = m; });
+    reviews.forEach(function (r) {
+      var m = linked[r.slug];
+      if (!m) {
+        m = { id: "s-" + r.slug, shelf: r.slug, own: [], ownLinks: {}, read: true, added: Date.parse(String(r.date || "").slice(0, 7) + "-01") || Date.now() };
+        db.materials.push(m); dirty = true;
+      }
+      m.title = r.t; m.edition = r.ed || ""; m.system = r.sys || "";
+      m.desc = r.verdict || ""; m.img = r.cover || m.img || "";
+      if (!m.type || TO_SHELF[m.type] !== r.type) m.type = FROM_SHELF[r.type] || "Other";
+    });
+  }
+  function shell() {
+    root.innerHTML = '<header class="page-h"><h1 id="pl-title"></h1><p id="pl-sub"></p></header>' +
+      '<div class="pl-stats" id="pl-stats"></div>' +
+      '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
+      '<div id="pl-view"></div>' +
+      '<footer class="pl-foot"><span id="pl-sync">Saved</span> · <button type="button" id="pl-exp">Export backup</button> · <button type="button" id="pl-imp">Import backup</button><input type="file" id="pl-impf" accept="application/json" hidden></footer>';
+    $("#pl-tabs").onclick = function (e) { var b = e.target.closest("button"); if (!b) return; ui.view = b.dataset.v; saveUI(); render(); };
+    $("#pl-exp").onclick = function () {
+      var b = new Blob([JSON.stringify(db, null, 1)], { type: "application/json" });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(b);
+      a.download = "the-pile-" + new Date().toISOString().slice(0, 10) + ".json"; a.click();
+    };
+    $("#pl-imp").onclick = function () { $("#pl-impf").click(); };
+    $("#pl-impf").onchange = function (e) {
+      var f = e.target.files[0]; if (!f) return;
+      f.text().then(function (t) {
+        try {
+          var d = JSON.parse(t); if (!d.materials) throw 0;
+          if (!confirm("Replace the Pile with this backup? Shelf reviews are not touched.")) return;
+          sync({ materials: d.materials, campaigns: d.campaigns, log: d.log }, Object.keys(shelf).map(function (k) { return shelf[k]; }));
+          saveSoon(); render(); toast("Backup restored");
+        } catch (x) { toast("That file isn't a backup from the Pile"); }
+      });
+    };
+  }
+
+  /* ---------- routing / hero ---------- */
+  function counts() {
+    var c = { unread: 0, read: 0, assigned: 0, used: 0, passed: 0 };
+    db.materials.forEach(function (m) { c[status(m)]++; });
+    c.unused = c.unread + c.read + c.assigned;
+    c.reviewed = db.materials.filter(isRev).length;
+    c.usedNoRev = db.materials.filter(function (m) { return status(m) === "used" && !isRev(m); }).length;
+    return c;
+  }
+  function render() {
+    if (!loaded) return;
+    $$("#pl-tabs button").forEach(function (b) { b.classList.toggle("on", b.dataset.v === ui.view); });
+    var cnt = counts();
+    var H = { materials: ["The Pile", "Every book that caught my eye, owned or wished for. Reviewed ones live on the Shelf too."],
+      campaigns: ["Tables to come", "The tables the pile is bound for, planned and completed."],
+      passed: ["Passed", "Left on the shelf, and why."], log: ["The Log", "The state of the pile."] }[ui.view];
+    $("#pl-title").textContent = H[0]; $("#pl-sub").textContent = H[1];
+    $("#pl-stats").innerHTML = ui.view === "log" ? "" : [["In the pile", db.materials.length], ["Unread", cnt.unread], ["Unused", cnt.unused], ["Used", cnt.used], ["Reviewed", cnt.reviewed], ["Campaigns", db.campaigns.length]]
+      .map(function (p) { return "<div><b>" + p[1] + "</b>" + p[0] + "</div>"; }).join("");
+    ({ materials: vMaterials, campaigns: vCampaigns, passed: vPassed, log: vLog })[ui.view]();
+  }
+
+  /* ---------- shared controls ---------- */
+  var seg = function (cur) { return '<div class="pl-seg" id="pl-layout"><button type="button" data-l="grid" class="' + (cur === "grid" ? "on" : "") + '" title="Grid">' + ICON.grid + '</button><button type="button" data-l="list" class="' + (cur === "list" ? "on" : "") + '" title="List">' + ICON.list + "</button></div>"; };
+  var opt = function (v, l, cur) { return '<option value="' + esc(v) + '" ' + (cur === v ? "selected" : "") + ">" + esc(l) + "</option>"; };
+  function sortBy(list, key, dir, get) { return list.sort(function (a, b) { var x = get(a, key), y = get(b, key); return (typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y))) * dir; }); }
+  function wireCommon(state, rerender) {
+    $("#pl-layout").onclick = function (e) { var b = e.target.closest("button"); if (b) { state.layout = b.dataset.l; saveUI(); rerender(); } };
+    $("#pl-q").oninput = function (e) { state.q = e.target.value; var p = e.target.selectionStart; rerender(); var n = $("#pl-q"); n.focus(); n.setSelectionRange(p, p); };
+    $("#pl-sort").onchange = function (e) { var kd = e.target.value.split("|"); state.sort = kd[0]; state.dir = +kd[1]; saveUI(); rerender(); };
+    $$("th[data-k]").forEach(function (th) { th.onclick = function () { var k = th.dataset.k; if (state.sort === k) state.dir *= -1; else { state.sort = k; state.dir = 1; } saveUI(); rerender(); }; });
+  }
+  var th = function (state, k, l, cls) { return '<th data-k="' + k + '" class="' + (cls || "") + " " + (state.sort === k ? "s" + (state.dir > 0 ? " asc" : "") : "") + '">' + l + "</th>"; };
+
+  /* ---------- materials ---------- */
+  function mGet(m, k) {
+    return { added: m.added, title: m.title.toLowerCase(), system: (m.system || "~").toLowerCase(), type: TYPES.indexOf(m.type), status: ST.indexOf(status(m)), rev: isRev(m) ? (revOf(m).stars || 0) + 1 : 0, camps: campsFor(m.id).length }[k];
+  }
+  function vMaterials() {
+    var s = ui.m, cnt = counts();
+    var list = db.materials.filter(function (m) {
+      var st = status(m);
+      if (s.filter === "active") return st !== "passed";
+      if (s.filter === "unused") return ["unread", "read", "assigned"].indexOf(st) >= 0;
+      if (s.filter === "reviewed") return isRev(m);
+      if (s.filter === "usednorev") return st === "used" && !isRev(m);
+      if (s.filter === "notrev") return st !== "passed" && !isRev(m);
+      return st === s.filter;
+    });
+    if (s.type) list = list.filter(function (m) { return m.type === s.type; });
+    if (s.system) list = list.filter(function (m) { return m.system === s.system; });
+    if (s.own === "owned") list = list.filter(function (m) { return m.own && m.own.length; });
+    if (s.own === "wish") list = list.filter(function (m) { return !(m.own && m.own.length); });
+    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (m) { return [m.title, m.system, m.edition].join(" ").toLowerCase().indexOf(q) >= 0; }); }
+    sortBy(list, s.sort, s.dir, mGet);
+    var systems = db.materials.map(function (m) { return m.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort();
+    var F = [["active", "All", db.materials.length - cnt.passed], ["unused", "Unused", cnt.unused], ["unread", "Unread", cnt.unread], ["read", "Read", cnt.read], ["assigned", "Assigned", cnt.assigned], ["used", "Used", cnt.used], ["reviewed", "Reviewed", cnt.reviewed], ["usednorev", "Used, not reviewed", cnt.usedNoRev], ["notrev", "Not reviewed", db.materials.length - cnt.passed - cnt.reviewed]];
+    var body;
+    if (!list.length) body = '<div class="pl-empty">' + (db.materials.length ? "Nothing matches these filters." : "The pile is empty. Add the first book that caught your eye.") + "</div>";
+    else if (s.layout === "grid") body = '<div class="pl-grid">' + list.map(tome).join("") + "</div>";
+    else body = '<table class="pl-list"><thead><tr><th></th>' + th(s, "title", "Title") + th(s, "type", "Type", "hide-m") + th(s, "system", "System", "hide-m") + '<th class="hide-m">Owned</th>' + th(s, "camps", "Campaigns", "hide-m") + th(s, "status", "Status") + th(s, "rev", "Review") + th(s, "added", "Added", "hide-m") + "</tr></thead><tbody>" +
+      list.map(function (m) {
+        var r = revOf(m);
+        return '<tr class="r" data-id="' + m.id + '"><td>' + (m.img ? '<img class="thumb" src="' + esc(m.img) + '" alt="">' : '<span class="thumb"></span>') + '</td><td class="t">' + esc(m.title) + '</td><td class="hide-m">' + esc(m.type) + '</td><td class="hide-m">' + esc(m.system) + '</td><td class="hide-m">' + (esc((m.own || []).join(", ")) || "—") + '</td><td class="hide-m">' + (campsFor(m.id).map(function (c) { return esc(c.name); }).join(", ") || "—") + "</td><td>" + pill(status(m)) + "</td><td>" + (r ? stars(r.stars) : '<span class="pl-dim">—</span>') + '</td><td class="hide-m">' + fmtD(m.added) + "</td></tr>";
+      }).join("") + "</tbody></table>";
+    $("#pl-view").innerHTML =
+      '<div class="pl-head"><h2>Materials</h2><button type="button" class="pl-btn dash" id="pl-add">+ New material</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
+      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + F.map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
+      '<span class="grow"></span><select id="pl-tf">' + opt("", "All types", s.type) + TYPES.map(function (t) { return opt(t, t, s.type); }).join("") + "</select>" +
+      '<select id="pl-sf">' + opt("", "All systems", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
+      '<select id="pl-of">' + opt("", "Owned + wishlist", s.own) + opt("owned", "Owned", s.own) + opt("wish", "Wishlist", s.own) + "</select>" +
+      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "System"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
+      '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
+    $("#pl-add").onclick = function () { editMaterial(); };
+    $("#pl-chips").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (b) { s.filter = b.dataset.f; saveUI(); vMaterials(); } };
+    $("#pl-tf").onchange = function (e) { s.type = e.target.value; saveUI(); vMaterials(); };
+    $("#pl-sf").onchange = function (e) { s.system = e.target.value; saveUI(); vMaterials(); };
+    $("#pl-of").onchange = function (e) { s.own = e.target.value; saveUI(); vMaterials(); };
+    wireCommon(s, vMaterials);
+    $$("#pl-view [data-id]").forEach(function (t) { t.onclick = function () { showMaterial(t.dataset.id); }; });
+  }
+  function tome(m) {
+    var s = status(m), r = revOf(m);
+    return '<div class="pl-tome ' + (s === "passed" ? "dim" : "") + '" data-id="' + m.id + '"><div class="tile">' + (m.img ? '<img src="' + esc(m.img) + '" alt="" loading="lazy">' : '<div class="ph">' + esc(m.title) + "</div>") + pill(s) + (r ? '<span class="pl-revb">★ ' + (r.stars || "–") + " Shelf</span>" : "") + "</div>" +
+      "<h3>" + esc(m.title) + (m.edition ? ' <span class="pl-ed">' + esc(m.edition) + "</span>" : "") + '</h3><div class="meta">' + esc(m.type) + (m.system ? " · " + esc(m.system) : "") + "</div></div>";
+  }
+
+  /* ---------- material detail ---------- */
+  var row = function (k, v, raw) { return v ? "<dt>" + k + "</dt><dd>" + (raw ? v : esc(v)) + "</dd>" : ""; };
+  function showMaterial(id) {
+    var m = mat(id), s = status(m), cs = campsFor(id), r = revOf(m);
+    open('<button type="button" class="x" data-close>×</button>' +
+      '<div class="pl-detail"><div><div class="tile">' + (m.img ? '<img src="' + esc(m.img) + '" alt="">' : '<div class="ph">' + esc(m.title) + "</div>") + "</div></div>" +
+      "<div>" + pill(s) + "<h2>" + esc(m.title) + (m.edition ? ' <span class="pl-ed">' + esc(m.edition) + "</span>" : "") + "</h2>" +
+      '<dl class="pl-kv">' + row("Type", m.type) + row("System", m.system) +
+      row("Owned", m.own && m.own.length ? m.own.map(function (o) { return m.ownLinks && m.ownLinks[o] ? '<a href="' + esc(m.ownLinks[o]) + '" target="_blank" rel="noopener">' + esc(o) + " ↗</a>" : esc(o); }).join(", ") : "Wishlist", true) +
+      (m.link ? row("Link", '<a href="' + esc(m.link) + '" target="_blank" rel="noopener">' + esc(m.link.replace(/^https?:\/\//, "").slice(0, 46)) + "</a>", true) : "") +
+      row("Campaigns", cs.map(function (c) { return esc(c.name) + " " + pill(c.status); }).join("<br>"), true) +
+      (m.pass ? row("Passed", m.pass.why) : "") + "</dl>" +
+      (r ? '<div class="pl-revbox"><div class="top"><span class="pl-pill shelf">On the Shelf</span>' + stars(r.stars) + '<span class="pl-dim">' + esc(r.date) + '</span><a href="/reviews/' + esc(r.slug) + '/" class="pl-shelf-link">Open it on the Shelf ↗</a></div>' + (r.body ? '<div class="body">' + esc(r.body) + "</div>" : "") + "</div>" : "") +
+      (m.desc ? '<div class="pl-desc">' + esc(m.desc) + "</div>" : "") +
+      '<div class="pl-acts">' + (m.pass ? '<button type="button" class="pl-btn ghost sm" id="unpass">Un-pass</button>' :
+        '<button type="button" class="pl-btn sm" id="assign">Add to campaign</button>' +
+        (r ? "" : '<button type="button" class="pl-btn ghost sm" id="readt">' + (m.read ? "Mark unread" : "Mark read") + "</button>") +
+        '<button type="button" class="pl-btn ghost sm" id="pass">Pass on it</button>') + "</div></div></div>" +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost sm l" id="del">Delete</button><button type="button" class="pl-btn ghost" id="edit">' + (r ? "Edit" : "Edit / Review") + "</button></div>");
+    bind("#edit", function () { editMaterial(m); });
+    bind("#del", function () { deleteMaterial(m); });
+    bind("#readt", function () { m.read = !m.read; addLog("Marked <b>" + esc(m.title) + "</b> " + (m.read ? "read" : "unread")); saveSoon(); render(); showMaterial(id); });
+    bind("#pass", function () { passMaterial(m); });
+    bind("#unpass", function () { delete m.pass; addLog("Reconsidered <b>" + esc(m.title) + "</b>"); saveSoon(); render(); showMaterial(id); });
+    bind("#assign", function () { assignTo(m); });
+  }
+  async function deleteMaterial(m) {
+    var msg = 'Delete "' + m.title + '"? It will also be removed from campaigns.' + (m.shelf ? "\n\nIt has a Shelf review, which is deleted too (it stays recoverable in the GitHub history)." : "");
+    if (!confirm(msg)) return;
+    try { if (m.shelf) { await api("DELETE", "/api/review?slug=" + encodeURIComponent(m.shelf)); delete shelf[m.shelf]; } }
+    catch (e) { toast("Couldn't remove the Shelf review: " + e.message, 6000); return; }
+    db.materials = db.materials.filter(function (x) { return x.id !== m.id; });
+    db.campaigns.forEach(function (c) { c.items = c.items.filter(function (i) { return i.id !== m.id; }); });
+    addLog("Removed <b>" + esc(m.title) + "</b>"); saveSoon(); close(); render();
+    if (m.shelf) toast("Deleted. The Shelf updates once the site rebuilds.", 6000);
+  }
+
+  /* ---------- material form ---------- */
+  function editMaterial(m) {
+    var e = m || { own: [], type: TYPES[0] }, r = m ? revOf(m) : null, img = e.img || "", file = null;
+    open('<button type="button" class="x" data-close>×</button><h2>' + (m ? "Edit material" : "New material") + "</h2>" +
+      '<form class="pl-form" id="mf" novalidate>' +
+      '<label class="f full">Title<input type="text" name="title" value="' + esc(e.title) + '"></label>' +
+      '<label class="f">Type<select name="type">' + TYPES.map(function (t) { return opt(t, t, e.type); }).join("") + "</select></label>" +
+      '<label class="f">System<input type="text" name="system" list="pl-systems" value="' + esc(e.system) + '"></label>' +
+      '<label class="f">Edition<input type="text" name="edition" value="' + esc(e.edition) + '"></label>' +
+      '<label class="f">Link<input type="url" name="link" value="' + esc(e.link) + '" placeholder="Store page, review…"></label>' +
+      '<div class="full"><span class="lbl">Cover image</span><div class="pl-imgpick"><div class="prev" id="prev">' + (img ? '<img src="' + esc(img) + '">' : "") + "</div>" +
+      '<div class="col"><input type="url" id="imgurl" placeholder="Paste an image URL…" value="' + esc(img) + '"><div><input type="file" id="imgfile" accept="image/*"> <button type="button" class="pl-btn ghost sm" id="imgclr">Clear</button></div><small>Uploads are shrunk and saved with the site.</small></div></div></div>' +
+      '<label class="f full">Description<textarea name="desc" rows="4" placeholder="What the book is…">' + esc(e.desc) + "</textarea></label>" +
+      '<div class="pl-revsec"><h3>Review <small>fill this in to put it on the Shelf</small></h3>' +
+      '<label class="f">Stars<select name="rating">' + opt("", "—", String(r ? r.stars || "" : "")) + [5, 4, 3, 2, 1].map(function (n) { return opt(String(n), "★".repeat(n), String(r ? r.stars || "" : "")); }).join("") + "</select></label>" +
+      '<label class="f">Reviewed<input type="month" name="rdate" value="' + esc(r ? String(r.date || "").slice(0, 7) : "") + '"></label>' +
+      '<label class="f full">Thoughts<textarea name="thoughts" rows="6" placeholder="Your review. Blank line between paragraphs.">' + esc(r && r.body) + "</textarea></label></div>" +
+      '<div class="full"><span class="lbl">Owned? Where?</span><div class="pl-ownrows">' + OWN.map(function (o) { return '<div class="ownrow"><label><input type="checkbox" name="own" value="' + o + '" ' + (e.own && e.own.indexOf(o) >= 0 ? "checked" : "") + "> " + o + '</label><input type="url" name="ol_' + o + '" placeholder="' + (o === "Physical" ? "Link (optional)" : "Link to it in " + o + " (optional)") + '" value="' + esc(e.ownLinks && e.ownLinks[o]) + '"></div>'; }).join("") + "</div></div>" +
+      '<div class="full pl-checks"><label><input type="checkbox" name="read" ' + (e.read || r ? "checked" : "") + "> I've read it</label></div>" +
+      '<datalist id="pl-systems">' + db.materials.map(function (x) { return x.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).map(function (s) { return '<option value="' + esc(s) + '">'; }).join("") + "</datalist></form>" +
+      '<div class="pl-foot-row"><span class="pl-err" id="pl-err"></span><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="savem">' + (m ? "Save" : "Add to the pile") + "</button></div>");
+    function setPrev() { $("#prev").innerHTML = img ? '<img src="' + esc(img) + '">' : ""; }
+    $("#imgurl").oninput = function (ev) { img = ev.target.value.trim(); file = null; setPrev(); };
+    $("#imgclr").onclick = function () { img = ""; file = null; $("#imgurl").value = ""; $("#imgfile").value = ""; setPrev(); };
+    $("#imgfile").onchange = function (ev) { var f = ev.target.files[0]; if (!f) return; file = f; img = URL.createObjectURL(f); $("#imgurl").value = ""; setPrev(); };
+    $("#savem").onclick = async function () {
+      var btn = this, fm = $("#mf"), d = new FormData(fm), err = $("#pl-err");
+      var title = (d.get("title") || "").trim();
+      if (!title) { err.textContent = "Give it a title."; $("[name=title]", fm).focus(); return; }
+      var rt = +d.get("rating") || 0, thoughts = (d.get("thoughts") || "").trim(), rdate = d.get("rdate") || "";
+      var wantRev = !!(rt || thoughts);
+      if (!wantRev && r && !confirm('Clearing the review takes "' + title + '" off the Shelf and deletes its review. Continue?')) return;
+      btn.disabled = true; err.textContent = "";
+      try {
+        var o = Object.assign({ id: uid(), added: Date.now() }, m || {});
+        ["title", "type", "system", "edition", "link", "desc"].forEach(function (k) { o[k] = (d.get(k) || "").trim(); });
+        if (file) img = await uploadCover(file, title);
+        o.img = img;
+        o.own = d.getAll("own"); o.ownLinks = {};
+        OWN.forEach(function (k) { var v = (d.get("ol_" + k) || "").trim(); if (v) { o.ownLinks[k] = v; if (o.own.indexOf(k) < 0) o.own.push(k); } });
+        o.read = !!d.get("read") || wantRev;
+        if (wantRev) {
+          var prev = o.shelf ? shelf[o.shelf] : null;
+          var data = { slug: o.shelf || "", t: o.title, ed: o.edition, sys: o.system || o.title, type: TO_SHELF[o.type] || "Resource", stars: rt, date: rdate || curMonth(),
+            tags: ((prev && prev.tags) || []).join(", "), verdict: o.desc, body: thoughts, cover: o.img };
+          var out = await api("POST", "/api/review", data);
+          o.shelf = out.slug;
+          shelf[out.slug] = Object.assign({}, prev || {}, data, { slug: out.slug, tags: (prev && prev.tags) || [], cover: data.cover || (prev && prev.cover) || "" });
+        } else if (o.shelf) {
+          await api("DELETE", "/api/review?slug=" + encodeURIComponent(o.shelf));
+          delete shelf[o.shelf]; delete o.shelf;
+        }
+        if (m) Object.assign(m, o); else db.materials.push(o);
+        addLog((m ? "Edited" : "Added") + " <b>" + esc(o.title) + "</b>" + (wantRev ? " (on the Shelf)" : ""));
+        saveSoon(); close(); render();
+        toast(wantRev ? "Saved. The Shelf updates once the site rebuilds." : m ? "Saved" : "Added to the pile", wantRev ? 6000 : 2400);
+      } catch (x) { err.textContent = x.message; btn.disabled = false; }
+    };
+  }
+
+  /* ---------- pass (one line) ---------- */
+  function passMaterial(m) {
+    open('<button type="button" class="x" data-close>×</button><h2>Pass on “' + esc(m.title) + "”</h2>" +
+      '<label class="f">Why, in one line<input type="text" id="pw" maxlength="160" placeholder="e.g. Too crunchy for my table"></label>' +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="pok">Pass</button></div>');
+    function go() {
+      var why = $("#pw").value.trim();
+      if (!why) { $("#pw").focus(); toast("Give one line of reason"); return; }
+      m.pass = { why: why, at: Date.now() };
+      var cs = campsFor(m.id); cs.forEach(function (c) { c.items = c.items.filter(function (i) { return i.id !== m.id; }); });
+      addLog("Passed on <b>" + esc(m.title) + "</b> — " + esc(why)); saveSoon(); close(); render();
+      toast("Passed" + (cs.length ? " and removed from campaigns" : ""));
+    }
+    $("#pok").onclick = go; $("#pw").onkeydown = function (e) { if (e.key === "Enter") go(); };
+    setTimeout(function () { $("#pw").focus(); }, 50);
+  }
+
+  /* ---------- assign ---------- */
+  function assignTo(m) {
+    var cs = db.campaigns;
+    open('<button type="button" class="x" data-close>×</button><h2>Add “' + esc(m.title) + "” to…</h2>" +
+      (cs.length ? '<div class="pl-pick">' + cs.map(function (c) {
+        var it = c.items.find(function (i) { return i.id === m.id; });
+        return '<label class="two"><input type="checkbox" data-c="' + c.id + '" ' + (it ? "checked" : "") + "><span>" + esc(c.name) + " <small>· " + esc(c.length) + " · " + c.status + '</small></span><select data-r="' + c.id + '"><option value="core" ' + (it && it.role === "core" ? "selected" : "") + '>Core rules</option><option value="supp" ' + (!it || it.role === "supp" ? "selected" : "") + ">Supplement</option></select></label>";
+      }).join("") + "</div>" : '<div class="pl-empty">No campaigns yet.</div>') +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn dash l" id="newc">+ New campaign with this</button><button type="button" class="pl-btn ghost" data-close>Cancel</button>' + (cs.length ? '<button type="button" class="pl-btn" id="aok">Save</button>' : "") + "</div>");
+    bind("#newc", function () { editCampaign(null, [{ id: m.id, role: m.type === "Core Rulebook" ? "core" : "supp" }]); });
+    bind("#aok", function () {
+      cs.forEach(function (c) {
+        var on = $('[data-c="' + c.id + '"]').checked, role = $('[data-r="' + c.id + '"]').value, has = c.items.find(function (i) { return i.id === m.id; });
+        if (on && !has) { c.items.push({ id: m.id, role: role }); addLog("Assigned <b>" + esc(m.title) + "</b> to <b>" + esc(c.name) + "</b>"); }
+        else if (on && has) has.role = role;
+        else if (!on && has) c.items = c.items.filter(function (i) { return i.id !== m.id; });
+      });
+      saveSoon(); render(); showMaterial(m.id); toast("Campaigns updated");
+    });
+  }
+
+  /* ---------- campaigns ---------- */
+  function cGet(c, k) { return { length: LORD.indexOf(c.length), name: c.name.toLowerCase(), added: c.added, status: c.status === "completed" ? 1 : 0, count: c.items.length, done: c.done || 0 }[k]; }
+  function vCampaigns() {
+    var s = ui.c;
+    var list = db.campaigns.filter(function (c) { return s.filter === "all" || c.status === s.filter; });
+    if (s.length) list = list.filter(function (c) { return c.length === s.length; });
+    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (c) { return (c.name + " " + (c.pitch || "") + " " + c.items.map(function (i) { var x = mat(i.id); return x ? x.title : ""; }).join(" ")).toLowerCase().indexOf(q) >= 0; }); }
+    sortBy(list, s.sort, s.dir, cGet);
+    var n = function (k) { return db.campaigns.filter(function (c) { return c.status === k; }).length; };
+    var items = function (c) { return c.items.slice().sort(function (a, b) { return (a.role === "core" ? 0 : 1) - (b.role === "core" ? 0 : 1); }); };
+    var body;
+    if (!list.length) body = '<div class="pl-empty">' + (db.campaigns.length ? "Nothing matches these filters." : "No campaigns planned. Start one, then bind books to it.") + "</div>";
+    else if (s.layout === "grid") body = '<div class="pl-camps">' + list.map(function (c) {
+      return '<div class="pl-camp ' + c.status + '"><div class="band"></div><div class="in"><div class="tagrow">' + pill(c.status) + "<span>" + esc(c.length) + " · " + esc((LENGTHS.find(function (l) { return l[0] === c.length; }) || [])[1] || "") + "</span>" + (c.done ? "<span>· done " + fmtD(c.done) + "</span>" : "") + "</div><h3>" + esc(c.name) + "</h3>" + (c.pitch ? "<p>" + esc(c.pitch) + "</p>" : "") +
+        '<div class="covers">' + (items(c).map(function (i) { return cov(mat(i.id), i.role === "core" ? "core" : ""); }).join("") || '<span class="pl-dim">No materials yet</span>') + '</div></div><div class="acts"><button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Mark completed") + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button></div></div>';
+    }).join("") + "</div>";
+    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + th(s, "length", "Length") + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Added", "hide-m") + "<th></th></tr></thead><tbody>" +
+      list.map(function (c) {
+        var core = c.items.filter(function (i) { return i.role === "core"; }).map(function (i) { var x = mat(i.id); return x && x.title; }).filter(Boolean);
+        return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + "</td><td>" + esc(c.length) + "</td><td>" + pill(c.status) + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + fmtD(c.added) + '</td><td style="text-align:right"><button type="button" class="pl-btn ghost sm" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Complete") + "</button></td></tr>";
+      }).join("") + "</tbody></table>";
+    $("#pl-view").innerHTML =
+      '<div class="pl-head"><h2>Campaigns</h2><button type="button" class="pl-btn dash" id="pl-addc">+ New campaign</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
+      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + [["all", "All", db.campaigns.length], ["planned", "Planned", n("planned")], ["completed", "Completed", n("completed")]].map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
+      '<span class="grow"></span><select id="pl-lf">' + opt("", "All lengths", s.length) + LORD.map(function (l) { return opt(l, l, s.length); }).join("") + "</select>" +
+      '<select id="pl-sort">' + [["length|1", "Length, short first"], ["length|-1", "Length, long first"], ["added|-1", "Newest"], ["name|1", "Name A–Z"], ["count|-1", "Most materials"], ["status|1", "Planned first"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
+      '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
+    $("#pl-addc").onclick = function () { editCampaign(); };
+    $("#pl-chips").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (b) { s.filter = b.dataset.f; saveUI(); vCampaigns(); } };
+    $("#pl-lf").onchange = function (e) { s.length = e.target.value; saveUI(); vCampaigns(); };
+    wireCommon(s, vCampaigns);
+    var C = function (id) { return db.campaigns.find(function (c) { return c.id === id; }); };
+    $$("#pl-view [data-e]").forEach(function (b) { b.onclick = function () { editCampaign(C(b.dataset.e)); }; });
+    $$("#pl-view [data-t]").forEach(function (b) { b.onclick = function (ev) { ev.stopPropagation(); toggleDone(C(b.dataset.t)); }; });
+    $$("#pl-view [data-d]").forEach(function (b) {
+      b.onclick = function () {
+        var c = C(b.dataset.d);
+        if (confirm('Delete campaign "' + c.name + '"? Materials stay in the pile.')) { db.campaigns = db.campaigns.filter(function (x) { return x !== c; }); addLog("Scrapped campaign <b>" + esc(c.name) + "</b>"); saveSoon(); render(); }
+      };
+    });
+    $$("#pl-view .covers [data-m]").forEach(function (l) { l.onclick = function () { showMaterial(l.dataset.m); }; });
+  }
+  function toggleDone(c) {
+    if (c.status === "completed") { c.status = "planned"; delete c.done; addLog("Reopened <b>" + esc(c.name) + "</b>"); toast("Reopened"); }
+    else { c.status = "completed"; c.done = Date.now(); addLog("Completed <b>" + esc(c.name) + "</b> — " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + " marked used"); toast("Completed · " + c.items.length + " marked used"); }
+    saveSoon(); render();
+  }
+  function editCampaign(c, preset) {
+    var items = c ? c.items.map(function (i) { return Object.assign({}, i); }) : (preset || []);
+    var avail = db.materials.filter(function (m) { return !m.pass; }).sort(function (a, b) { return (a.type === "Core Rulebook" ? 0 : 1) - (b.type === "Core Rulebook" ? 0 : 1) || a.title.localeCompare(b.title); });
+    var len = (c && c.length) || "Short", st = (c && c.status) || "planned";
+    open('<button type="button" class="x" data-close>×</button><h2>' + (c ? "Edit campaign" : "New campaign") + "</h2>" +
+      '<div class="pl-form"><label class="f full">Name<input type="text" id="cn" value="' + esc(c && c.name) + '" placeholder="Working title…"></label>' +
+      '<div class="full"><span class="lbl">Length</span><div class="pl-chips" id="cl">' + LENGTHS.map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + ' <span class="c">' + l[1] + "</span></button>"; }).join("") + "</div></div>" +
+      '<div class="full"><span class="lbl">Status</span><div class="pl-chips" id="cs">' + ["planned", "completed"].map(function (k) { return '<button type="button" class="pl-chip ' + (st === k ? "on" : "") + '" data-s="' + k + '">' + k[0].toUpperCase() + k.slice(1) + "</button>"; }).join("") + "</div></div>" +
+      '<label class="f full">Pitch<textarea id="cp" rows="2">' + esc(c && c.pitch) + "</textarea></label>" +
+      '<div class="full"><span class="lbl">Materials <small>one core rulebook and any number of supplements</small></span><input type="search" id="cf" placeholder="Filter…" style="margin:6px 0"><div class="pl-pick" id="cpick">' +
+      (avail.length ? avail.map(function (m) {
+        var it = items.find(function (i) { return i.id === m.id; });
+        return '<label data-t="' + esc((m.title + " " + (m.system || "")).toLowerCase()) + '"><input type="checkbox" value="' + m.id + '" ' + (it ? "checked" : "") + ">" + cov(m) + "<span>" + esc(m.title) + " <small>" + esc(m.type) + '</small></span><select data-r="' + m.id + '"><option value="core" ' + ((it ? it.role === "core" : m.type === "Core Rulebook") ? "selected" : "") + '>Core rules</option><option value="supp" ' + ((it ? it.role === "supp" : m.type !== "Core Rulebook") ? "selected" : "") + ">Supplement</option></select></label>";
+      }).join("") : '<p class="pl-dim" style="padding:10px">Add materials first.</p>') + "</div></div></div>" +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="csave">' + (c ? "Save" : "Create") + "</button></div>");
+    $("#cl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#cl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    $("#cs").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; st = b.dataset.s; $$("#cs .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    $("#cf").oninput = function (e) { var q = e.target.value.toLowerCase(); $$("#cpick label").forEach(function (l) { l.style.display = l.dataset.t.indexOf(q) >= 0 ? "" : "none"; }); };
+    $("#csave").onclick = function () {
+      var name = $("#cn").value.trim();
+      if (!name) { $("#cn").focus(); toast("Give it a name"); return; }
+      var sel = $$("#cpick input:checked").map(function (i) { return { id: i.value, role: $('[data-r="' + i.value + '"]').value }; });
+      var o = Object.assign({ id: uid(), added: Date.now() }, c || {}, { name: name, length: len, status: st, pitch: $("#cp").value.trim(), items: sel });
+      if (st === "completed" && !o.done) o.done = Date.now();
+      if (st === "planned") delete o.done;
+      if (c) {
+        var before = {}; c.items.forEach(function (i) { before[i.id] = 1; });
+        sel.filter(function (i) { return !before[i.id]; }).forEach(function (i) { addLog("Assigned <b>" + esc(mat(i.id).title) + "</b> to <b>" + esc(name) + "</b>"); });
+        if (c.status !== st) addLog((st === "completed" ? "Completed" : "Reopened") + " <b>" + esc(name) + "</b>");
+        Object.assign(c, o);
+      } else { db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")"); }
+      saveSoon(); close(); ui.view = "campaigns"; render(); toast("Campaign saved");
+    };
+  }
+
+  /* ---------- passed ---------- */
+  function vPassed() {
+    var list = db.materials.filter(function (m) { return m.pass; }).sort(function (a, b) { return b.pass.at - a.pass.at; });
+    $("#pl-view").innerHTML = '<div class="pl-head"><h2>Passed on</h2></div>' +
+      (list.length ? list.map(function (m) { return '<div class="pl-passrow" data-id="' + m.id + '">' + cov(m) + "<div><b>" + esc(m.title) + '</b> <span class="pl-dim">' + esc([m.type, m.system].filter(Boolean).join(" · ")) + '</span><div class="why">' + esc(m.pass.why || "") + "</div></div><time>" + fmtD(m.pass.at) + "</time></div>"; }).join("") : '<div class="pl-empty">Nothing passed on yet.</div>');
+    $$("#pl-view .pl-passrow").forEach(function (r) { r.onclick = function () { showMaterial(r.dataset.id); }; });
+  }
+
+  /* ---------- log ---------- */
+  function vLog() {
+    var M = db.materials, c = counts(), tot = M.length || 1, owned = M.filter(function (m) { return m.own && m.own.length; }).length;
+    var sysCount = {}; M.forEach(function (m) { if (m.system) sysCount[m.system] = (sysCount[m.system] || 0) + 1; });
+    var topSys = Object.keys(sysCount).map(function (k) { return [k, sysCount[k]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6), maxS = topSys[0] ? topSys[0][1] : 1;
+    var byLen = LENGTHS.map(function (l) { return [l[0], db.campaigns.filter(function (x) { return x.length === l[0]; }).length]; }), maxL = Math.max.apply(null, [1].concat(byLen.map(function (x) { return x[1]; })));
+    var byType = TYPES.map(function (t) { var r = { t: t }; ST.forEach(function (s) { r[s] = 0; }); M.filter(function (m) { return m.type === t; }).forEach(function (m) { r[status(m)]++; }); return r; }).filter(function (r) { return ST.some(function (s) { return r[s]; }); });
+    var z = function (v) { return v ? "<td>" + v + "</td>" : '<td class="z">·</td>'; };
+    $("#pl-view").innerHTML =
+      '<div class="pl-band"><h2>State of the pile</h2><div class="pl-record"><div class="pl-rec">' +
+      "<div><b>" + M.length + "</b><span>in the pile</span></div><div class=\"u\"><b>" + c.unread + "</b><span>unread</span></div><div class=\"a\"><b>" + c.unused + "</b><span>unused</span></div><div class=\"us\"><b>" + c.used + "</b><span>used</span></div><div class=\"us\"><b>" + c.reviewed + "</b><span>on the Shelf · " + c.usedNoRev + " used, not reviewed</span></div><div class=\"p\"><b>" + c.passed + "</b><span>passed</span></div><div><b>" + owned + "</b><span>owned · " + (M.length - owned) + " wishlist</span></div></div>" +
+      '<div><h4>By status</h4><div class="pl-stack">' + ST.map(function (s) { return '<i style="width:' + c[s] / tot * 100 + "%;background:" + ST_COL[s] + '" title="' + s + ": " + c[s] + '"></i>'; }).join("") + '</div><div class="pl-legend">' + ST.map(function (s) { return '<span><i style="background:' + ST_COL[s] + '"></i>' + s + " " + c[s] + "</span>"; }).join("") + "</div>" +
+      '<div class="pl-bars2"><div><h4>Top systems</h4>' + (topSys.map(function (p) { return '<div class="pl-brow"><span>' + esc(p[0]) + '</span><span class="n">' + p[1] + '</span><div class="pl-track"><i style="width:' + p[1] / maxS * 100 + '%"></i></div></div>'; }).join("") || '<span style="opacity:.6;font-size:14px">No systems yet</span>') + "</div>" +
+      "<div><h4>Campaigns by length</h4>" + byLen.map(function (p) { return '<div class="pl-brow"><span>' + p[0] + '</span><span class="n">' + p[1] + '</span><div class="pl-track"><i style="width:' + p[1] / maxL * 100 + '%"></i></div></div>'; }).join("") + "</div></div></div></div></div>" +
+      '<div class="pl-lowlog"><div><h3>By type</h3>' + (byType.length ? '<table class="pl-tt"><thead><tr><th>Type</th>' + ST.map(function (s) { return "<th>" + s + "</th>"; }).join("") + "</tr></thead><tbody>" + byType.map(function (r) { return "<tr><td>" + r.t + "</td>" + ST.map(function (s) { return z(r[s]); }).join("") + "</tr>"; }).join("") + "</tbody></table>" : '<p class="pl-dim">Nothing yet.</p>') + "</div>" +
+      '<div><h3>Recent entries</h3><ul class="pl-feed">' + (db.log.slice(0, 20).map(function (l) { return "<li><time>" + fmtD(l.at) + "</time><span>" + l.t + "</span></li>"; }).join("") || '<li class="pl-dim">The log is blank.</li>') + "</ul></div></div>";
+  }
+
+  /* ---------- modal ---------- */
+  var dlg = document.createElement("dialog");
+  dlg.className = "pl-dlg"; dlg.innerHTML = '<div class="sheet" id="pl-sheet"></div>';
+  document.body.appendChild(dlg);
+  function open(html) { $("#pl-sheet").innerHTML = html; if (!dlg.open) dlg.showModal(); $("#pl-sheet").scrollTop = 0; $$("#pl-sheet [data-close]").forEach(function (b) { b.onclick = close; }); }
+  function close() { dlg.close(); }
+  function bind(sel, fn) { var e = $(sel, $("#pl-sheet")); if (e) e.onclick = fn; }
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
+
+  /* ---------- go ---------- */
+  new MutationObserver(function () {
+    var on = document.body.classList.contains("admin");
+    if (on && !loaded) boot(); else if (!on && loaded) { clearTimeout(saveT); dirty = false; if (dlg.open) dlg.close(); gate(); }
+  }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  // edit.js decides who is signed in once it has loaded; give it a moment, then show whichever page fits.
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(boot, 0); }); else setTimeout(boot, 0);
+})();

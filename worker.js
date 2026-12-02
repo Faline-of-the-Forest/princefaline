@@ -205,6 +205,7 @@ async function handleApi(request, env, url) {
         const entries = await listDir("content/reviews", env);
         const items = await Promise.all(entries.filter(e => e.name.endsWith(".json")).map(async e => {
           const f = await getFile(`content/reviews/${e.name}`, env);
+          if (q.get("full")) return f.content;
           return { slug: f.content.slug, t: f.content.t, ed: f.content.ed || "", type: f.content.type, sys: f.content.sys, stars: f.content.stars };
         }));
         return json({ items });
@@ -397,6 +398,21 @@ async function handleApi(request, env, url) {
       const existing = await getFile(`content/reviews/${slug}.json`, env);
       if (!existing) return json({ error: "not found" }, 404);
       await deleteFile(`content/reviews/${slug}.json`, existing.sha, `Delete review: ${slug}`, env);
+      return json({ ok: true });
+    }
+
+    // ---------- PILE (admin-only reading list; one file, the whole thing in and out) ----------
+    if (path === "/api/pile" && request.method === "GET") {
+      const f = await getFile("content/pile.json", env);
+      return json({ pile: f ? f.content : { materials: [], campaigns: [], log: [] } });
+    }
+    if (path === "/api/pile" && request.method === "POST") {
+      const body = await request.json();
+      const p = body.pile || {};
+      if (!Array.isArray(p.materials) || !Array.isArray(p.campaigns)) return json({ error: "bad pile" }, 400);
+      const out = { materials: p.materials, campaigns: p.campaigns, log: Array.isArray(p.log) ? p.log.slice(0, 80) : [] };
+      const existing = await getFile("content/pile.json", env);
+      await putFile("content/pile.json", out, existing ? existing.sha : null, "Update the Pile", env);
       return json({ ok: true });
     }
 

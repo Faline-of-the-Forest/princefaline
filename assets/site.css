@@ -449,7 +449,7 @@ h1,h2,h3{font-weight:700;letter-spacing:0}
 .nav a:hover{color:var(--ink)}
 .nav a.on{background:none;color:var(--red);border-bottom-color:var(--red)}
 .gsearch input{background:#fff;border-color:var(--line);color:var(--ink)}.gsearch input::placeholder{color:var(--ink2)}
-.hero.band{background:linear-gradient(180deg,var(--mist) 0%,var(--paper) 100%);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero.band{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line)}
 .hero .over{color:var(--red)}
 .hero-meta{color:var(--ink2)}.hero-meta a{color:var(--ink)}
 .placeholder{color:var(--ink2)}

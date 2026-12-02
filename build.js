@@ -190,10 +190,10 @@ const FONT_LINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><l
 const assetVer = f => require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "assets", f))).digest("hex").slice(0, 8);
 let CSS_VER, JS_VER, SITE_VER;
 function nav(active) {
-  return [["Home", "/"], ["Campaigns", "/campaigns/"], ["One-shots", "/one-shots/"], ["Shelf", "/reviews/"], ["Games", "/games/"]]
-    .map(([l, href]) => `<a href="${href}"${active === l ? ' class="on"' : ""}>${l}</a>`).join("");
+  return [["Home", "/"], ["Campaigns", "/campaigns/"], ["One-shots", "/one-shots/"], ["Shelf", "/reviews/"], ["Games", "/games/"], ["Pile", "/pile/", "admin-only"]]
+    .map(([l, href, cls]) => `<a href="${href}"${active === l || cls ? ` class="${[active === l ? "on" : "", cls || ""].join(" ").trim()}"` : ""}>${l}</a>`).join("");
 }
-function layout({ title, active, body, description }) {
+function layout({ title, active, body, description, head }) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -203,6 +203,7 @@ function layout({ title, active, body, description }) {
 <link rel="apple-touch-icon" href="/uploads/faline-s-rpg-guild-icon-1024.png">
 <title>${esc(title)}</title>
 ${description ? `<meta name="description" content="${esc(description)}">` : ""}
+${head || ""}
 ${FONT_LINK}
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_VER}">
 <script src="/assets/site.js?v=${SITE_VER}" defer></script>
@@ -428,7 +429,7 @@ function renderReviewsIndex() {
   const types = [...new Set(reviews.map(r => TYPE_LABEL(r.type)))];
   const order = ["Core Rulebook", "Module", "Supplement"];
   types.sort((a, b) => (order.indexOf(a) + 1 || 9) - (order.indexOf(b) + 1 || 9));
-  const body = `<div class="wrap page"><header class="page-h"><h1>Shelf</h1>${addBtn("review", "New review")}</header>
+  const body = `<div class="wrap page"><header class="page-h"><h1>Shelf</h1>${addBtn("review", "New review")} <a class="add admin-only" href="/pile/">Open the Pile</a></header>
   <div class="tools" id="sh-tools">${seg("type", [["all", "Everything"], ...types.map(t => [t, t === "Core Rulebook" ? "Core rulebooks" : t + "s"])])}
    ${sel("sort", [["rating", "Highest rated"], ["az", "A to Z"]], "Sort")}<span class="grow"></span>${seg("view", [["covers", "Covers"], ["system", "By system"]])}</div>
   <div class="books" id="sh-covers">${shelfSorted.map(book).join("")}</div>
@@ -521,6 +522,14 @@ function writeSearchIndex() {
   write("search.json", JSON.stringify(out));
 }
 
+// ---------- PILE (admin only: the shell is public, the data comes from /api/pile) ----------
+function renderPile() {
+  const body = `<div class="wrap page pl" id="pile"><noscript>The Pile needs JavaScript.</noscript></div>
+<script src="/assets/pile.js?v=${assetVer("pile.js")}" defer></script>`;
+  write("pile/index.html", layout({ title: "The Pile — Prince Faline's RPG Diaries", active: "Pile", body,
+    head: `<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="/assets/pile.css?v=${assetVer("pile.css")}">` }));
+}
+
 // ---------- run ----------
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
@@ -533,6 +542,7 @@ sysList.forEach(renderSystemPage);
 OS.filter(s => s.slug).forEach(renderOneShotDetail);
 renderReviewsIndex();
 reviews.forEach(renderReviewDetail);
+renderPile();
 renderGames();
 dashboards.filter(d => d.t !== "Tokyo Brain Pop!?" && d.t !== "Don't Rest Your Head" && /^\/games\//.test(d.url)).forEach(renderAppStub);
 Object.keys(PLAYERS).forEach(renderPlayer);
