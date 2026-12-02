@@ -914,10 +914,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/348156/doctor-who-the-roleplaying-game-second-edition"
       },
       "read": false
+    },
+    {
+      "id": "i67sxyg4hx53",
+      "added": 1796249371143,
+      "title": "Dishonored: The Roleplaying Game Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Modiphius 2d20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/307505/dishonored-the-roleplaying-game-core-rulebook",
+      "desc": "In Dishonored: The Roleplaying Game, players delve into the turbulent Empire of the Isles, to tell stories of occult lore, intrigue and drama.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4329/307505.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/307505/dishonored-the-roleplaying-game-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
+      "at": 1796249371143
+    },
     {
       "t": "Added <b>Doctor Who: The Roleplaying Game</b>",
       "at": 1796249330981
