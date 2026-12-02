@@ -1076,10 +1076,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/384956/avatar-legends-the-roleplaying-game"
       },
       "read": false
+    },
+    {
+      "id": "m6ymlg3mvjjs",
+      "added": 1796250006712,
+      "title": "Apocalypse World",
+      "type": "Core Rulebook",
+      "system": "Apocalypse World",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/194344/apocalypse-world-2nd-ed",
+      "desc": "It used to be better, of course it did. In the golden age of legend, when there was enough to eat and enough hope, when there was one nation under god and people could lift their eyes and see beyond the horizon, beyond the day. Children were born happy and grew up rich.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3701/194344.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/194344/apocalypse-world-2nd-ed"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Apocalypse World</b>",
+      "at": 1796250006712
+    },
     {
       "t": "Added <b>Avatar Legends: The Roleplaying Game</b>",
       "at": 1796249965439
