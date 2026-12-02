@@ -896,10 +896,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/418106/dragonbane-core-set"
       },
       "read": false
+    },
+    {
+      "id": "bbelhfjth25h",
+      "added": 1796249330981,
+      "title": "Doctor Who: The Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Doctor Who: The Roleplaying Game",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/348156/doctor-who-the-roleplaying-game-second-edition",
+      "desc": "This book presents all the rules and background you need to voyage across space and time with the Doctor, or as new characters experiencing brand new epic adventures.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/54/348156.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/348156/doctor-who-the-roleplaying-game-second-edition"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Doctor Who: The Roleplaying Game</b>",
+      "at": 1796249330981
+    },
     {
       "t": "Added <b>Dragonbane Core Set</b>",
       "at": 1796249278886
