@@ -230,10 +230,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/248284/warhammer-fantasy-roleplay-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "h499mtymvjj4",
+      "added": 1796246647456,
+      "title": "Vaesen",
+      "type": "Core Rulebook",
+      "system": "Vaesen",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/319119/vaesen-nordic-horror-roleplaying",
+      "desc": "Welcome to the Mythic North – northern Europe of the nineteenth century, but not as we know it today. A land where the myths are real, and where, in the countryside, the old ways still hold sway.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/319119.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/319119/vaesen-nordic-horror-roleplaying"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Vaesen</b>",
+      "at": 1796246647456
+    },
     {
       "t": "Added <b>Warhammer Fantasy Roleplay: Core Rulebook</b>",
       "at": 1796246589721
