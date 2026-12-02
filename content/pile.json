@@ -194,10 +194,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/454022/cloud-empress-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "ez9bzbv7tehd",
+      "added": 1796246547601,
+      "title": "Brindlewood Bay",
+      "type": "Core Rulebook",
+      "system": "Brindlewood Bay",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/410316/brindlewood-bay-kickstarter-edition",
+      "desc": "Brindlewood Bay is a tabletop roleplaying game that combines Murder, She Wrote with H.P. Lovecraft. In it, you play a group of elderly women, members of the local Murder Mavens Mystery Book Club, who help the authorities solve murder cases in a picturesque New England Town.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12676/410316.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/410316/brindlewood-bay-kickstarter-edition"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Brindlewood Bay</b>",
+      "at": 1796246547601
+    },
     {
       "t": "Added <b>Cloud Empress: Rulebook</b>",
       "at": 1796246421953
