@@ -50,10 +50,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/486319/quartershots-woodlands-waterfalls"
       },
       "read": false
+    },
+    {
+      "id": "q6bz1a8jd4gp",
+      "added": 1796245788121,
+      "title": "The Longest Night",
+      "type": "Module",
+      "system": "World of Darkness: Ghost Hunters",
+      "edition": "4e",
+      "link": "https://www.drivethrurpg.com/en/product/380265/the-longest-night-a-jumpstart-for-world-of-darkness-ghost-hunters",
+      "desc": "An old house connected by sinister stories, a group of amateur ghost hunters who want to explore this place at night, and some dangerous hauntings that oppose them.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/380265.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/380265/the-longest-night-a-jumpstart-for-world-of-darkness-ghost-hunters"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Longest Night</b>",
+      "at": 1796245788121
+    },
     {
       "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796245579405
