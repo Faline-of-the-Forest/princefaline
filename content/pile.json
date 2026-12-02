@@ -1004,10 +1004,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/2370/castle-falkenstein"
       },
       "read": false
+    },
+    {
+      "id": "wd2scys1rpzs",
+      "added": 1796249828440,
+      "title": "Call of Cthulhu - Keeper's Rulebook",
+      "type": "Core Rulebook",
+      "system": "Call of Cthulhu",
+      "edition": "7th Edition",
+      "link": "https://www.drivethrurpg.com/en/product/150997/call-of-cthulhu-7th-edition-keeper-s-rulebook",
+      "desc": "Call of Cthulhu is Chaosium's tabletop roleplaying game based upon the worlds of H. P. Lovecraft.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/150997.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/150997/call-of-cthulhu-7th-edition-keeper-s-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Call of Cthulhu - Keeper&#39;s Rulebook</b>",
+      "at": 1796249828440
+    },
     {
       "t": "Added <b>Castle Falkenstein</b>",
       "at": 1796249780305
