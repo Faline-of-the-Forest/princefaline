@@ -806,10 +806,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/477040/kobolds-ate-my-baby-the-orange-book"
       },
       "read": false
+    },
+    {
+      "id": "fpltmeykage3",
+      "added": 1796249022843,
+      "title": "Household",
+      "type": "Core Rulebook",
+      "system": "Household",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/421012/household",
+      "desc": "Household is a Role-Playing Game filled with adventure, intrigues, and social interactions set in a large abandoned House.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/421012.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/421012/household"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Household</b>",
+      "at": 1796249022844
+    },
     {
       "t": "Added <b>Kobolds Ate My Baby! The Orange Book</b>",
       "at": 1796248989792
