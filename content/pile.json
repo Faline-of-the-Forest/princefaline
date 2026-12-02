@@ -608,10 +608,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/499817/punk-is-dead"
       },
       "read": false
+    },
+    {
+      "id": "qceq2xndxv8l",
+      "added": 1796248435557,
+      "title": "Power Rangers Roleplaying Game Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/440396/power-rangers-roleplaying-game-core-rulebook",
+      "desc": "Become a Power Ranger and protect Angel Grove and the Earth against the evil forces of Rita Repulsa, Lord Zedd, Master Vile, and more in the epic world of Power Rangers!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/440396.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/440396/power-rangers-roleplaying-game-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Power Rangers Roleplaying Game Core Rulebook</b>",
+      "at": 1796248435557
+    },
     {
       "t": "Added <b>Punk Is Dead</b>",
       "at": 1796248332972
