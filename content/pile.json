@@ -626,10 +626,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/440396/power-rangers-roleplaying-game-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "p5rr464dzez9",
+      "added": 1796248507797,
+      "title": "Pinebox Middle School",
+      "type": "Setting",
+      "system": "Savage Worlds",
+      "edition": "SW",
+      "link": "https://www.drivethrurpg.com/en/product/447809/pinebox-middle-school",
+      "desc": "Welcome to Pinebox, Texas. Evil is afoot, and it’s up to a group of scrappy young kids to set things right. But this isn’t a nostalgic trip back in time: modern technology and modern problems are in the mix to complicate the balance between family, school, and horror.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27/447809.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/447809/pinebox-middle-school"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Pinebox Middle School</b>",
+      "at": 1796248507797
+    },
     {
       "t": "Added <b>Power Rangers Roleplaying Game Core Rulebook</b>",
       "at": 1796248435557
