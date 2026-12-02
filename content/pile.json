@@ -1094,10 +1094,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/194344/apocalypse-world-2nd-ed"
       },
       "read": false
+    },
+    {
+      "id": "kh19l6wkw2r8",
+      "added": 1796250031604,
+      "title": "Public Access",
+      "type": "Core Rulebook",
+      "system": "Public Access",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/429340/public-access",
+      "desc": "A roleplaying game of analog horror, based on the Brindlewood Bay mystery system!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12676/429340.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/429340/public-access"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Public Access</b>",
+      "at": 1796250031604
+    },
     {
       "t": "Added <b>Apocalypse World</b>",
       "at": 1796250006712
