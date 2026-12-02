@@ -1022,10 +1022,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/150997/call-of-cthulhu-7th-edition-keeper-s-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "jqh9t5oosef5",
+      "added": 1796249860097,
+      "title": "Be Like a Cat",
+      "type": "Core Rulebook",
+      "system": "Be Like a Cat",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/488213/be-like-a-cat-a-solo-duet-ttrpg",
+      "desc": "Be Like a Cat is a solo or two-player role-playing game that invites you to take on the role of a feisty feline exploring one of many worlds and attempting to take control of territory.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/23137/488213.png",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/488213/be-like-a-cat-a-solo-duet-ttrpg"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Be Like a Cat</b>",
+      "at": 1796249860126
+    },
     {
       "t": "Added <b>Call of Cthulhu - Keeper&#39;s Rulebook</b>",
       "at": 1796249828440
