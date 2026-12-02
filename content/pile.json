@@ -1184,10 +1184,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/61061/houses-of-the-blooded"
       },
       "read": false
+    },
+    {
+      "id": "0k5usg1m04nq",
+      "added": 1796250220694,
+      "title": "Askew - 1990s Slacker & Supernatural Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Askew",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/528120/askew-1990s-slacker-supernatural-roleplaying-game",
+      "desc": "Askew is a tabletop roleplaying game, about teenagers and twenty-somethings who are slackers, delinquents, and underdogs.  These youths are their small town’s last hope against the invading forces of the supernatural and demonic beings.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/9721/528120.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/528120/askew-1990s-slacker-supernatural-roleplaying-game"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b>",
+      "at": 1796250220694
+    },
     {
       "t": "Added <b>Houses of the Blooded</b>",
       "at": 1796250190539
