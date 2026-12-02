@@ -140,10 +140,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/309791/the-misty-isles-classic-reprint"
       },
       "read": false
+    },
+    {
+      "id": "fvy41pe7l7sf",
+      "added": 1796246165679,
+      "title": "Be Like a Crow",
+      "type": "Core Rulebook",
+      "system": "Be Like a Crow",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/413916/be-like-a-crow-a-solo-ttrpg",
+      "desc": "In this game for one player, YOU get to take on the role of a corvid, exploring the world and completing objectives whilst meeting other creatures and collecting weird and wonderful objects.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/23137/413916.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/413916/be-like-a-crow-a-solo-ttrpg"
+      },
+      "read": true
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Be Like a Crow</b>",
+      "at": 1796246165679
+    },
     {
       "t": "Added <b>The Misty Isles</b>",
       "at": 1796246120611
