@@ -770,10 +770,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/193258/masks-a-new-generation"
       },
       "read": false
+    },
+    {
+      "id": "425ns7dt8dh8",
+      "added": 1796248925756,
+      "title": "Legacy: Rhapsody of Blood",
+      "type": "Core Rulebook",
+      "system": "Legacy: Rhapsody of Blood",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/242796/legacy-rhapsody-of-blood-worlds-of-legacy-4",
+      "desc": "Every generation the blood moon rises, and the castle exalts a villain with its dark gifts. They shall command its legions, use its powers to twist reality, and seek the godlike power of the unholy grail.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/6097/242796.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/242796/legacy-rhapsody-of-blood-worlds-of-legacy-4"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Legacy: Rhapsody of Blood</b>",
+      "at": 1796248925756
+    },
     {
       "t": "Added <b>Masks: A New Generation</b>",
       "at": 1796248881379
