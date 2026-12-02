@@ -14,10 +14,32 @@
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiZONzSB1DhsjEKhujckfho9nTSx16ryeKC8BnP_EXeQ&s=10",
       "type": "Core Rulebook",
       "link": "https://www.drivethrurpg.com/en/product/231938/kids-on-bikes-core-rulebook"
+    },
+    {
+      "id": "6jh9da884y27",
+      "added": 1796245406575,
+      "title": "DC20 Core Rules",
+      "type": "Core Rulebook",
+      "system": "DC20",
+      "edition": "0e (Beta)",
+      "link": "https://www.drivethrurpg.com/en/product/486716/dc20-core-rules-beta-0-10-5",
+      "desc": "Innovating on the best parts of modern heroic fantasy RPGs, DC20 forges a new path forward with reimagined rules designed to give players more agency in play, more customization over their characters, and empower Social Maneuvering, Combat and Exploration with cinematic systems.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18768/486716.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/486716/dc20-core-rules-beta-0-10-5"
+      },
+      "read": true
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>DC20 Core Rules</b>",
+      "at": 1796245406577
+    },
     {
       "t": "Edited <b>Kids on Bikes</b> (on the Shelf)",
       "at": 1796243655302
