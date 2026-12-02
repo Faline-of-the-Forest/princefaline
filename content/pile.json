@@ -248,10 +248,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/319119/vaesen-nordic-horror-roleplaying"
       },
       "read": false
+    },
+    {
+      "id": "gjutd2u3wjnq",
+      "added": 1796246694278,
+      "title": "Under Hollow Hills",
+      "type": "Core Rulebook",
+      "system": "Under Hollow Hills",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/381079/under-hollow-hills",
+      "desc": "In Under Hollow Hills, you play the performers, planners, and crew of a traveling circus. You’re fairies and mortal humans, of various kinds and descriptions, but one and all you’ve found your way to the circus and now you travel with it.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3701/381079.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/381079/under-hollow-hills"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Under Hollow Hills</b>",
+      "at": 1796246694278
+    },
     {
       "t": "Added <b>Vaesen</b>",
       "at": 1796246647456
