@@ -752,10 +752,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/404181/mazes-fantasy-roleplaying"
       },
       "read": false
+    },
+    {
+      "id": "sztqodbu7f8j",
+      "added": 1796248881379,
+      "title": "Masks: A New Generation",
+      "type": "Core Rulebook",
+      "system": "Masks: A New Generation",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/193258/masks-a-new-generation",
+      "desc": "Masks: A New Generation is a superhero roleplaying game in which a team of young heroes fights villains, saves lives, and tries to figure out who they are—noble paragons? Dark avengers? Or regular kids?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4353/193258.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/193258/masks-a-new-generation"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Masks: A New Generation</b>",
+      "at": 1796248881379
+    },
     {
       "t": "Added <b>Mazes Fantasy Roleplaying</b>",
       "at": 1796248825586
