@@ -536,10 +536,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/246765/scion-second-edition-book-one-origin"
       },
       "read": false
+    },
+    {
+      "id": "2k5ska5oq701",
+      "added": 1796248077553,
+      "title": "Savage Rifts: The Tomorrow Legion Player's Guide",
+      "type": "Supplement",
+      "system": "Savage Worlds",
+      "edition": "SWADE",
+      "link": "https://www.drivethrurpg.com/en/product/186210/savage-rifts-the-tomorrow-legion-player-s-guide-swade-edition",
+      "desc": "A MEGAVERSE GONE MAD! Prepare yourself for a railgun-shredding, mega-powered magic flinging journey into a post-POST-apocalyptic world where supernatural horrors vie with technological empires for mastery of the world!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27/186210.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/186210/savage-rifts-the-tomorrow-legion-player-s-guide-swade-edition"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Savage Rifts: The Tomorrow Legion Player&#39;s Guide</b>",
+      "at": 1796248077554
+    },
     {
       "t": "Added <b>Scion Second Edition Book One: Origin</b>",
       "at": 1796247996449
