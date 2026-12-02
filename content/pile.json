@@ -464,10 +464,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/163293/symbaroum-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "6ufqppq5jf0r",
+      "added": 1796247761355,
+      "title": "Spire: The City Must Fall",
+      "type": "Core Rulebook",
+      "system": "Spire: The City Must Fall",
+      "edition": "5e",
+      "link": "https://www.drivethrurpg.com/en/product/235679/spire-the-city-must-fall",
+      "desc": "You are a dark elf. Your home, the towering city of Spire, was occupied by the high elves two hundred years ago. Now, you have joined a secret organisation known as the Ministry, a paramilitary cult with a single aim – to overthrow the cruel high elves and restore the drow as the rightful rulers of the city.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11612/235679.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/235679/spire-the-city-must-fall"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Spire: The City Must Fall</b>",
+      "at": 1796247761355
+    },
     {
       "t": "Added <b>Symbaroum - Core Rulebook</b>",
       "at": 1796247728340
