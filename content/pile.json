@@ -482,10 +482,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/235679/spire-the-city-must-fall"
       },
       "read": false
+    },
+    {
+      "id": "50l15lmzk5ft",
+      "added": 1796247795593,
+      "title": "Slugblaster",
+      "type": "Core Rulebook",
+      "system": "Slugblaster",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/411803/slugblaster-kickflip-over-a-quantum-centipede",
+      "desc": "In the small town of Hillview, teenage hoverboarders sneak into other dimensions to explore, film tricks, go viral, and get away from the problems at home. It’s dangerous. It’s stupid. It’s got parent groups in a panic. And it’s the coolest thing ever.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/22844/411803.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/411803/slugblaster-kickflip-over-a-quantum-centipede"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Slugblaster</b>",
+      "at": 1796247795593
+    },
     {
       "t": "Added <b>Spire: The City Must Fall</b>",
       "at": 1796247761355
