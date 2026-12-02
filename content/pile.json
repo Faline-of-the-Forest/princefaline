@@ -500,10 +500,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/411803/slugblaster-kickflip-over-a-quantum-centipede"
       },
       "read": false
+    },
+    {
+      "id": "j1jnwpylnglk",
+      "added": 1796247950024,
+      "title": "Sentai & Sensibility",
+      "type": "Core Rulebook",
+      "system": "Polymorph",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/500294/sentai-sensibility",
+      "desc": "Sentai & Sensibility brings together the childlike abandon of Sunday morning tokusatsu with the profound joy of regency romance novels.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4797/500294.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/500294/sentai-sensibility"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Sentai &amp; Sensibility</b>",
+      "at": 1796247950024
+    },
     {
       "t": "Added <b>Slugblaster</b>",
       "at": 1796247795593
