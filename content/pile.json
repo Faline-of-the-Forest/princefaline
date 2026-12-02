@@ -824,10 +824,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/421012/household"
       },
       "read": false
+    },
+    {
+      "id": "s6vw5iyuc9ex",
+      "added": 1796249107113,
+      "title": "Goblin Quest",
+      "type": "Core Rulebook",
+      "system": "Goblin Quest",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/147492/goblin-quest",
+      "desc": "Goblin Quest is a tabletop roleplaying game about slapstick violence, fatal ineptitude, and the greatest adventure of your life. Play five goblins each (in sequence, not parallel) and watch them meet hilarious ends while failing to achieve the most basic tasks.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11612/147492.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/147492/goblin-quest"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Goblin Quest</b>",
+      "at": 1796249107113
+    },
     {
       "t": "Added <b>Household</b>",
       "at": 1796249022844
