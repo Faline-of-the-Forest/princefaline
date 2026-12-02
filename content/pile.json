@@ -181,7 +181,7 @@
       "id": "4391vq7mqpj5",
       "added": 1796246421953,
       "title": "Cloud Empress: Rulebook",
-      "type": "Supplement",
+      "type": "Core Rulebook",
       "system": "Mothership",
       "edition": "1e",
       "link": "https://www.drivethrurpg.com/en/product/454022/cloud-empress-rulebook",
@@ -324,6 +324,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>Cloud Empress: Rulebook</b>",
+      "at": 1796247115042
+    },
     {
       "t": "Added <b>Tidal Blades: the Roleplaying Game</b>",
       "at": 1796247105083
