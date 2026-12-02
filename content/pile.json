@@ -113,7 +113,7 @@
       "system": "Pulp Cthulhu",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent",
-      "desc": "",
+      "desc": "The Two-Headed Serpent is an action-packed, globe-spanning, and high-octane campaign set in the 1930s for Pulp Cthulhu. The heroes face the sinister conspiracies of an ancient race of monsters hell-bent on taking back a world that was once theirs.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/206770.webp",
       "own": [
         "DriveThruRPG"
@@ -162,6 +162,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>The Two-Headed Serpent</b>",
+      "at": 1796246279214
+    },
     {
       "t": "Edited <b>The Misty Isles</b>",
       "at": 1796246255499
