@@ -572,10 +572,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/243427/runequest-roleplaying-in-glorantha"
       },
       "read": false
+    },
+    {
+      "id": "qfj781u3tp5a",
+      "added": 1796248241038,
+      "title": "Root: The Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Root: The Roleplaying Game",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/373406/root-the-roleplaying-game",
+      "desc": "In Root: The RPG, you play vagabonds, individual outlaws whose adventures and alliances define the Woodland forever.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4353/373406.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/373406/root-the-roleplaying-game"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Root: The Roleplaying Game</b>",
+      "at": 1796248241038
+    },
     {
       "t": "Added <b>RuneQuest - Roleplaying in Glorantha</b>",
       "at": 1796248209875
