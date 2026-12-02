@@ -266,10 +266,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/381079/under-hollow-hills"
       },
       "read": false
+    },
+    {
+      "id": "pncvc32u13lu",
+      "added": 1796246906754,
+      "title": "Trinity Continuum Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Trinity Continuum",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/260788/trinity-continuum-core-rulebook",
+      "desc": "Set primarily in the modern era, it focuses on playing \"Talents\"—hyper-competent characters with subtle, reality-bending luck—across action-adventure, intrigue, and procedural play.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/260788.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/260788/trinity-continuum-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Trinity Continuum Core Rulebook</b>",
+      "at": 1796246906754
+    },
     {
       "t": "Added <b>Under Hollow Hills</b>",
       "at": 1796246694278
