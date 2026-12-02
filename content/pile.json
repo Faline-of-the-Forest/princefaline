@@ -47,13 +47,17 @@
         "DriveThruRPG"
       ],
       "ownLinks": {
-        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/486319/quartershots-woodlands-waterfalls"
+        "DriveThruRPG": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiPKcEtX6sYLXzkPFfcEp0JQroNPlbetcekjipCeqTzw&s"
       },
       "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
+      "at": 1796245566325
+    },
     {
       "t": "Added <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796245499305
