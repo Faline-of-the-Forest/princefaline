@@ -302,10 +302,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book"
       },
       "read": false
+    },
+    {
+      "id": "p8qvgo345cmy",
+      "added": 1796247105082,
+      "title": "Tidal Blades: the Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/501425/tidal-blades-the-roleplaying-game",
+      "desc": "Track down dangerous thieves, battle sea monsters, race watercrafts across the sparkling sea, befriend local wildlife, and compete in contests of skill and strength to become one of the greatest heroes defending Naviri against creatures from beyond the Fold: a Tidal Blade!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/501425.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/501425/tidal-blades-the-roleplaying-game"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Tidal Blades: the Roleplaying Game</b>",
+      "at": 1796247105083
+    },
     {
       "t": "Added <b>Transformers Roleplaying Game Core Book</b>",
       "at": 1796246948619
