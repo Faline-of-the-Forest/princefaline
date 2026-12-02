@@ -1148,10 +1148,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/574432/liminal-horror-deluxe-edition"
       },
       "read": false
+    },
+    {
+      "id": "5lio51muyrj7",
+      "added": 1796250157027,
+      "title": "Coronets But Never Crowns",
+      "type": "Supplement",
+      "system": "Houses of the Blooded",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/93409/houses-of-the-blooded-coronets-but-never-crowns",
+      "desc": "The Family and Politics expansion for Houses of the Blooded that shows you how to let loose your powerful, passionate ven on the world of feudal politics… and vice-versa. The expansion features six new rules modules which can be added singly or in any combination.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/622/93409.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/93409/houses-of-the-blooded-coronets-but-never-crowns"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Coronets But Never Crowns</b>",
+      "at": 1796250157027
+    },
     {
       "t": "Added <b>Liminal Horror Deluxe Edition</b>",
       "at": 1796250100619
