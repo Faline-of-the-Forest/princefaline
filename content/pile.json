@@ -554,10 +554,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/186210/savage-rifts-the-tomorrow-legion-player-s-guide-swade-edition"
       },
       "read": false
+    },
+    {
+      "id": "1k1jq2ort13n",
+      "added": 1796248209875,
+      "title": "RuneQuest - Roleplaying in Glorantha",
+      "type": "Core Rulebook",
+      "system": "RuneQuest",
+      "edition": "7th",
+      "link": "https://www.drivethrurpg.com/en/product/243427/runequest-roleplaying-in-glorantha",
+      "desc": "The all-new edition of one of the world’s most influential and acclaimed fantasy roleplaying games. This all-new, deluxe edition introduces RuneQuest and its setting of Glorantha to new players everywhere.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/243427.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/243427/runequest-roleplaying-in-glorantha"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>RuneQuest - Roleplaying in Glorantha</b>",
+      "at": 1796248209875
+    },
     {
       "t": "Added <b>Savage Rifts: The Tomorrow Legion Player&#39;s Guide</b>",
       "at": 1796248077554
