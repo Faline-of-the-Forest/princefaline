@@ -842,10 +842,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/147492/goblin-quest"
       },
       "read": false
+    },
+    {
+      "id": "z5scl9lucypj",
+      "added": 1796249139895,
+      "title": "G.I. JOE Roleplaying Game Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/440382/g-i-joe-roleplaying-game-core-rulebook",
+      "desc": "In the G.I. JOE Roleplaying game, create your own Joe by choosing your military training origin, personal traits, and role within the G.I. Joe organization to become a Real American Hero and save the day!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/440382.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/440382/g-i-joe-roleplaying-game-core-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
+      "at": 1796249139895
+    },
     {
       "t": "Added <b>Goblin Quest</b>",
       "at": 1796249107113
