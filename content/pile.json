@@ -1040,10 +1040,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/488213/be-like-a-cat-a-solo-duet-ttrpg"
       },
       "read": false
+    },
+    {
+      "id": "2nn3adbvt3ia",
+      "added": 1796249892610,
+      "title": "Basic Roleplaying: Universal Game Engine",
+      "type": "Core Rulebook",
+      "system": "Basic Roleplaying",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/431991/basic-roleplaying-universal-game-engine",
+      "desc": "Basic Roleplaying (BRP) is a system of core rules for tabletop roleplaying. Whether you’re a seasoned roleplaying veteran or new to the hobby, Basic Roleplaying has everything you need for years of entertainment.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/431991.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/431991/basic-roleplaying-universal-game-engine"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Basic Roleplaying: Universal Game Engine</b>",
+      "at": 1796249892610
+    },
     {
       "t": "Added <b>Be Like a Cat</b>",
       "at": 1796249860126
