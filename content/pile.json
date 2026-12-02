@@ -662,10 +662,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/449021/outgunned"
       },
       "read": false
+    },
+    {
+      "id": "bdxv0u1l1jkq",
+      "added": 1796248607066,
+      "title": "Night's Black Agents",
+      "type": "Core Rulebook",
+      "system": "Night's Black Agents",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/106783/night-s-black-agents",
+      "desc": "Night’s Black Agents brings the GUMSHOE engine to the spy thriller genre, combining the propulsive paranoia of movies like Ronin and The Bourne Identity with supernatural horror straight out of Bram Stoker.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/106783.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/106783/night-s-black-agents"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Night&#39;s Black Agents</b>",
+      "at": 1796248607066
+    },
     {
       "t": "Added <b>Outgunned</b>",
       "at": 1796248531775
