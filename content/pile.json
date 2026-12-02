@@ -374,10 +374,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/248538/the-witcher-trpg"
       },
       "read": false
+    },
+    {
+      "id": "wh2nt4tz9b9r",
+      "added": 1796247289935,
+      "title": "The Wildsea",
+      "type": "Core Rulebook",
+      "system": "The Wildsea",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/445146/the-wildsea-core-rules",
+      "desc": "A post-fall fantasy tabletop roleplaying game set in a rampant ocean of verdant green.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/25182/445146.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/445146/the-wildsea-core-rules"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Wildsea</b>",
+      "at": 1796247289935
+    },
     {
       "t": "Added <b>The Witcher</b>",
       "at": 1796247257236
