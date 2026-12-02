@@ -410,10 +410,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/460479/the-devil-s-dandy-dogs"
       },
       "read": false
+    },
+    {
+      "id": "aplcvsubdi3k",
+      "added": 1796247485408,
+      "title": "The Rogues Gallery",
+      "type": "Core Rulebook",
+      "system": "Dungeons & Dragons",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/17024/the-rogues-gallery-1e",
+      "desc": "This valuable booklet contains hundreds of pre-rolled non-player characters of all classes and types, complete with alignments, sex, personalities and much more.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/44/17024.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/17024/the-rogues-gallery-1e"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Rogues Gallery</b>",
+      "at": 1796247485408
+    },
     {
       "t": "Added <b>The Devil&#39;s Dandy Dogs</b>",
       "at": 1796247359685
