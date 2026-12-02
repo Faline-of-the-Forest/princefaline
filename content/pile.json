@@ -860,10 +860,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/440382/g-i-joe-roleplaying-game-core-rulebook"
       },
       "read": false
+    },
+    {
+      "id": "w8atyi97fbqd",
+      "added": 1796249250085,
+      "title": "Fear Itself 2nd Edition",
+      "type": "Core Rulebook",
+      "system": "GUMSHOE",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/197312/fear-itself-2nd-edition",
+      "desc": "Fear Itself 2nd Edition plunges ordinary people into a disturbing contemporary world of madness and violence —and inexorably draws them into confrontation with creatures of the Outer Dark, a realm of alien menace.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/197312.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/197312/fear-itself-2nd-edition"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Fear Itself 2nd Edition</b>",
+      "at": 1796249250086
+    },
     {
       "t": "Added <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
       "at": 1796249139895
