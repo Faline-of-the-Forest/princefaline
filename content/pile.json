@@ -428,10 +428,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/17024/the-rogues-gallery-1e"
       },
       "read": false
+    },
+    {
+      "id": "nss64sr7ejdn",
+      "added": 1796247533723,
+      "title": "The Yokai Compendium",
+      "type": "Bestiary",
+      "system": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/331560/the-yokai-compendium",
+      "desc": "The Yōkai Compendium is a bestiary inspired by apparitions and demons of the Japanese folklore, taking a plethora of shapes and forms spanning from lowly beasts to maddened gods.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/8957/331560.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/331560/the-yokai-compendium"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Yokai Compendium</b>",
+      "at": 1796247533723
+    },
     {
       "t": "Added <b>The Rogues Gallery</b>",
       "at": 1796247485408
