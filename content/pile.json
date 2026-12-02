@@ -122,10 +122,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent"
       },
       "read": false
+    },
+    {
+      "id": "l4vpt0cxk90j",
+      "added": 1796246120611,
+      "title": "The Misty Isles",
+      "type": "Setting",
+      "system": "Dungeons & Dragons",
+      "edition": "0e",
+      "link": "https://www.drivethrurpg.com/en/product/309791/the-misty-isles-classic-reprint",
+      "desc": "",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/32/309791.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/309791/the-misty-isles-classic-reprint"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Misty Isles</b>",
+      "at": 1796246120611
+    },
     {
       "t": "Added <b>The Two-Headed Serpent</b>",
       "at": 1796246068081
