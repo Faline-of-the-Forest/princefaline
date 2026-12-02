@@ -338,10 +338,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/284574/threefold-a-modern-age-campaign-setting"
       },
       "read": false
+    },
+    {
+      "id": "y5ql4pfs7osk",
+      "added": 1796247214148,
+      "title": "They Came From Beneath the Sea!",
+      "type": "Core Rulebook",
+      "system": "StoryPath",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/300642/they-came-from-beneath-the-sea",
+      "desc": "They Came from Beneath the Sea! is a dramatic and farcical tabletop roleplaying game encompassing the wonder, horror, thrills, and humor of 1950s and 1960s science fiction.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/300642.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/300642/they-came-from-beneath-the-sea"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>They Came From Beneath the Sea!</b>",
+      "at": 1796247214148
+    },
     {
       "t": "Added <b>Threefold: A Modern AGE Campaign Setting</b>",
       "at": 1796247171727
