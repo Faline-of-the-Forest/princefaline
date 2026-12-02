@@ -158,10 +158,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/413916/be-like-a-crow-a-solo-ttrpg"
       },
       "read": true
+    },
+    {
+      "id": "mfynvgzror3y",
+      "added": 1796246330686,
+      "title": "crapland. splatter edition",
+      "type": "Setting",
+      "system": "Troika!",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/373346/crapland-splatter-edition-troika-compatible",
+      "desc": "",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/14216/373346.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/373346/crapland-splatter-edition-troika-compatible"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>crapland. splatter edition</b>",
+      "at": 1796246330686
+    },
     {
       "t": "Edited <b>The Two-Headed Serpent</b>",
       "at": 1796246279214
