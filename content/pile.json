@@ -644,10 +644,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/447809/pinebox-middle-school"
       },
       "read": false
+    },
+    {
+      "id": "e39husf4zxhb",
+      "added": 1796248531775,
+      "title": "Outgunned",
+      "type": "Core Rulebook",
+      "system": "Outgunned",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/449021/outgunned",
+      "desc": "Outgunned is a cinematic action rpg inspired by the classics of the genre, from Die Hard to True Lies, passing through James Bond, Atomic Blonde, Kingsman, Ocean’s Eleven, Hot Fuzz, and John Wick.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/449021.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/449021/outgunned"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Outgunned</b>",
+      "at": 1796248531775
+    },
     {
       "t": "Added <b>Pinebox Middle School</b>",
       "at": 1796248507797
