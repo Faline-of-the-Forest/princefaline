@@ -878,10 +878,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/197312/fear-itself-2nd-edition"
       },
       "read": false
+    },
+    {
+      "id": "ngf08lmhfxyd",
+      "added": 1796249278885,
+      "title": "Dragonbane Core Set",
+      "type": "Core Rulebook",
+      "system": "Dragonbane",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/418106/dragonbane-core-set",
+      "desc": "Dragonbane is a classic fantasy tabletop roleplaying game full of magic, mystery, and adventure. It is designed from the ground up to facilitate fast and furious play, with very little prep time and adventures that are a breeze to run.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/418106.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/418106/dragonbane-core-set"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Dragonbane Core Set</b>",
+      "at": 1796249278886
+    },
     {
       "t": "Added <b>Fear Itself 2nd Edition</b>",
       "at": 1796249250086
