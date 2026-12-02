@@ -1058,10 +1058,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/431991/basic-roleplaying-universal-game-engine"
       },
       "read": false
+    },
+    {
+      "id": "49bfap3vunpb",
+      "added": 1796249965439,
+      "title": "Avatar Legends: The Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Avatar Legends: The Roleplaying Game",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/384956/avatar-legends-the-roleplaying-game",
+      "desc": "Avatar Legends: The Roleplaying Game brings you and your friends into the beloved setting of Avatar: weave tales of self-discovery and action with your team of friends, and go penguin-sledding while you're at it!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4353/384956.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/384956/avatar-legends-the-roleplaying-game"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Avatar Legends: The Roleplaying Game</b>",
+      "at": 1796249965439
+    },
     {
       "t": "Added <b>Basic Roleplaying: Universal Game Engine</b>",
       "at": 1796249892610
