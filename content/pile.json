@@ -950,10 +950,32 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/319036/deadlands-the-weird-west-core-rules-2026"
       },
       "read": false
+    },
+    {
+      "id": "bkk66uf2nykl",
+      "added": 1796249652933,
+      "title": "Cypher System Rulebook",
+      "type": "Core Rulebook",
+      "system": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/289943/cypher-system-rulebook",
+      "desc": "The Cypher System is the critically acclaimed game engine that powers any campaign in any genre.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/289943.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/289943/cypher-system-rulebook"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Cypher System Rulebook</b>",
+      "at": 1796249652934
+    },
     {
       "t": "Edited <b>Deadlands: The Weird West - Core Rules</b>",
       "at": 1796249617991
