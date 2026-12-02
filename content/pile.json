@@ -104,10 +104,32 @@
         "DriveThruRPG": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/290352.webp"
       },
       "read": true
+    },
+    {
+      "id": "zy2hbldmj4hd",
+      "added": 1796246068081,
+      "title": "The Two-Headed Serpent",
+      "type": "Module",
+      "system": "Pulp Cthulhu",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent",
+      "desc": "",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/206770.webp",
+      "own": [
+        "DriveThruRPG"
+      ],
+      "ownLinks": {
+        "DriveThruRPG": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent"
+      },
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Two-Headed Serpent</b>",
+      "at": 1796246068081
+    },
     {
       "t": "Added <b>House on Poplar Court</b>",
       "at": 1796246016953
