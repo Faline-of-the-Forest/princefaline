@@ -2832,6 +2832,21 @@
       "own": [],
       "ownLinks": {},
       "read": true
+    },
+    {
+      "id": "lnodt0vrkdyj",
+      "added": 1796311632043,
+      "title": "Heart of Darkness",
+      "type": "Module",
+      "system": "Alien RPG",
+      "engine": "Year Zero Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/389623/alien-rpg-heart-of-darkness",
+      "desc": "",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/389623.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -2851,6 +2866,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Added <b>Heart of Darkness</b>",
+      "at": 1796311632043
+    },
     {
       "t": "Planned <b>Chariot of the Gods</b> (Short)",
       "at": 1796311558478
@@ -3166,10 +3185,6 @@
     {
       "t": "Added <b>Twilight Sword - Core Rulebook</b>",
       "at": 1796273469941
-    },
-    {
-      "t": "Added <b>ElfQuest Classic Boxed Set</b>",
-      "at": 1796273443916
     }
   ]
 }
