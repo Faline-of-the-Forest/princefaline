@@ -1356,10 +1356,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "4vstj0pti476",
+      "added": 1796271215298,
+      "title": "COLDSTORAGE",
+      "type": "Supplement",
+      "system": "Mothership",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/587592/coldstorage-101-skill-specific-items-for-mothership-ttrpg",
+      "desc": "A brutal gear expansion for Mothership that rewires how progression works. Every item is more than equipment, it’s a gateway to power, profit, or catastrophic failure, depending on who’s using it.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/30753/587592.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>COLDSTORAGE</b>",
+      "at": 1796271215298
+    },
     {
       "t": "Added <b>Ronin: The Book of Yo</b>",
       "at": 1796271164208
@@ -1675,10 +1693,6 @@
     {
       "t": "Added <b>House on Poplar Court</b>",
       "at": 1796246016953
-    },
-    {
-      "t": "Edited <b>The Longest Night</b>",
-      "at": 1796245905061
     }
   ]
 }
