@@ -3698,9 +3698,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "vb1186yobdtu",
+      "added": 1796314571202,
+      "name": "Punk Is Dead",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "61io6hodvo30",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Punk Is Dead</b> (One-Shot)",
+      "at": 1796314571202
+    },
     {
       "t": "Planned <b>Root: The RPG</b> (Long)",
       "at": 1796314559621
@@ -4016,10 +4034,6 @@
     {
       "t": "Added <b>Classroom Deathmatch</b>",
       "at": 1796276557070
-    },
-    {
-      "t": "Added <b>Noumenon</b>",
-      "at": 1796276536445
     }
   ]
 }
