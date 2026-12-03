@@ -1796,10 +1796,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6cqd4ffp3olg",
+      "added": 1796273901124,
+      "title": "Campfire Tales",
+      "type": "Setting",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/564196/call-of-cthulhu-campfire-tales",
+      "desc": "Call of Cthulhu: Campfire Tales enables players to take on the role of scout-investigators as they come face-to-face with dangers beyond this world.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/564196.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Campfire Tales</b>",
+      "at": 1796273901124
+    },
     {
       "t": "Added <b>Vermis</b>",
       "at": 1796273871837
@@ -2115,10 +2134,6 @@
     {
       "t": "Added <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b>",
       "at": 1796250220694
-    },
-    {
-      "t": "Added <b>Houses of the Blooded</b>",
-      "at": 1796250190539
     }
   ]
 }
