@@ -1451,10 +1451,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "5bvmpmmzcyox",
+      "added": 1796272654497,
+      "title": "XII: Inner Demons",
+      "type": "Core Rulebook",
+      "system": "XII: Inner Demons",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/586739/xii-inner-demons",
+      "desc": "XII: INNER DEMONS is an urban survival horror fantasy tabletop role playing game, set in a world much like our own, but with a lurking layer of supernatural predation and nightmare just out of sight.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/34433/586739.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>XII: Inner Demons</b>",
+      "at": 1796272654497
+    },
     {
       "t": "Added <b>Death City</b>",
       "at": 1796272622612
@@ -1770,10 +1789,6 @@
     {
       "t": "Added <b>Kobolds Ate My Baby! The Orange Book</b>",
       "at": 1796248989792
-    },
-    {
-      "t": "Added <b>Legacy: Rhapsody of Blood</b>",
-      "at": 1796248925756
     }
   ]
 }
