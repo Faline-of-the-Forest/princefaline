@@ -2547,10 +2547,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "2dks2uatkogl",
+      "added": 1796276373717,
+      "title": "Murphy's World",
+      "type": "Core Rulebook",
+      "system": "Murphy's World",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/88106/murphy-s-world",
+      "desc": "Murphy's World is a silly place where you can roleplay light-hearted adventures. It can be used with any existing system of rules — you don't have to generate a new Character to use this book!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3523/88106.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Murphy&#39;s World</b>",
+      "at": 1796276373717
+    },
     {
       "t": "Added <b>Do: Pilgrims of the Flying Temple</b>",
       "at": 1796276313109
@@ -2866,10 +2885,6 @@
     {
       "t": "Edited <b>Trinity Continuum Core Rulebook</b>",
       "at": 1796272469109
-    },
-    {
-      "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
-      "at": 1796272462606
     }
   ]
 }
