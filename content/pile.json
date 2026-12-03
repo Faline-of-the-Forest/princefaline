@@ -775,7 +775,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/193258/masks-a-new-generation"
       },
-      "read": false
+      "read": false,
+      "engine": "Powered by the Apocalypse"
     },
     {
       "id": "425ns7dt8dh8",
@@ -1404,6 +1405,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Masks: A New Generation</b>",
+      "at": 1796272001096
+    },
+    {
       "t": "Edited <b>Legacy: Rhapsody of Blood</b>",
       "at": 1796271992411
     },
@@ -1718,10 +1723,6 @@
     {
       "t": "Added <b>Tidal Blades: the Roleplaying Game</b>",
       "at": 1796247105083
-    },
-    {
-      "t": "Added <b>Transformers Roleplaying Game Core Book</b>",
-      "at": 1796246948619
     }
   ]
 }
