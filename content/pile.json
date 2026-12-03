@@ -2757,10 +2757,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "qkig5q29v1za",
+      "added": 1796276857798,
+      "title": "Dead Inside",
+      "type": "Core Rulebook",
+      "system": "Dead Inside",
+      "engine": "PDQ",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/17908/dead-inside-the-roleplaying-game-of-loss-redemption",
+      "desc": "You've realized something terrible has happened: the scales have fallen from your eyes. At this moment, the world is strange, dreamlike, and mutable. Everything is in flux; anything is possible. You see the monsters and magi, sinners and saints, angels and demons who walk the streets with you. Rainbow rings beckon -- are they gates to heaven, hell, or limbo? You feel empty, hollow, cold, hurt. Perhaps you're mad. Perhaps you're saner than you've ever been before.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/542/17908.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Dead Inside</b>",
+      "at": 1796276857799
+    },
     {
       "t": "Added <b>Big Eyes, Small Mouth Revised Second Edition</b>",
       "at": 1796276826553
@@ -3076,10 +3095,6 @@
     {
       "t": "Added <b>Echo of Steel</b>",
       "at": 1796273090479
-    },
-    {
-      "t": "Added <b>Corpse Road to the Cranklands</b>",
-      "at": 1796273065091
     }
   ]
 }
