@@ -793,7 +793,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/242796/legacy-rhapsody-of-blood-worlds-of-legacy-4"
       },
-      "read": false
+      "read": false,
+      "engine": "Powered by the Apocalypse"
     },
     {
       "id": "qngj9wwa9qw0",
@@ -1403,6 +1404,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Legacy: Rhapsody of Blood</b>",
+      "at": 1796271992411
+    },
+    {
       "t": "Edited <b>The Ocean Game</b>",
       "at": 1796271976811
     },
@@ -1717,10 +1722,6 @@
     {
       "t": "Added <b>Transformers Roleplaying Game Core Book</b>",
       "at": 1796246948619
-    },
-    {
-      "t": "Added <b>Trinity Continuum Core Rulebook</b>",
-      "at": 1796246906754
     }
   ]
 }
