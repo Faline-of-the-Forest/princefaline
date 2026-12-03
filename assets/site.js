@@ -216,7 +216,7 @@
       var sessions = out.filter(function (x) { return /^Session/.test(x[0]); }).slice(0, 6);
       out = out.filter(function (x) { return !/^Session/.test(x[0]); }).concat(sessions).slice(0, 12);
       box.hidden = false;
-      box.innerHTML = out.map(function (x) { return '<a href="' + esc(x[2]) + '"><small>' + esc(x[0]) + "</small>" + esc(x[1]) + "</a>"; }).join("") || "<p>Nothing found. Try a campaign, a system or a player codename.</p>";
+      box.innerHTML = out.map(function (x) { return '<a href="' + esc(x[2]) + '"><small>' + esc(x[0]) + "</small>" + esc(x[1]) + "</a>"; }).join("") || "<p>Nothing found. Try a campaign, a game or a player codename.</p>";
     }
     q.addEventListener("focus", load);
     q.addEventListener("input", run);

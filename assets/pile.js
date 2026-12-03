@@ -36,7 +36,7 @@
   var loaded = false, dirty = false, saveT = 0, saving = false;
   var ui = Object.assign({
     view: "materials",
-    m: { layout: "grid", f: {}, type: "", system: "", sort: "added", dir: -1, q: "" },
+    m: { layout: "grid", f: {}, type: "", system: "", engine: "", sort: "added", dir: -1, q: "" },
     c: { layout: "grid", filter: "all", kind: "", length: "", sort: "added", dir: -1, q: "" }
   }, JSON.parse(localStorage.getItem(UIKEY) || "{}"));
   function saveUI() { try { localStorage.setItem(UIKEY, JSON.stringify(ui)); } catch (e) {} }
@@ -180,7 +180,7 @@
         m = { id: "s-" + r.slug, shelf: r.slug, own: [], ownLinks: {}, read: true, added: Date.parse(String(r.date || "").slice(0, 7) + "-01") || Date.now() };
         db.materials.push(m); dirty = true;
       }
-      m.title = r.t; m.edition = r.ed || ""; m.system = r.sys || "";
+      m.title = r.t; m.edition = r.ed || ""; m.system = r.sys || ""; m.engine = r.engine || "";
       m.desc = r.verdict || ""; m.img = r.cover || m.img || "";
       if (!m.type || TO_SHELF[m.type] !== r.type) m.type = FROM_SHELF[r.type] || "Other";
     });
@@ -266,8 +266,10 @@
     var list = live.filter(function (m) { return Object.keys(s.f).every(function (g) { return !s.f[g] || FILTERS[g][s.f[g]].test(m); }); });
     if (s.type) list = list.filter(function (m) { return m.type === s.type; });
     if (s.system) list = list.filter(function (m) { return m.system === s.system; });
-    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (m) { return [m.title, m.system, m.edition].join(" ").toLowerCase().indexOf(q) >= 0; }); }
+    if (s.engine) list = list.filter(function (m) { return m.engine === s.engine; });
+    if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (m) { return [m.title, m.system, m.engine, m.edition].join(" ").toLowerCase().indexOf(q) >= 0; }); }
     sortBy(list, s.sort, s.dir, mGet);
+    var engines = db.materials.map(function (m) { return m.engine; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort();
     var systems = db.materials.map(function (m) { return m.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort();
     var groupsHtml = Object.keys(FILTERS).map(function (g) {
       return '<div class="pl-fgroup" data-g="' + g + '">' + Object.keys(FILTERS[g]).map(function (k) {
@@ -277,17 +279,18 @@
     var body;
     if (!list.length) body = '<div class="pl-empty">' + (db.materials.length ? "Nothing matches these filters." : "The pile is empty. Add the first book that caught your eye.") + "</div>";
     else if (s.layout === "grid") body = '<div class="pl-grid">' + list.map(tome).join("") + "</div>";
-    else body = '<table class="pl-list"><thead><tr><th></th>' + th(s, "title", "Title") + th(s, "type", "Type", "hide-m") + th(s, "system", "System", "hide-m") + '<th class="hide-m">Owned</th>' + th(s, "camps", "Campaigns", "hide-m") + th(s, "status", "Status") + th(s, "rev", "Review") + th(s, "added", "Added", "hide-m") + "</tr></thead><tbody>" +
+    else body = '<table class="pl-list"><thead><tr><th></th>' + th(s, "title", "Title") + th(s, "type", "Type", "hide-m") + th(s, "system", "Game", "hide-m") + '<th class="hide-m">Engine</th>' + '<th class="hide-m">Owned</th>' + th(s, "camps", "Campaigns", "hide-m") + th(s, "status", "Status") + th(s, "rev", "Review") + th(s, "added", "Added", "hide-m") + "</tr></thead><tbody>" +
       list.map(function (m) {
         var r = revOf(m);
-        return '<tr class="r" data-id="' + m.id + '"><td>' + (m.img ? '<img class="thumb" src="' + esc(m.img) + '" alt="">' : '<span class="thumb"></span>') + '</td><td class="t">' + esc(m.title) + '</td><td class="hide-m">' + esc(m.type) + '</td><td class="hide-m">' + esc(m.system) + '</td><td class="hide-m">' + (esc((m.own || []).join(", ")) || "—") + '</td><td class="hide-m">' + (campsFor(m.id).map(function (c) { return esc(c.name); }).join(", ") || "—") + "</td><td>" + pill(status(m)) + "</td><td>" + (r ? stars(r.stars) : '<span class="pl-dim">—</span>') + '</td><td class="hide-m">' + fmtD(m.added) + "</td></tr>";
+        return '<tr class="r" data-id="' + m.id + '"><td>' + (m.img ? '<img class="thumb" src="' + esc(m.img) + '" alt="">' : '<span class="thumb"></span>') + '</td><td class="t">' + esc(m.title) + '</td><td class="hide-m">' + esc(m.type) + '</td><td class="hide-m">' + esc(m.system) + '</td><td class="hide-m">' + esc(m.engine) + '</td><td class="hide-m">' + (esc((m.own || []).join(", ")) || "—") + '</td><td class="hide-m">' + (campsFor(m.id).map(function (c) { return esc(c.name); }).join(", ") || "—") + "</td><td>" + pill(status(m)) + "</td><td>" + (r ? stars(r.stars) : '<span class="pl-dim">—</span>') + '</td><td class="hide-m">' + fmtD(m.added) + "</td></tr>";
       }).join("") + "</tbody></table>";
     $("#pl-view").innerHTML =
       '<div class="pl-head"><h2>Materials</h2><button type="button" class="pl-btn dash" id="pl-add">+ New material</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
       '<div class="pl-filters" id="pl-chips">' + groupsHtml + '</div><div class="pl-controls">' +
       '<span class="grow"></span><select id="pl-tf">' + opt("", "All types", s.type) + TYPES.map(function (t) { return opt(t, t, s.type); }).join("") + "</select>" +
-      '<select id="pl-sf">' + opt("", "All systems", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
-      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "System"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
+      '<select id="pl-sf">' + opt("", "All games", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
+      (engines.length ? '<select id="pl-ef">' + opt("", "All engines", s.engine) + engines.map(function (t) { return opt(t, t, s.engine); }).join("") + "</select>" : "") +
+      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "Game"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
       '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
     $("#pl-add").onclick = function () { editMaterial(); };
     $("#pl-chips").onclick = function (e) {
@@ -297,6 +300,7 @@
       saveUI(); vMaterials();
     };
     $("#pl-tf").onchange = function (e) { s.type = e.target.value; saveUI(); vMaterials(); };
+    if ($("#pl-ef")) $("#pl-ef").onchange = function (e) { s.engine = e.target.value; saveUI(); vMaterials(); };
     $("#pl-sf").onchange = function (e) { s.system = e.target.value; saveUI(); vMaterials(); };
     wireCommon(s, vMaterials);
     $$("#pl-view [data-id]").forEach(function (t) { t.onclick = function () { showMaterial(t.dataset.id); }; });
@@ -314,7 +318,7 @@
     open('<button type="button" class="x" data-close>×</button>' +
       '<div class="pl-detail"><div><div class="tile">' + (m.img ? '<img src="' + esc(m.img) + '" alt="">' : '<div class="ph">' + esc(m.title) + "</div>") + "</div></div>" +
       "<div>" + pill(s) + "<h2>" + esc(m.title) + (m.edition ? ' <span class="pl-ed">' + esc(m.edition) + "</span>" : "") + "</h2>" +
-      '<dl class="pl-kv">' + row("Type", m.type) + row("System", m.system) +
+      '<dl class="pl-kv">' + row("Type", m.type) + row("Game", m.system) + row("Engine", m.engine) +
       row("Owned", m.own && m.own.length ? m.own.map(function (o) { return m.ownLinks && m.ownLinks[o] ? '<a href="' + esc(m.ownLinks[o]) + '" target="_blank" rel="noopener">' + esc(o) + " ↗</a>" : esc(o); }).join(", ") : "Wishlist", true) +
       (m.link ? row("Link", '<a href="' + esc(m.link) + '" target="_blank" rel="noopener">' + esc(m.link.replace(/^https?:\/\//, "").slice(0, 46)) + "</a>", true) : "") +
       row("Used in", cs.map(function (c) { return esc(c.name) + " " + pill(c.status, c.label); }).join("<br>"), true) +
@@ -351,7 +355,8 @@
       '<form class="pl-form" id="mf" novalidate>' +
       '<label class="f full">Title<input type="text" name="title" value="' + esc(e.title) + '"></label>' +
       '<label class="f">Type<select name="type">' + TYPES.map(function (t) { return opt(t, t, e.type); }).join("") + "</select></label>" +
-      '<label class="f">System<input type="text" name="system" list="pl-systems" value="' + esc(e.system) + '"></label>' +
+      '<label class="f">Game<input type="text" name="system" list="pl-systems" value="' + esc(e.system) + '"></label>' +
+      '<label class="f">Engine<input type="text" name="engine" list="pl-engines" value="' + esc(e.engine) + '" placeholder="e.g. PbtA, Chronicles of Darkness"></label>' +
       '<label class="f">Edition<input type="text" name="edition" value="' + esc(e.edition) + '"></label>' +
       '<label class="f">Link<input type="url" name="link" value="' + esc(e.link) + '" placeholder="Store page, review…"></label>' +
       '<div class="full"><span class="lbl">Cover image</span><div class="pl-imgpick"><div class="prev" id="prev">' + (img ? '<img src="' + esc(img) + '">' : "") + "</div>" +
@@ -363,6 +368,7 @@
       '<label class="f full">Thoughts<textarea name="thoughts" rows="6" placeholder="Your review. Blank line between paragraphs.">' + esc(r && r.body) + "</textarea></label></div>" +
       '<div class="full"><span class="lbl">Owned? Where?</span><div class="pl-ownrows">' + OWN.map(function (o) { return '<div class="ownrow"><label><input type="checkbox" name="own" value="' + o + '" ' + (e.own && e.own.indexOf(o) >= 0 ? "checked" : "") + "> " + o + '</label><input type="url" name="ol_' + o + '" placeholder="' + (o === "Physical" ? "Link (optional)" : "Link to it in " + o + " (optional)") + '" value="' + esc(e.ownLinks && e.ownLinks[o]) + '"></div>'; }).join("") + "</div></div>" +
       '<div class="full pl-checks"><label><input type="checkbox" name="read" ' + (e.read || r ? "checked" : "") + "> I've read it</label></div>" +
+      '<datalist id="pl-engines">' + db.materials.map(function (x) { return x.engine; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).map(function (s) { return '<option value="' + esc(s) + '">'; }).join("") + "</datalist>" +
       '<datalist id="pl-systems">' + db.materials.map(function (x) { return x.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).map(function (s) { return '<option value="' + esc(s) + '">'; }).join("") + "</datalist></form>" +
       '<div class="pl-foot-row"><span class="pl-err" id="pl-err"></span><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="savem">' + (m ? "Save" : "Add to the pile") + "</button></div>");
     function setPrev() { $("#prev").innerHTML = img ? '<img src="' + esc(img) + '">' : ""; }
@@ -379,7 +385,7 @@
       btn.disabled = true; err.textContent = "";
       try {
         var o = Object.assign({ id: uid(), added: Date.now() }, m || {});
-        ["title", "type", "system", "edition", "link", "desc"].forEach(function (k) { o[k] = (d.get(k) || "").trim(); });
+        ["title", "type", "system", "engine", "edition", "link", "desc"].forEach(function (k) { o[k] = (d.get(k) || "").trim(); });
         if (file) img = await uploadCover(file, title);
         o.img = img;
         o.own = d.getAll("own"); o.ownLinks = {};
@@ -387,7 +393,7 @@
         o.read = !!d.get("read") || wantRev;
         if (wantRev) {
           var prev = o.shelf ? shelf[o.shelf] : null;
-          var data = { slug: o.shelf || "", t: o.title, ed: o.edition, sys: o.system || o.title, type: TO_SHELF[o.type] || "Resource", stars: rt, date: rdate || curMonth(),
+          var data = { slug: o.shelf || "", t: o.title, ed: o.edition, sys: o.system || o.title, engine: o.engine, type: TO_SHELF[o.type] || "Resource", stars: rt, date: rdate || curMonth(),
             tags: ((prev && prev.tags) || []).join(", "), verdict: o.desc, body: thoughts, cover: o.img };
           var out = await api("POST", "/api/review", data);
           o.shelf = out.slug;
@@ -481,7 +487,7 @@
         (c.site ? '<button type="button" class="pl-btn sm" data-e="' + c.id + '">Materials</button>' :
           '<button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Mark completed") + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button>') + "</div></div>";
     }).join("") + "</div>";
-    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + '<th class="hide-m">System</th>' + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Latest", "hide-m") + "</tr></thead><tbody>" +
+    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + '<th class="hide-m">Game</th>' + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Latest", "hide-m") + "</tr></thead><tbody>" +
       list.map(function (c) {
         var core = c.items.filter(function (i) { return i.role === "core"; }).map(function (i) { var x = mat(i.id); return x && x.title; }).filter(Boolean);
         return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + '</td><td class="hide-m">' + (c.site ? esc(c.sys || "") : esc(c.length)) + "</td><td>" + pill(c.status, c.label) + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + (c.added ? fmtD(c.added) : "—") + "</td></tr>";
@@ -576,7 +582,7 @@
       '<div class="pl-band"><h2>State of the pile</h2><div class="pl-record"><div class="pl-rec">' +
       "<div><b>" + M.length + "</b><span>in the pile</span></div><div class=\"u\"><b>" + c.unread + "</b><span>unread</span></div><div class=\"a\"><b>" + c.unused + "</b><span>unused</span></div><div class=\"us\"><b>" + c.used + "</b><span>used</span></div><div class=\"us\"><b>" + c.reviewed + "</b><span>on the Shelf · " + c.usedNoRev + " used, not reviewed</span></div><div class=\"p\"><b>" + c.passed + "</b><span>passed</span></div><div><b>" + owned + "</b><span>owned · " + (M.length - owned) + " wishlist</span></div></div>" +
       '<div><h4>By status</h4><div class="pl-stack">' + ST.map(function (s) { return '<i style="width:' + c[s] / tot * 100 + "%;background:" + ST_COL[s] + '" title="' + s + ": " + c[s] + '"></i>'; }).join("") + '</div><div class="pl-legend">' + ST.map(function (s) { return '<span><i style="background:' + ST_COL[s] + '"></i>' + s + " " + c[s] + "</span>"; }).join("") + "</div>" +
-      '<div class="pl-bars2"><div><h4>Top systems</h4>' + (topSys.map(function (p) { return '<div class="pl-brow"><span>' + esc(p[0]) + '</span><span class="n">' + p[1] + '</span><div class="pl-track"><i style="width:' + p[1] / maxS * 100 + '%"></i></div></div>'; }).join("") || '<span style="opacity:.6;font-size:14px">No systems yet</span>') + "</div>" +
+      '<div class="pl-bars2"><div><h4>Top games</h4>' + (topSys.map(function (p) { return '<div class="pl-brow"><span>' + esc(p[0]) + '</span><span class="n">' + p[1] + '</span><div class="pl-track"><i style="width:' + p[1] / maxS * 100 + '%"></i></div></div>'; }).join("") || '<span style="opacity:.6;font-size:14px">No games yet</span>') + "</div>" +
       "<div><h4>Campaigns by length</h4>" + byLen.map(function (p) { return '<div class="pl-brow"><span>' + p[0] + '</span><span class="n">' + p[1] + '</span><div class="pl-track"><i style="width:' + p[1] / maxL * 100 + '%"></i></div></div>'; }).join("") + "</div></div></div></div></div>" +
       '<div class="pl-lowlog"><div><h3>By type</h3>' + (byType.length ? '<table class="pl-tt"><thead><tr><th>Type</th>' + ST.map(function (s) { return "<th>" + s + "</th>"; }).join("") + "</tr></thead><tbody>" + byType.map(function (r) { return "<tr><td>" + r.t + "</td>" + ST.map(function (s) { return z(r[s]); }).join("") + "</tr>"; }).join("") + "</tbody></table>" : '<p class="pl-dim">Nothing yet.</p>') + "</div>" +
       '<div><h3>Recent entries</h3><ul class="pl-feed">' + (db.log.slice(0, 20).map(function (l) { return "<li><time>" + fmtD(l.at) + "</time><span>" + l.t + "</span></li>"; }).join("") || '<li class="pl-dim">The log is blank.</li>') + "</ul></div></div>";

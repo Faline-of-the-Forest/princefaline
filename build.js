@@ -249,11 +249,11 @@ const shotData = list => `<script type="application/json" id="shot-data">${json(
 function ledger() {
   const rows = S.map(s => `<tr data-n="${s.n}" data-year="${s.date.slice(0, 4)}" data-type="${s.camp ? "c" : "o"}" data-sys="${esc(s.sys)}" data-month="${esc(fMonth(s.date))}" data-camp="${esc(s.camp ? s.camp.name : "One-shots")}" data-dshort="${fDay(s.date)}" data-dfull="${fDate(s.date)}" data-text="${esc((s.title + " " + (s.camp ? s.camp.name : "") + " " + s.sys).toLowerCase())}"><td class="n">${s.n}</td><td class="d">${fDay(s.date)}</td><td class="t"${editAttr("session", s.n, s.title)}><a href="${s.href}">${esc(s.title)}</a></td><td class="w">${s.camp ? `<a href="/campaigns/${s.camp.slug}/">${esc(s.camp.name)}</a>` : `<span class="tag">One-shot</span> <a href="${sysHref(s.sys)}">${esc(s.sys)}</a>`}</td><td class="h">${dur(s.min)}</td></tr>`).join("");
   return `<div class="tools" id="lg-tools">
-    <label class="search"><span class="vh">Search the ledger</span><input type="search" data-key="q" placeholder="Search sessions, campaigns, systems"></label>
+    <label class="search"><span class="vh">Search the ledger</span><input type="search" data-key="q" placeholder="Search sessions, campaigns, games"></label>
     ${seg("type", [["all", "Everything"], ["c", "Campaigns"], ["o", "One-shots"]])}
     ${sel("year", yearOpts, "Year")}
-    ${sel("sys", [["", "All systems"], ...Object.keys(allSys).sort().map(s => [s, s])], "System")}
-    ${sel("group", [["month", "Month"], ["campaign", "Campaign"], ["system", "System"]], "Group by")}
+    ${sel("sys", [["", "All games"], ...Object.keys(allSys).sort().map(s => [s, s])], "Game")}
+    ${sel("group", [["month", "Month"], ["campaign", "Campaign"], ["system", "Game"]], "Group by")}
   </div>
   <table class="ledger" id="ledger"><tbody>${rows}</tbody></table>
   <button class="btn line" type="button" id="lg-more">Show all ${S.length} sessions</button>`;
@@ -276,10 +276,10 @@ function calendar() {
 }
 function topLists() {
   const tops = {
-    sys: ["Most sessions by system", Object.entries(allSys).sort((a, b) => b[1] - a[1]).map(([n, v]) => [n, v, v, sysHref(n)])],
+    sys: ["Most sessions by game", Object.entries(allSys).sort((a, b) => b[1] - a[1]).map(([n, v]) => [n, v, v, sysHref(n)])],
     camps: ["Longest campaigns", campaigns.slice().sort((a, b) => b.S.length - a.S.length).map(c => [c.name, c.S.length, c.S.length, `/campaigns/${c.slug}/`])],
     long: ["Longest sessions", S.slice().sort((a, b) => b.min - a.min).map(s => [s.title, s.min, dur(s.min), s.href])],
-    shots: ["Most one-shots by system", sysList.map(s => [s.name, s.games.length, s.games.length, `/one-shots/system/${s.slug}/`])],
+    shots: ["Most one-shots by game", sysList.map(s => [s.name, s.games.length, s.games.length, `/one-shots/system/${s.slug}/`])],
   };
   return `<label class="top-pick"><span class="vh">Choose a top list</span><select id="top-pick">${Object.entries(tops).map(([k, [l]]) => `<option value="${k}">${l}</option>`).join("")}</select></label>
   ${Object.entries(tops).map(([k, [, rows]], i) => {
@@ -314,7 +314,7 @@ function renderHome() {
   <div class="rec-grid">
     <dl class="rec-nums">
       <div><dd>${S.length}</dd><dt>sessions</dt></div><div><dd>${Math.round(totalMin / 60)}</dd><dt>hours</dt></div>
-      <div><dd>${Object.keys(allSys).length}</dd><dt>systems</dt></div><div><dd>${campaigns.length}</dd><dt>campaigns</dt></div><div><dd>${OS.length}</dd><dt>one-shots</dt></div>
+      <div><dd>${Object.keys(allSys).length}</dd><dt>games</dt></div><div><dd>${campaigns.length}</dd><dt>campaigns</dt></div><div><dd>${OS.length}</dd><dt>one-shots</dt></div>
     </dl>
     <div class="rec-cal">${calendar()}</div>
     <div class="rec-sys">${topLists()}</div>
@@ -340,11 +340,11 @@ function renderCampaignsIndex() {
   const statusSeg = [["all", `All ${campaigns.length}`], ["running", `Running ${n("running")}`], ["concluded", `Concluded ${n("concluded")}`]];
   const body = `<div class="wrap page"><header class="page-h"><h1>Campaigns</h1>${addBtn("campaign", "New campaign")}</header>
   <div class="tools" id="c-tools">${seg("status", statusSeg)}
-    ${sel("sys", [["", "All systems"], ...[...new Set(campaigns.map(c => c.sys))].sort().map(s => [s, s])], "System")}
+    ${sel("sys", [["", "All games"], ...[...new Set(campaigns.map(c => c.sys))].sort().map(s => [s, s])], "Game")}
     ${sel("sort", [["recent", "Last played"], ["long", "Most sessions"], ["old", "Oldest first"], ["az", "A to Z"]], "Sort")}
     <span class="grow"></span>${seg("view", [["posters", "Posters"], ["list", "List"]])}</div>
   <div class="posters" id="c-posters">${list.map(poster).join("")}</div>
-  <table class="ledger clist" id="c-list" hidden><thead><tr><th>Campaign</th><th>System</th><th>Sessions</th><th>Played</th><th>Ran</th><th>Status</th></tr></thead><tbody>${list.map(c => `<tr data-status="${esc(c.status)}" data-sys="${esc(c.sys)}" data-name="${esc(c.name)}" data-first="${c.first || ""}" data-last="${c.last || ""}" data-count="${c.S.length}"><td class="t"${editAttr("campaign", c.slug, c.name)}><a href="/campaigns/${c.slug}/">${esc(c.name)}</a></td><td>${esc(c.sys)}${edTag(c.ed)}</td><td>${c.S.length}</td><td>${dur(c.min)}</td><td>${fMY(c.first)} to ${c.status === "running" ? "now" : fMY(c.last)}</td><td><span class="status ${c.status === "concluded" ? "concluded" : "running"}">${STATUS[c.status] || "Concluded"}</span></td></tr>`).join("")}</tbody></table>
+  <table class="ledger clist" id="c-list" hidden><thead><tr><th>Campaign</th><th>Game</th><th>Sessions</th><th>Played</th><th>Ran</th><th>Status</th></tr></thead><tbody>${list.map(c => `<tr data-status="${esc(c.status)}" data-sys="${esc(c.sys)}" data-name="${esc(c.name)}" data-first="${c.first || ""}" data-last="${c.last || ""}" data-count="${c.S.length}"><td class="t"${editAttr("campaign", c.slug, c.name)}><a href="/campaigns/${c.slug}/">${esc(c.name)}</a></td><td>${esc(c.sys)}${edTag(c.ed)}</td><td>${c.S.length}</td><td>${dur(c.min)}</td><td>${fMY(c.first)} to ${c.status === "running" ? "now" : fMY(c.last)}</td><td><span class="status ${c.status === "concluded" ? "concluded" : "running"}">${STATUS[c.status] || "Concluded"}</span></td></tr>`).join("")}</tbody></table>
   </div>`;
   write("campaigns/index.html", layout({ title: "Campaigns — Prince Faline's RPG Diaries", active: "Campaigns", body }));
 }
@@ -358,7 +358,7 @@ function renderCampaignDetail(c) {
    <div class="wrap c-hero-in"><a class="back" href="/campaigns/">Campaigns</a>
     <h1${c.logo ? ' class="has-logo"' : ""}>${c.logo ? `<img class="c-logo" src="${esc(c.logo)}" alt="${esc(c.name)}">` : esc(c.name)}</h1><p class="c-tag">${esc(c.tagline || blurb(c))}</p></div></section>
   <div class="facts"><div class="wrap facts-in">
-    <div><dt>System</dt><dd>${rev ? `<a href="/reviews/${rev.slug}/">${esc(c.sys)}</a>` : esc(c.sys)}${edTag(c.ed)}</dd></div>
+    <div><dt>Game</dt><dd>${rev ? `<a href="/reviews/${rev.slug}/">${esc(c.sys)}</a>` : esc(c.sys)}${edTag(c.ed)}</dd></div>${rev && rev.engine ? `<div><dt>Engine</dt><dd>${esc(rev.engine)}</dd></div>` : ""}
     <div><dt>Sessions</dt><dd>${c.S.length}</dd></div><div><dt>Played</dt><dd>${dur(c.min)}</dd></div>
     <div><dt>Ran</dt><dd>${fMY(c.first)} to ${c.status === "running" ? "now" : fMY(c.last)} <span class="status ${c.status === "concluded" ? "concluded" : "running"}">${STATUS[c.status] || "Concluded"}</span></dd></div>
     <nav class="jump">${cast.length ? `<a href="#cast">Cast</a>` : ""}<a href="#episodes">Episodes</a></nav></div></div>
@@ -387,10 +387,10 @@ function mosaic(sy) {
 function renderOneShotsIndex() {
   const hrs = Math.round(OS.reduce((a, s) => a + s.min, 0) / 60);
   const systems = sysList.map(sy => `<a class="system" href="/one-shots/system/${sy.slug}/" data-name="${esc(sy.name)}" data-games="${esc(json(sy.games.map(s => [s.date.slice(0, 4), s.min, s.date])))}">${mosaic(sy)}<h3>${esc(sy.name)}</h3><p class="chips">${chip(plural(sy.games.length, "one-shot"), "g")}${chip(dur(sy.min))}</p></a>`).join("");
-  const body = `<div class="wrap page"><header class="page-h"><h1>One-shots</h1><p class="chips big">${chip(OS.length + " one-shots", "g")}${chip(sysList.length + " systems")}${chip(hrs + " hours")}</p>${addBtn("session", "New one-shot")}</header>
-  <div class="tools" id="os-tools">${seg("view", [["systems", "By system"], ["games", "Every game"]])}
+  const body = `<div class="wrap page"><header class="page-h"><h1>One-shots</h1><p class="chips big">${chip(OS.length + " one-shots", "g")}${chip(sysList.length + " games")}${chip(hrs + " hours")}</p>${addBtn("session", "New one-shot")}</header>
+  <div class="tools" id="os-tools">${seg("view", [["systems", "By game"], ["games", "Every one-shot"]])}
    ${sel("year", yearOpts, "Year")}
-   <span data-only="games" hidden>${sel("sys", [["", "All systems"], ...sysList.map(s => s.name).sort().map(s => [s, s])], "System")}</span>
+   <span data-only="games" hidden>${sel("sys", [["", "All games"], ...sysList.map(s => s.name).sort().map(s => [s, s])], "Game")}</span>
    <span data-only="systems">${sel("sortS", [["count", "Most one-shots"], ["time", "Most time played"], ["recent", "Last played"], ["az", "A to Z"]], "Sort")}</span>
    <span data-only="games" hidden>${sel("sortG", [["recent", "Newest first"], ["time", "Longest first"], ["az", "A to Z"]], "Sort")}</span></div>
   <div class="systems" id="os-systems">${systems}</div>
@@ -432,7 +432,7 @@ function renderReviewsIndex() {
   types.sort((a, b) => (order.indexOf(a) + 1 || 9) - (order.indexOf(b) + 1 || 9));
   const body = `<div class="wrap page"><header class="page-h"><h1>Shelf</h1>${addBtn("review", "New review")} <a class="add admin-only" href="/pile/">Open the Pile</a></header>
   <div class="tools" id="sh-tools">${seg("type", [["all", "Everything"], ...types.map(t => [t, t === "Core Rulebook" ? "Core rulebooks" : t + "s"])])}
-   ${sel("sort", [["rating", "Highest rated"], ["az", "A to Z"]], "Sort")}<span class="grow"></span>${seg("view", [["covers", "Covers"], ["system", "By system"]])}</div>
+   ${sel("sort", [["rating", "Highest rated"], ["az", "A to Z"]], "Sort")}<span class="grow"></span>${seg("view", [["covers", "Covers"], ["system", "By game"]])}</div>
   <div class="books" id="sh-covers">${shelfSorted.map(book).join("")}</div>
   <div id="sh-system" hidden>${Object.entries(groups).map(([s, bs]) => `<section class="sys-row"><header><h2>${esc(s)}</h2><ul class="sys-books">${bs.map(b => `<li><a href="/reviews/${b.slug}/">${esc(b.t)}</a><span>${esc(TYPE_LABEL(b.type))}</span></li>`).join("")}</ul></header><div class="books">${bs.map(book).join("")}</div></section>`).join("")}</div></div>`;
   write("reviews/index.html", layout({ title: "Shelf — Prince Faline's RPG Diaries", active: "Shelf", body }));
@@ -449,7 +449,7 @@ function renderReviewDetail(r) {
   const body = `<div class="wrap page"><a class="back dark" href="/reviews/">Shelf</a>
   <article class="review"${editAttr("review", r.slug, r.t)}><div class="rv-cover">${pic(bookCover(r), r.t, "p34 contain")}</div>
    <div class="rv-main">
-    <p class="chips">${chip(esc(TYPE_LABEL(r.type)), "g")}${chip(esc(r.sys) + (r.ed ? " " + esc(r.ed) : ""))}</p>
+    <p class="chips">${chip(esc(TYPE_LABEL(r.type)), "g")}${chip(esc(r.sys) + (r.ed ? " " + esc(r.ed) : ""))}${r.engine ? chip("Engine: " + esc(r.engine)) : ""}</p>
     <h1>${esc(r.t)}</h1>
     <p class="rv-rate">${starsHtml(r.stars)}<span>${r.date ? "Reviewed " + fMonth(String(r.date).slice(0, 7) + "-01") : ""}</span></p>
     ${r.verdict ? `<div class="rv-blurb">${paraHtml(r.verdict)}</div>` : ""}
@@ -480,7 +480,7 @@ function renderGames() {
    <span class="grow"></span>${seg("view", [["grid", "Grid"], ["list", "List"]])}</div>
   <div id="gres"><p class="count" id="g-count">${dashboards.length} of ${dashboards.length} games</p>
    <div class="tiles" id="g-grid">${tiles}</div>
-   <table class="ledger glist" id="g-list" hidden><thead><tr><th></th><th>Game</th><th>Type</th><th>Players</th><th>System</th><th>About</th></tr></thead><tbody>${rows}</tbody></table>
+   <table class="ledger glist" id="g-list" hidden><thead><tr><th></th><th>Title</th><th>Type</th><th>Players</th><th>Game</th><th>About</th></tr></thead><tbody>${rows}</tbody></table>
    <p class="quiet" id="g-none" hidden>No games match. Clear a filter to see more.</p></div></div>`;
   write("games/index.html", layout({ title: "Games — Prince Faline's RPG Diaries", active: "Games", body }));
 }
@@ -516,7 +516,7 @@ function writeSearchIndex() {
   const out = [];
   Object.keys(PLAYERS).forEach(p => out.push(["Player", p, playerHref(p)]));
   campaigns.forEach(c => out.push(["Campaign", c.name, `/campaigns/${c.slug}/`]));
-  sysList.forEach(s => out.push(["One-shot system", s.name, `/one-shots/system/${s.slug}/`]));
+  sysList.forEach(s => out.push(["One-shot game", s.name, `/one-shots/system/${s.slug}/`]));
   reviews.forEach(r => out.push(["Book", r.t, `/reviews/${r.slug}/`]));
   dashboards.forEach(d => out.push(["Game", d.t, d.url]));
   S.forEach(s => out.push(["Session " + s.n, s.title, s.href]));

@@ -384,6 +384,7 @@ async function handleApi(request, env, url) {
       const existing = await getFile(`content/reviews/${slug}.json`, env);
       const out = {
         slug, t: body.t, ed: body.ed || "", sys: body.sys, type: body.type,
+        engine: String(body.engine !== undefined ? body.engine : (existing ? existing.content.engine : "") || "").trim(),
         stars: Number(body.stars), date: body.date,
         tags: (body.tags || "").split(",").map(s => s.trim()).filter(Boolean),
         verdict: body.verdict, body: body.body,
@@ -392,6 +393,7 @@ async function handleApi(request, env, url) {
         used: body.used !== undefined ? String(body.used).split(",").map(s => s.trim()).filter(Boolean) : (existing ? existing.content.used || [] : []),
         cover: body.cover || (existing ? existing.content.cover : "") || "",
       };
+      if (!out.engine) delete out.engine;
       await putFile(`content/reviews/${slug}.json`, out, existing ? existing.sha : null, `${existing ? "Update" : "Add"} review: ${body.t}`, env);
       return json({ ok: true, slug });
     }
@@ -564,8 +566,8 @@ function adminPage() {
       <label>Campaign</label>
       <select name="campaignSlug" id="campaignSelect"><option value="">— One-Shot —</option></select>
       <div id="sessionSysPick" class="hidden">
-        <label>System (from Reviews marked as "System")</label>
-        <select id="sessionSysSelect"><option value="">— choose a system —</option></select>
+        <label>Game (from Reviews marked as Core Rulebook)</label>
+        <select id="sessionSysSelect"><option value="">— choose a game —</option></select>
       </div>
       <div id="sessionSysInherited" class="inherited hidden"></div>
       <input type="hidden" name="s"><input type="hidden" name="ed"><input type="hidden" name="h">
@@ -579,8 +581,8 @@ function adminPage() {
         <div><label>Runtime (HH:MM)</label><input name="rt" placeholder="04:00" required></div>
       </div>
       <label>Title</label><input name="t" required>
-      <label>System (from Reviews marked as "System")</label>
-      <select id="oneshotSysSelect"><option value="">— choose a system —</option></select>
+      <label>Game (from Reviews marked as Core Rulebook)</label>
+      <select id="oneshotSysSelect"><option value="">— choose a game —</option></select>
       <input type="hidden" name="s"><input type="hidden" name="ed"><input type="hidden" name="h">
       <label>Slug (leave blank to auto-generate; don't change when editing)</label><input name="slug">
       <label>Write-up (separate paragraphs with a blank line)</label><textarea name="writeup"></textarea>
@@ -592,8 +594,8 @@ function adminPage() {
     <form id="form-campaigns" class="editform hidden">
       <label>Name (must match ledger campaign names exactly)</label><input name="name" required>
       <label>Slug (leave blank to auto-generate; don't change when editing)</label><input name="slug">
-      <label>System (from Reviews marked as "System")</label>
-      <select name="sysReview" id="sysReviewSelect"><option value="">— choose a system —</option></select>
+      <label>Game (from Reviews marked as Core Rulebook)</label>
+      <select name="sysReview" id="sysReviewSelect"><option value="">— choose a game —</option></select>
       <input type="hidden" name="sys"><input type="hidden" name="ed">
       <label>Status</label>
       <select name="status"><option value="running">Running</option><option value="concluded">Concluded</option></select>
@@ -626,9 +628,9 @@ function adminPage() {
         <div><label>Edition (optional)</label><input name="ed"></div>
       </div>
       <label>Slug (leave blank to auto-generate; don't change when editing)</label><input name="slug">
-      <label>System</label><input name="sys" required>
+      <label>Game</label><input name="sys" required>
       <div class="row">
-        <div><label>Type</label><select name="type"><option>System</option><option>Module</option><option>Supplement</option><option>Resource</option></select></div>
+        <div><label>Type</label><select name="type"><option value="System">Core Rulebook</option><option>Module</option><option>Supplement</option><option>Resource</option></select></div>
         <div><label>Stars (1-5)</label><input name="stars" type="number" min="1" max="5" required></div>
       </div>
       <label>Date reviewed (YYYY-MM)</label><input name="date" placeholder="2026-08" required>
@@ -644,7 +646,7 @@ function adminPage() {
     <form id="form-dashboards" class="editform hidden">
       <label>Title</label><input name="t" required>
       <label>Campaign</label><input name="c" required>
-      <label>System</label><input name="sys" required>
+      <label>Game</label><input name="sys" required>
       <label>Type</label><select name="kind"><option>Dashboard</option><option>Playset</option><option>Character Sheet</option></select>
       <label>Players (e.g. 3–5)</label><input name="players">
       <label>Photo (tile background)</label>
@@ -756,7 +758,7 @@ async function ensureReviewsAndPeople() {
 function fillSystemOptions(sel, currentSys, currentEd) {
   const systems = (state.reviews || []).filter(r => r.type === "System");
   const match = systems.find(r => r.t === currentSys && (r.ed || "") === (currentEd || ""));
-  let html = '<option value="">— choose a system —</option>' +
+  let html = '<option value="">— choose a game —</option>' +
     systems.map(r => '<option value="' + r.slug + '">' + escapeHtml(r.t) + (r.ed ? ' (' + escapeHtml(r.ed) + ')' : '') + '</option>').join("");
   if (currentSys && !match) {
     html += '<option value="~keep">' + escapeHtml(currentSys) + (currentEd ? ' (' + escapeHtml(currentEd) + ')' : '') + ' — not in Reviews</option>';
@@ -802,8 +804,8 @@ function applySessionSystem() {
     el('[name="s"]', form).value = camp ? (camp.sys || "") : "";
     el('[name="ed"]', form).value = camp ? (camp.ed || "") : "";
     note.textContent = camp
-      ? "System: " + camp.sys + (camp.ed ? " · " + camp.ed : "") + " — from the campaign."
-      : "This campaign has no system set; add one on the Campaigns tab.";
+      ? "Game: " + camp.sys + (camp.ed ? " · " + camp.ed : "") + " — from the campaign."
+      : "This campaign has no game set; add one on the Campaigns tab.";
   } else {
     const sel = el("#sessionSysSelect");
     if (sel.value === "~keep") return;

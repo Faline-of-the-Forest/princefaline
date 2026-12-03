@@ -106,7 +106,7 @@
   async function systemSelect(curSys, curEd) {
     var systems = (await list("reviews")).filter(function (r) { return r.type === "System"; });
     var match = systems.find(function (r) { return r.t === curSys && (r.ed || "") === (curEd || ""); });
-    var html = '<option value="">— choose a system —</option>' + systems.map(function (r) {
+    var html = '<option value="">— choose a game —</option>' + systems.map(function (r) {
       return '<option value="' + esc(r.slug) + '"' + (match && match.slug === r.slug ? " selected" : "") + ">" + esc(r.t) + (r.ed ? " (" + esc(r.ed) + ")" : "") + "</option>";
     }).join("");
     if (curSys && !match) html += '<option value="~keep" selected>' + esc(curSys) + (curEd ? " (" + esc(curEd) + ")" : "") + " — not on the Shelf</option>";
@@ -137,7 +137,7 @@
       fld("Campaign", '<select name="campaignSlug">' + campOpts + "</select>") +
       '<p class="meta" id="pf-inherit"></p>' +
       '<div id="pf-os">' +
-        fld("System", '<select name="sysPick">' + (await systemSelect(item.campaignSlug ? "" : item.s, item.campaignSlug ? "" : item.ed)) + "</select>", "from the Shelf") +
+        fld("Game", '<select name="sysPick">' + (await systemSelect(item.campaignSlug ? "" : item.s, item.campaignSlug ? "" : item.ed)) + "</select>", "from the Shelf") +
         fld("Write-up", area("writeup", 6), "blank line between paragraphs") +
         '<div class="pf-sub"><p class="kicker">Cast</p><div id="pf-oscast"></div><button type="button" id="pf-add-oscast">+ Add character</button></div>' +
         imgField("Cover image", "coverFile", item.cover, "square works best") +
@@ -146,7 +146,7 @@
     openModal(n ? "Edit Session" : "Log a Session", html, async function () {
       var oneShot = !val("campaignSlug");
       if (!val("d") || !val("t") || !hoursFromRuntime(val("rt"))) throw new Error("Date, title and a runtime like 03:30 are required.");
-      if (oneShot && !val("s")) throw new Error("Pick a system for the one-shot.");
+      if (oneShot && !val("s")) throw new Error("Pick a game for the one-shot.");
       var data = { d: val("d"), t: val("t"), rt: val("rt"), h: hoursFromRuntime(val("rt")), campaignSlug: val("campaignSlug"), s: val("s"), ed: val("ed") };
       if (n) data.n = n;
       if (oneShot) {
@@ -176,7 +176,7 @@
       var slug = val("campaignSlug");
       var c = camps.find(function (x) { return x.slug === slug; });
       $("#pf-os", form).hidden = !!slug;
-      $("#pf-inherit", form).textContent = c ? "System: " + c.sys + (c.ed ? " · " + c.ed : "") + " (from the campaign)" : "";
+      $("#pf-inherit", form).textContent = c ? "Game: " + c.sys + (c.ed ? " · " + c.ed : "") + " (from the campaign)" : "";
       if (c) { setVal("s", c.sys); setVal("ed", c.ed || ""); }
       else if (form.elements.sysPick.value && form.elements.sysPick.value !== "~keep") form.elements.sysPick.dispatchEvent(new Event("change"));
     }
@@ -229,7 +229,7 @@
     var materials = (item.materials || []).slice();
     var html =
       fld("Name", inp("name", "required")) +
-      '<div class="two-up">' + fld("System", '<select name="sysPick">' + (await systemSelect(item.sys, item.ed)) + "</select>", "from the Shelf") +
+      '<div class="two-up">' + fld("Game", '<select name="sysPick">' + (await systemSelect(item.sys, item.ed)) + "</select>", "from the Shelf") +
       fld("Status", '<select name="status"><option value="running">Running</option><option value="concluded">Concluded</option></select>') + "</div>" +
       fld("Tagline", inp("tagline")) +
       fld("Summary", area("summary", 6), "blank line between paragraphs") +
@@ -243,7 +243,7 @@
       inp("sys", 'type="hidden"') + inp("ed", 'type="hidden"') + inp("slug", 'type="hidden"') +
       '<datalist id="pf-people">' + people.map(function (p) { return '<option value="' + esc(p.name) + '">'; }).join("") + "</datalist>";
     openModal(slug ? "Edit Campaign" : "New Campaign", html, async function () {
-      if (!val("name") || !val("sys")) throw new Error("A name and a system are required.");
+      if (!val("name") || !val("sys")) throw new Error("A name and a game are required.");
       var cast = [];
       for (var row of $$("#pf-cast .pf-row", form)) {
         var p = (await upload($('[data-f="file"]', row))) || row.dataset.portrait;
@@ -297,8 +297,8 @@
     if (slug) item = (await api("GET", "/api/item?type=reviews&slug=" + encodeURIComponent(slug))).item;
     var html =
       '<div class="two-up">' + fld("Title", inp("t", "required")) + fld("Edition", inp("ed"), "optional") + "</div>" +
-      fld("System", inp("sys", "required")) +
-      '<div class="two-up">' + fld("Material", '<select name="type"><option>System</option><option>Module</option><option>Supplement</option><option>Resource</option></select>') +
+      fld("Game", inp("sys", "required")) + fld("Engine", inp("engine"), "the rules family, e.g. PbtA or Chronicles of Darkness (optional)") +
+      '<div class="two-up">' + fld("Material", '<select name="type"><option value="System">Core Rulebook</option><option>Module</option><option>Supplement</option><option>Resource</option></select>') +
       fld("Stars", inp("stars", 'type="number" min="0" max="5" required')) + "</div>" +
       fld("Reviewed", inp("date", 'placeholder="2026-08" required'), "YYYY-MM") +
       fld("Description", area("verdict", 4), "what the book is; blank line between paragraphs") +
@@ -310,19 +310,19 @@
     openModal(slug ? "Edit Review" : "New Review", html, async function () {
       var missing = [];
       if (!val("t").trim()) missing.push("Title");
-      if (!val("sys").trim()) missing.push("System");
+      if (!val("sys").trim()) missing.push("Game");
       if (val("stars") === "") missing.push("Stars");
       if (missing.length) throw new Error("Please fill in: " + missing.join(", ") + ".");
       var date = val("date").trim();
       if (!/^\d{4}-\d{2}(-\d{2})?$/.test(date)) throw new Error("Reviewed should be a date like 2026-08.");
       setVal("date", date.slice(0, 7));
       var data = {};
-      ["t", "ed", "slug", "sys", "type", "stars", "date", "tags", "verdict", "body"].forEach(function (k) { data[k] = val(k); });
+      ["t", "ed", "slug", "sys", "engine", "type", "stars", "date", "tags", "verdict", "body"].forEach(function (k) { data[k] = val(k); });
       data.cover = (await upload(form.elements.coverFile)) || item.cover || "";
       await api("POST", "/api/review", data);
       saved("Review");
     });
-    ["t", "ed", "slug", "sys", "type", "stars", "date", "verdict", "body"].forEach(function (k) { setVal(k, item[k]); });
+    ["t", "ed", "slug", "sys", "engine", "type", "stars", "date", "verdict", "body"].forEach(function (k) { setVal(k, item[k]); });
     setVal("date", String(item.date || "").slice(0, 7));
     setVal("tags", (item.tags || []).join(", "));
   }
@@ -333,7 +333,7 @@
     if (index !== undefined && index !== "") item = (await api("GET", "/api/item?type=dashboards&index=" + encodeURIComponent(index))).item;
     var html =
       fld("Title", inp("t", "required")) +
-      '<div class="two-up">' + fld("Campaign", inp("c", "required")) + fld("System", inp("sys", "required")) + "</div>" +
+      '<div class="two-up">' + fld("Campaign", inp("c", "required")) + fld("Game", inp("sys", "required")) + "</div>" +
       '<div class="two-up">' + fld("Type", '<select name="kind"><option>Dashboard</option><option>Playset</option><option>Character Sheet</option></select>') + fld("Players", inp("players", 'placeholder="3–5"')) + "</div>" +
       fld("Description", area("note", 3, 'maxlength="110"'), '<span id="pf-count">0/110</span> so it fits the tile') +
       fld("Live URL", inp("url", "required")) +
