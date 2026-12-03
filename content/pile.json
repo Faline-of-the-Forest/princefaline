@@ -1286,10 +1286,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "g2omymb7ds0u",
+      "added": 1796271012894,
+      "title": "Flesh",
+      "type": "Core Rulebook",
+      "system": "Flesh",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/590835/flesh",
+      "desc": "Immerse yourself in the world of Flesh, an alternate history where humanity was nearly wiped out in 1666 by an apocalyptic event know as The Laceration. Players step into the role of Ríastra, mutated superhuman abominations, as they sail the 7 seas in this body horror pirate experience.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/36482/590835.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Flesh</b>",
+      "at": 1796271012894
+    },
     {
       "t": "Added <b>Amentalio</b>",
       "at": 1796270986674
@@ -1605,10 +1623,6 @@
     {
       "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796245566325
-    },
-    {
-      "t": "Added <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
-      "at": 1796245499305
     }
   ]
 }
