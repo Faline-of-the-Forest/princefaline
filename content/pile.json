@@ -1977,10 +1977,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mm8ejvv5hzyu",
+      "added": 1796274569046,
+      "title": "HEATSIGNATURE",
+      "type": "Supplement",
+      "system": "Mothership",
+      "engine": "Panic Engine",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/534382/heatsignature-advanced-inventory-and-weapons-for-mothership-ttrpg",
+      "desc": "HEATSIGNATURE is a weapon expansion for the Mothership® Sci-Fi Horror RPG, giving your players the tools to fight, adapt, and survive the horrors of deep space.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/30753/534382.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>HEATSIGNATURE</b>",
+      "at": 1796274569046
+    },
     {
       "t": "Added <b>The Bride of Pendle</b>",
       "at": 1796274534397
@@ -2296,10 +2315,6 @@
     {
       "t": "Added <b>The Ocean Game</b>",
       "at": 1796271249805
-    },
-    {
-      "t": "Added <b>COLDSTORAGE</b>",
-      "at": 1796271215298
     }
   ]
 }
