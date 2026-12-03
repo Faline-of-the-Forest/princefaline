@@ -2974,9 +2974,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "cmsgmm4b17w4",
+      "added": 1796312417332,
+      "name": "Campfire Tales",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "6cqd4ffp3olg",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Campfire Tales</b> (Short)",
+      "at": 1796312417332
+    },
     {
       "t": "Planned <b>Two-Headed Serpent</b> (Long)",
       "at": 1796312311740
@@ -3292,10 +3314,6 @@
     {
       "t": "Added <b>Alien RPG Evolved Edition Core Rulebook</b>",
       "at": 1796274165853
-    },
-    {
-      "t": "Added <b>Cats! The Conspurracy - Core Rulebook</b>",
-      "at": 1796274109550
     }
   ]
 }
