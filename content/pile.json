@@ -3134,9 +3134,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "l34pyr678yp2",
+      "added": 1796312778662,
+      "name": "Armatures",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "au5763e075cp",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Armatures</b> (One-Shot)",
+      "at": 1796312778662
+    },
     {
       "t": "Edited <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
       "at": 1796312766819
@@ -3452,10 +3470,6 @@
     {
       "t": "Added <b>The Sutra of Pale Leaves - Twin Suns Rising</b>",
       "at": 1796274776527
-    },
-    {
-      "t": "Added <b>Dolmenwood Campaign Book</b>",
-      "at": 1796274734310
     }
   ]
 }
