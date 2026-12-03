@@ -1526,10 +1526,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "wlfrjxusj25b",
+      "added": 1796272938911,
+      "title": "Gothic by Gaslight",
+      "type": "Setting",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/584227/gothic-by-gaslight-a-campaign-in-four-parts-for-call-of-cthulhu",
+      "desc": "Gothic by Gaslight is a four-part campaign for Call of Cthulhu, 7th edition. This campaign celebrates the Gothic horror stories of the Gaslight era, imbuing classic themes and villains with a cosmic horror twist.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/584227.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Gothic by Gaslight</b>",
+      "at": 1796272938911
+    },
     {
       "t": "Added <b>The Age of Goblins Roleplaying Game</b>",
       "at": 1796272877883
@@ -1845,10 +1864,6 @@
     {
       "t": "Added <b>Dragonbane Core Set</b>",
       "at": 1796249278886
-    },
-    {
-      "t": "Added <b>Fear Itself 2nd Edition</b>",
-      "at": 1796249250086
     }
   ]
 }
