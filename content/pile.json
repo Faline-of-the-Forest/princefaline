@@ -691,7 +691,7 @@
       "added": 1796248703291,
       "title": "Mutant City Blues 2nd Edition",
       "type": "Core Rulebook",
-      "system": "GUMSHOE",
+      "system": "Mutant City Blues",
       "edition": "2e",
       "link": "https://www.drivethrurpg.com/en/product/309559/mutant-city-blues-2nd-edition",
       "desc": "Ever since the Sudden Mutation Event, people have been able to fly. Phase through walls. Read minds. Shoot bolts of energy from their fingertips. Walk into dreams.",
@@ -702,7 +702,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/309559/mutant-city-blues-2nd-edition"
       },
-      "read": false
+      "read": false,
+      "engine": "GUMSHOE"
     },
     {
       "id": "eovx83yi4dat",
@@ -1400,6 +1401,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
+      "at": 1796271944950
+    },
+    {
       "t": "Edited <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
       "at": 1796271920943
     },
@@ -1714,10 +1719,6 @@
     {
       "t": "Added <b>Vaesen</b>",
       "at": 1796246647456
-    },
-    {
-      "t": "Added <b>Warhammer Fantasy Roleplay: Core Rulebook</b>",
-      "at": 1796246589721
     }
   ]
 }
