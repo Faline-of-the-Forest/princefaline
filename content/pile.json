@@ -2412,10 +2412,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "sxoa7elid5p9",
+      "added": 1796276022813,
+      "title": "BESM Fourth Edition",
+      "type": "Core Rulebook",
+      "system": "Big Eyes, Small Mouth",
+      "engine": "",
+      "edition": "4e",
+      "link": "https://www.drivethrurpg.com/en/product/297755/besm-fourth-edition-big-eyes-small-mouth",
+      "desc": "Welcome to the Fourth Edition of Big Eyes, Small Mouth– the multi-genre role-playing game for all your anime and manga adventures! Whether your gaming preference runs towards comedy or drama, fantasy or science fiction, horror or romance, shojo or shonen, BESM Fourth Edition has everything you need to help you make your favourite anime and manga characters and stories come to life.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/15393/297755.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>BESM Fourth Edition</b>",
+      "at": 1796276022814
+    },
     {
       "t": "Added <b>Fight! 2nd Edition</b>",
       "at": 1796275975773
@@ -2731,10 +2750,6 @@
     {
       "t": "Edited <b>Kobolds Ate My Baby! The Orange Book</b>",
       "at": 1796272241792
-    },
-    {
-      "t": "Edited <b>Mazes Fantasy Roleplaying</b>",
-      "at": 1796272229162
     }
   ]
 }
