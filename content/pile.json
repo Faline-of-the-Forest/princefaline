@@ -3263,6 +3263,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "s5283lxsoaex",
+      "added": 1796316852921,
+      "title": "A Jump Through Time",
+      "type": "Supplement",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479705/power-rangers-roleplaying-game-jump-through-time-sourcebook",
+      "desc": "A Jump Through Time features a wealth of new options for your Power Rangers Roleplaying Game, both for players and Game Masters! Play as the Purple, Orange, or advanced Spectrum Quantum Ranger Roles.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479705.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4237,6 +4252,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>A Jump Through Time</b>",
+      "at": 1796316852922
+    },
+    {
       "t": "Added <b>Across the Stars</b>",
       "at": 1796316828836
     },
@@ -4551,10 +4570,6 @@
     {
       "t": "Planned <b>Do: Pilgrims of the Flying Temple</b> (One-Shot)",
       "at": 1796313017200
-    },
-    {
-      "t": "Planned <b>First Responders</b> (Short)",
-      "at": 1796312995488
     }
   ]
 }
