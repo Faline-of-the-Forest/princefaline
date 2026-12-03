@@ -3485,9 +3485,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "it79mt8uzy6e",
+      "added": 1796314037702,
+      "name": "Mystery Flesh Pit National Park",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1nj3odx0pfuu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mystery Flesh Pit National Park</b> (Short)",
+      "at": 1796314037702
+    },
     {
       "t": "Planned <b>Mutant City Blues</b> (Short)",
       "at": 1796313992832
@@ -3803,10 +3821,6 @@
     {
       "t": "Added <b>Fight! 2nd Edition</b>",
       "at": 1796275975773
-    },
-    {
-      "t": "Added <b>Electric Bastionland</b>",
-      "at": 1796275935740
     }
   ]
 }
