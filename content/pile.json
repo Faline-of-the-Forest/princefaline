@@ -3368,6 +3368,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "dgdpzzmnurl0",
+      "added": 1796317155108,
+      "title": "Knights of Canterlot",
+      "type": "Setting",
+      "system": "My Little Pony Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/510292/my-little-pony-roleplaying-game-knights-of-canterlot-sourcebook",
+      "desc": "Knights of Canterlot transforms your My Little Pony Roleplaying Game into an epic fantasy campaign. This book gives you tools to tell tales of adventure, friendship, and magic, whether it’s a game of Ogres and Oubliettes, dealing with the Pillars of Equestria, or as part of a questing or scholarly society dedicated to the ideals of Equestria. Become a swift archer, charming bard, mighty fighter, wise magicians, cunning rogues, or powerful witch ready to support their friends with song and a story.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/510292.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4342,6 +4357,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Knights of Canterlot</b>",
+      "at": 1796317155109
+    },
+    {
       "t": "Added <b>The Phantom Gambit</b>",
       "at": 1796317107236
     },
@@ -4656,10 +4675,6 @@
     {
       "t": "Planned <b>Household</b> (Long)",
       "at": 1796313608216
-    },
-    {
-      "t": "Planned <b>Green Oaks</b> (One-Shot)",
-      "at": 1796313577602
     }
   ]
 }
