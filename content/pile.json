@@ -3263,6 +3263,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "n7m89fh8j7ih",
+      "added": 1796316615881,
+      "title": "Hawk’s Personnel Files",
+      "type": "Supplement",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/538149/g-i-joe-roleplaying-game-hawk-s-personnel-files-sourcebook",
+      "desc": "Hawk’s Personnel Files brings G.I. JOE classic characters from the series’ golden era of 1982 to 1986, drawn from the original 13 to specialists like Airtight, Lady Jaye, and Shipwreck! Among them are a wealth of historic characters and villains, and Game Master advice on running stories throughout some of the most memorable series from Larry Hama’s early comic runs and the classic Sunbow cartoon.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/538149.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4237,6 +4252,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Hawk’s Personnel Files</b>",
+      "at": 1796316615881
+    },
+    {
       "t": "Added <b>Intercontinental Adventures: Factions in Action Vol. 2</b>",
       "at": 1796316565721
     },
@@ -4551,10 +4570,6 @@
     {
       "t": "Planned <b>Annalise</b> (One-Shot)",
       "at": 1796312751610
-    },
-    {
-      "t": "Planned <b>Amentalio</b> (One-Shot)",
-      "at": 1796312740629
     }
   ]
 }
