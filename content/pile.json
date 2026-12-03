@@ -3768,9 +3768,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "wi8dchqldxht",
+      "added": 1796314690001,
+      "name": "Slugblaster",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "50l15lmzk5ft",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Slugblaster</b> (Medium)",
+      "at": 1796314690001
+    },
     {
       "t": "Planned <b>Specters</b> (One-Shot)",
       "at": 1796314675235
@@ -4086,10 +4104,6 @@
     {
       "t": "Added <b>Chill Second Edition</b>",
       "at": 1796276724448
-    },
-    {
-      "t": "Added <b>Ninja Burger: The RPG 2nd Edition</b>",
-      "at": 1796276696338
     }
   ]
 }
