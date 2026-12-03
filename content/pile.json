@@ -3398,6 +3398,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "z01el4a3wl3r",
+      "added": 1796317240023,
+      "title": "Dark Skies Over Equestria",
+      "type": "Module",
+      "system": "My Little Pony Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479698/my-little-pony-roleplaying-game-dark-skies-over-equestria-adventure-series-book",
+      "desc": "The land of Equestria is about to face a deadly new threat from the mysterious changelings. Queen Chrysalis plots tirelessly against the protectors of the Elements of Harmony and defeating her will need cunning, insight and the power of friendship to prevail.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479698.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4372,6 +4387,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Dark Skies Over Equestria</b>",
+      "at": 1796317240024
+    },
+    {
       "t": "Added <b>Story of the Seasons</b>",
       "at": 1796317187006
     },
@@ -4686,10 +4705,6 @@
     {
       "t": "Planned <b>Kobolds Ate My Baby!</b> (One-Shot)",
       "at": 1796313685842
-    },
-    {
-      "t": "Planned <b>Houses of the Blooded</b> (Long)",
-      "at": 1796313647651
     }
   ]
 }
