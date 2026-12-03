@@ -3488,6 +3488,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ypk24y0kvcdq",
+      "added": 1796342376302,
+      "title": "Star Crossed",
+      "type": "Core Rulebook",
+      "system": "Star Crossed",
+      "engine": "",
+      "edition": "",
+      "link": "https://bullypulpitgames.itch.io/star-crossed",
+      "desc": "Two players craft characters who are powerfully attracted to each other, but have a compelling reason not to act on their feelings. Watch the attraction between them grow as you play out scenes, taking turns describing what your character says and does. Some of the things you’ll want your character to do are going to increase that attraction—and when that happens, you are going to pull a brick out from an increasingly shaky tower and place it on the top.",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6gfnsuVR9lygCgfWPMuFS9t5jozl_-99Y2paAwEkJg&s=10",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4574,6 +4589,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Star Crossed</b>",
+      "at": 1796342376302
+    },
+    {
       "t": "Marked <b>Oni</b> read",
       "at": 1796342293960
     },
@@ -4888,10 +4907,6 @@
     {
       "t": "Planned <b>The Zorcerer of Zo</b> (One-Shot)",
       "at": 1796314961884
-    },
-    {
-      "t": "Planned <b>The Yellow King</b> (Long)",
-      "at": 1796314951241
     }
   ]
 }
