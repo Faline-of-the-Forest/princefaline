@@ -194,7 +194,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/454022/cloud-empress-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": "Panic Engine"
     },
     {
       "id": "ez9bzbv7tehd",
@@ -1410,6 +1411,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Cloud Empress: Rulebook</b>",
+      "at": 1796272175282
+    },
+    {
       "t": "Edited <b>Ronin: The Book of Yo</b>",
       "at": 1796272082860
     },
@@ -1724,10 +1729,6 @@
     {
       "t": "Added <b>The Devil&#39;s Dandy Dogs</b>",
       "at": 1796247359685
-    },
-    {
-      "t": "Added <b>The Wildsea</b>",
-      "at": 1796247289935
     }
   ]
 }
