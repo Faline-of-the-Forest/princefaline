@@ -3323,6 +3323,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "uclbkru8rly0",
+      "added": 1796317007832,
+      "title": "A Glutton for Punishment",
+      "type": "Core Rulebook",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/442375/power-rangers-roleplaying-game-a-glutton-for-punishment-adventure",
+      "desc": "This 32-page adventure for the Power Rangers Roleplaying Game \"A Glutton for Punishment,\" makes a great follow up to the introductory adventure found in the Power Rangers Roleplaying Game Core Rulebook.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/442375.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4297,6 +4312,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>A Glutton for Punishment</b>",
+      "at": 1796317007832
+    },
+    {
       "t": "Added <b>Adventures in Angel Grove</b>",
       "at": 1796316981304
     },
@@ -4611,10 +4630,6 @@
     {
       "t": "Added <b>My Little Pony Roleplaying Game Core Rulebook</b>",
       "at": 1796313310842
-    },
-    {
-      "t": "Added <b>Unnatural Disaster</b>",
-      "at": 1796313252056
     }
   ]
 }
