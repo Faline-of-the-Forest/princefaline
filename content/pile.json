@@ -3895,9 +3895,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4bzk6t3gknr2",
+      "added": 1796315003966,
+      "name": "They Came From...",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "y5ql4pfs7osk",
+          "role": "core"
+        },
+        {
+          "id": "g5zdhwyc6jyx",
+          "role": "core"
+        },
+        {
+          "id": "2lc54aktz2ix",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>They Came From...</b> (One-Shot)",
+      "at": 1796315003966
+    },
     {
       "t": "Planned <b>The Zorcerer of Zo</b> (One-Shot)",
       "at": 1796314961884
@@ -4213,10 +4239,6 @@
     {
       "t": "Planned <b>Chariot of the Gods</b> (Short)",
       "at": 1796311558478
-    },
-    {
-      "t": "Added <b>Strange Adventures: Volume One</b>",
-      "at": 1796277121671
     }
   ]
 }
