@@ -2472,10 +2472,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "w192khavg4u5",
+      "added": 1796276161661,
+      "title": "Motobushido",
+      "type": "Core Rulebook",
+      "system": "Motobushido",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/117797/motobushido-the-motorcycle-samurai-rpg",
+      "desc": "Motobushido is a tabletop role-playing game about brotherhood, sacrifice, and death - all part of the Motorcycle Samurai lifestyle. In this game, you and a group of your friends play a pack of motorcycle-riding samurai in the years after a great war ravaged the land - a war that your side lost. You are the last of a dying breed of warriors. As motobushi you travel a hostile world that rejects your ideals, and tell the stories of your trials and adventures.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2751/117797.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Motobushido</b>",
+      "at": 1796276161673
+    },
     {
       "t": "Added <b>The Strange Corebook</b>",
       "at": 1796276138276
@@ -2791,10 +2810,6 @@
     {
       "t": "Edited <b>RuneQuest - Roleplaying in Glorantha</b>",
       "at": 1796272383309
-    },
-    {
-      "t": "Edited <b>Root: The Roleplaying Game</b>",
-      "at": 1796272347264
     }
   ]
 }
