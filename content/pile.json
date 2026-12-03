@@ -2577,10 +2577,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "gv1kpa0wn2p7",
+      "added": 1796276485483,
+      "title": "Dead of Night",
+      "type": "Core Rulebook",
+      "system": "Dead of Night",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/81572/dead-of-night",
+      "desc": "Dead of Night is the roleplaying game of campfire tales, slasher movies and b-movie horror. It is a game of screaming victims, unstoppable killers and slavering monsters, where the horror movie clichés flow thicker than blood and the only victory is survival.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/538/81572.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Dead of Night</b>",
+      "at": 1796276485483
+    },
     {
       "t": "Added <b>Bob, Lord of Evil</b>",
       "at": 1796276405877
@@ -2896,10 +2915,6 @@
     {
       "t": "Edited <b>The Longest Night</b>",
       "at": 1796272510996
-    },
-    {
-      "t": "Edited <b>Under Hollow Hills</b>",
-      "at": 1796272476662
     }
   ]
 }
