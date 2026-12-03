@@ -3458,6 +3458,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "66nznmrir19t",
+      "added": 1796342175281,
+      "title": "Asher’s Ridge",
+      "type": "Core Rulebook",
+      "system": "Asher's Ridge",
+      "engine": "",
+      "edition": "",
+      "link": "https://montfordtales.itch.io/ashers-ridge",
+      "desc": "Asher’s Ridge is a fully collaborative tabletop roleplaying game for 1 to 4 players, where you direct—and play through—episodes of an original paranormal drama television series.   Experience the unexplainable in the breathtaking heart of the Lake District. Gather your cast of characters, scout your filming locations, and make a show that will keep them guessing for years to come.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/21061/569555.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4544,6 +4559,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Asher’s Ridge</b>",
+      "at": 1796342175282
+    },
+    {
       "t": "Edited <b>Oni</b>",
       "at": 1796342014331
     },
@@ -4858,10 +4877,6 @@
     {
       "t": "Planned <b>Teenagers from Outerspace</b> (One-Shot)",
       "at": 1796314737282
-    },
-    {
-      "t": "Planned <b>Strange Things Afoot</b> (One-Shot)",
-      "at": 1796314725371
     }
   ]
 }
