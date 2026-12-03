@@ -1389,18 +1389,23 @@
       "added": 1796271249805,
       "title": "The Ocean Game",
       "type": "Core Rulebook",
-      "system": "GUMSHOE",
-      "edition": "",
+      "system": "Fear Itself",
+      "edition": "2nd",
       "link": "https://www.drivethrurpg.com/en/product/568214/the-ocean-game",
       "desc": "Plunge your players into a surreal maze of dream and nightmare in a head-tripping experience for Fear Itself.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/568214.webp",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "engine": "GUMSHOE"
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>The Ocean Game</b>",
+      "at": 1796271976811
+    },
     {
       "t": "Edited <b>Fear Itself 2nd Edition</b>",
       "at": 1796271964240
@@ -1716,10 +1721,6 @@
     {
       "t": "Added <b>Trinity Continuum Core Rulebook</b>",
       "at": 1796246906754
-    },
-    {
-      "t": "Added <b>Under Hollow Hills</b>",
-      "at": 1796246694278
     }
   ]
 }
