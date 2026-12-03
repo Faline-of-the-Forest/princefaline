@@ -3119,9 +3119,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "93ojnd4p8dtm",
+      "added": 1796312751610,
+      "name": "Annalise",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6tkorjdznphl",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Annalise</b> (One-Shot)",
+      "at": 1796312751610
+    },
     {
       "t": "Planned <b>Amentalio</b> (One-Shot)",
       "at": 1796312740629
@@ -3437,10 +3455,6 @@
     {
       "t": "Added <b>The Laundry Roleplaying Game: Operative&#39;s Handbook</b>",
       "at": 1796274661110
-    },
-    {
-      "t": "Added <b>HEATSIGNATURE</b>",
-      "at": 1796274569046
     }
   ]
 }
