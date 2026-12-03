@@ -3053,6 +3053,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "t03vo8b85viu",
+      "added": 1796315993814,
+      "title": "Shock & Mayhem",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://renegadegamestudios.com/g-i-joe-transformers-roleplaying-game-shock-mayhem/?srsltid=AY6E963rCgOQ9I7vS4aN5Q43GrYbMVEJk65krqFOWt8I3ArpMdciVDn-",
+      "desc": "The Decepticons and Destro’s Iron Grenadiers have teamed up to design a dangerous new Energon-based technology they call “Energon-V.” The heroes of G.I. JOE and the Autobots must team up and stop this new threat before it evolves beyond the prototypical stage—but what if they are already too late?",
+      "img": "https://cdn11.bigcommerce.com/s-kftzvkkgjv/images/stencil/1280x1280/products/4507/7653/Shock_and_Mayhem_FREE_RPG_2025_Cover__32098.1747427228.jpg?c=1",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4027,6 +4042,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Shock &amp; Mayhem</b>",
+      "at": 1796315993814
+    },
+    {
       "t": "Added <b>Cobra/Con Fusion</b>",
       "at": 1796315917539
     },
@@ -4341,10 +4360,6 @@
     {
       "t": "Passed on <b>Be Like a Crow</b> — No use for journaling games",
       "at": 1796312163819
-    },
-    {
-      "t": "Added <b>Wan Shi Tong&#39;s Adventure Guide</b>",
-      "at": 1796312087699
     }
   ]
 }
