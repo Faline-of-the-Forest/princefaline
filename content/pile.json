@@ -3160,51 +3160,6 @@
       "read": false
     },
     {
-      "id": "35a0re2fddv5",
-      "added": 1796316344177,
-      "title": "Catch a Falling Starscream",
-      "type": "Module",
-      "system": "Transformers Roleplaying Game",
-      "engine": "Essence20",
-      "edition": "",
-      "link": "https://www.drivethrurpg.com/en/product/495966/transformers-roleplaying-game-catch-a-falling-starscream",
-      "desc": "Catch a Falling Starscream is an adventure for the Transformers Roleplaying Game and The Decepticon Directive, best suited for four to six 1st level Decepticon characters. This adventure can be easily introduced into many Decepticon campaigns or work as a single-session game. We’ve provided six pregenerated Decepticon characters that work well with this scenario; these character use options found in The Decepticon Directive. Just print out the included PDF character sheets and jump into the action!",
-      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495966.webp",
-      "own": [],
-      "ownLinks": {},
-      "read": false
-    },
-    {
-      "id": "ccrn3606dzwx",
-      "added": 1796316372753,
-      "title": "Winner’s Cup",
-      "type": "Core Rulebook",
-      "system": "Transformers Roleplaying Game",
-      "engine": "Essence20",
-      "edition": "",
-      "link": "https://www.drivethrurpg.com/en/product/495965/transformers-roleplaying-game-winner-s-cup",
-      "desc": "Teletraan-1 has discovered a source of Energon in the Midwestern region of the United States. Unfortunately, it has turned up in the most unlikely of places, and the Decepticons have their eyes on the prize as well! It will be a race to the finish line to keep it out of the hands of your enemy, as you team up in this new adventure for the Transformers Roleplaying Game from Renegade Games Studios!",
-      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495965.webp",
-      "own": [],
-      "ownLinks": {},
-      "read": false
-    },
-    {
-      "id": "43ez8n10ezmy",
-      "added": 1796316419050,
-      "title": "Yesterday to Today",
-      "type": "Core Rulebook",
-      "system": "Transformers Roleplaying Game",
-      "engine": "Essence20",
-      "edition": "",
-      "link": "https://www.drivethrurpg.com/en/product/509494/transformers-roleplaying-game-yesterday-to-today",
-      "desc": "This adventure is designed for a team of 4–6 Autobot characters hand-picked by Optimus Prime to investigate a brazen Decepticon attack against a corporate megafarmer’s fields not too far from the Ark. While stopping the rogue Cybertronians, the heroes discover that there is more in those fields than corn waiting to be harvested. It’s up to the Autobots to get to the bottom of this prehistoric mystery and strike a blow against Megatron’s goons in the process!",
-      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/509494.webp",
-      "own": [],
-      "ownLinks": {},
-      "read": false
-    },
-    {
       "id": "ztvelm2kfheb",
       "added": 1796316442067,
       "title": "Cobra Codex",
@@ -4282,6 +4237,18 @@
   ],
   "log": [
     {
+      "t": "Removed <b>Catch a Falling Starscream</b>",
+      "at": 1796316749277
+    },
+    {
+      "t": "Removed <b>Winner’s Cup</b>",
+      "at": 1796316747132
+    },
+    {
+      "t": "Removed <b>Yesterday to Today</b>",
+      "at": 1796316744808
+    },
+    {
       "t": "Added <b>The Emerald Oubliette</b>",
       "at": 1796316701396
     },
@@ -4588,18 +4555,6 @@
     {
       "t": "Edited <b>Cyberpunk RED</b>",
       "at": 1796312964392
-    },
-    {
-      "t": "Planned <b>CY_BORG</b> (One-Shot)",
-      "at": 1796312928790
-    },
-    {
-      "t": "Planned <b>Cloud Empress</b> (Medium)",
-      "at": 1796312905427
-    },
-    {
-      "t": "Planned <b>Armatures</b> (One-Shot)",
-      "at": 1796312778662
     }
   ]
 }
