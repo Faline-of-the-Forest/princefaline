@@ -3158,6 +3158,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "35a0re2fddv5",
+      "added": 1796316344177,
+      "title": "Catch a Falling Starscream",
+      "type": "Module",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/495966/transformers-roleplaying-game-catch-a-falling-starscream",
+      "desc": "Catch a Falling Starscream is an adventure for the Transformers Roleplaying Game and The Decepticon Directive, best suited for four to six 1st level Decepticon characters. This adventure can be easily introduced into many Decepticon campaigns or work as a single-session game. We’ve provided six pregenerated Decepticon characters that work well with this scenario; these character use options found in The Decepticon Directive. Just print out the included PDF character sheets and jump into the action!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495966.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4132,6 +4147,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Catch a Falling Starscream</b>",
+      "at": 1796316344177
+    },
+    {
       "t": "Added <b>Danger at Dinobot Island</b>",
       "at": 1796316317372
     },
@@ -4446,10 +4465,6 @@
     {
       "t": "Planned <b>The Sutra of Pale Leaves</b> (Short)",
       "at": 1796312517631
-    },
-    {
-      "t": "Planned <b>Viral</b> (Long)",
-      "at": 1796312482358
     }
   ]
 }
