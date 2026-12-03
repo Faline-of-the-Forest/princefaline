@@ -3531,9 +3531,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pfuq9ad42k10",
+      "added": 1796314159332,
+      "name": "octaNe",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "un8vw6wex1gm",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>octaNe</b> (One-Shot)",
+      "at": 1796314159332
+    },
     {
       "t": "Planned <b>Noumenon</b> (Short)",
       "at": 1796314147819
@@ -3849,10 +3867,6 @@
     {
       "t": "Added <b>Blue Rose: The AGE RPG of Romantic Fantasy</b>",
       "at": 1796276100093
-    },
-    {
-      "t": "Added <b>Strange Things Afoot</b>",
-      "at": 1796276053781
     }
   ]
 }
