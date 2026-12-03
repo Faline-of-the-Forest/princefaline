@@ -212,7 +212,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/410316/brindlewood-bay-kickstarter-edition"
       },
-      "read": false
+      "read": false,
+      "engine": "Carved by Brindlewood"
     },
     {
       "id": "htk1h6w7uazd",
@@ -1392,6 +1393,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Brindlewood Bay</b>",
+      "at": 1796271788829
+    },
+    {
       "t": "Edited <b>Basic Roleplaying: Universal Game Engine</b>",
       "at": 1796271777152
     },
@@ -1706,10 +1711,6 @@
     {
       "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796246226939
-    },
-    {
-      "t": "Added <b>Be Like a Crow</b>",
-      "at": 1796246165679
     }
   ]
 }
