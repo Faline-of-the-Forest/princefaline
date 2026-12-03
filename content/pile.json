@@ -2517,10 +2517,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "2t8o9pvpix1g",
+      "added": 1796276291524,
+      "title": "Witch: The Road to Lindisfarne",
+      "type": "Core Rulebook",
+      "system": "Witch: The Road to Lindisfarne",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/104060/witch-the-road-to-lindisfarne",
+      "desc": "It is the year of our Lord 1350 and an unholy plague sweeps across our beloved Britain. Measures have been taken to contain and eliminate it, but still families must surrender their mothers, fathers, sons and daughters to the mass graves.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4670/104060.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Witch: The Road to Lindisfarne</b>",
+      "at": 1796276291524
+    },
     {
       "t": "Added <b>Mekayana</b>",
       "at": 1796276249644
@@ -2836,10 +2855,6 @@
     {
       "t": "Edited <b>Symbaroum - Core Rulebook</b>",
       "at": 1796272448132
-    },
-    {
-      "t": "Edited <b>They Came From Beneath the Sea!</b>",
-      "at": 1796272419347
     }
   ]
 }
