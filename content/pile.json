@@ -1691,10 +1691,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "m2bp43dfwdy9",
+      "added": 1796273560737,
+      "title": "Carry-On",
+      "type": "Core Rulebook",
+      "system": "Carry-On",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/562123/carry-on",
+      "desc": "This book contains everything you need to start playing Carry-On: a tabletop roleplaying and deckbuilding game. Here, your playing card deck and your adventuring backpack are one and the same. Every item you carry is also a card that can be shuffled, drawn, and played. As you explore, you will loot a continuous stream of exciting new cards and face decisions for both deckbuilding and adventuring needs.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/34076/562123.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Carry-On</b>",
+      "at": 1796273560737
+    },
     {
       "t": "Added <b>Twilight Sword - Core Rulebook</b>",
       "at": 1796273469941
@@ -2010,10 +2029,6 @@
     {
       "t": "Added <b>Avatar Legends: The Roleplaying Game</b>",
       "at": 1796249965439
-    },
-    {
-      "t": "Added <b>Basic Roleplaying: Universal Game Engine</b>",
-      "at": 1796249892610
     }
   ]
 }
