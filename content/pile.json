@@ -3098,6 +3098,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "xpy31c1o9fk8",
+      "added": 1796316159752,
+      "title": "Technorganic Secrets",
+      "type": "Supplement",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://renegadegamestudios.com/transformers-roleplaying-game-technorganic-secrets-sourcebook/?srsltid=AY6E9636nLOce8k2ZDS__l6fDDXPHe9cwNPnRzsl-1Y1TVjhDjPJagA6",
+      "desc": "With the power of the Technorganic Secrets at your fingertips, your adventures are ready to leap into the Beast Wars or dive into animal forms for your Autobots and Decepticons. With signature characters like Optimus Primal, Blackarachnia, Grimlock, Tankor, and Megatron at the ready, you have a full cast of characters to play some of the best stories the Transformers Roleplaying Game can offer!",
+      "img": "https://cdn11.bigcommerce.com/s-kftzvkkgjv/images/stencil/1280x1280/products/3560/6403/TF_Technorganic_Secrets_Front_COVER__17786.1728075970.jpg?c=1",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4072,6 +4087,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Technorganic Secrets</b>",
+      "at": 1796316159752
+    },
+    {
       "t": "Added <b>The Enigma of Combination</b>",
       "at": 1796316118075
     },
@@ -4386,10 +4405,6 @@
     {
       "t": "Assigned <b>Nephews in Peril</b> to <b>Brindlewood Bay</b>",
       "at": 1796312260140
-    },
-    {
-      "t": "Added <b>Nephews in Peril</b>",
-      "at": 1796312241779
     }
   ]
 }
