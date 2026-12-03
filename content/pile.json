@@ -1370,10 +1370,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "o0srie2uiutp",
+      "added": 1796271249805,
+      "title": "The Ocean Game",
+      "type": "Core Rulebook",
+      "system": "GUMSHOE",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/568214/the-ocean-game",
+      "desc": "Plunge your players into a surreal maze of dream and nightmare in a head-tripping experience for Fear Itself.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/568214.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Ocean Game</b>",
+      "at": 1796271249805
+    },
     {
       "t": "Added <b>COLDSTORAGE</b>",
       "at": 1796271215298
@@ -1689,10 +1707,6 @@
     {
       "t": "Added <b>The Two-Headed Serpent</b>",
       "at": 1796246068081
-    },
-    {
-      "t": "Added <b>House on Poplar Court</b>",
-      "at": 1796246016953
     }
   ]
 }
