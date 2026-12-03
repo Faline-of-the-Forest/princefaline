@@ -2933,6 +2933,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "7jvbupsxkdbu",
+      "added": 1796313310842,
+      "title": "My Little Pony Roleplaying Game Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "My Little Pony Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479696/my-little-pony-roleplaying-game-core-rulebook?src=hottest_filtered",
+      "desc": "In the My Little Pony Roleplaying Game, players craft their own custom pony character to use in their storytelling game of friendship and magic, as they combat various Threats and other problems in Equestria and beyond throughout their adventures, led by their Game Master. The Game Master can use pre-written adventures (in the Core Rulebook and supplements) or use adventure hooks presented in the book to create all new stories for the players to enjoy.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479696.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3257,6 +3272,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>My Little Pony Roleplaying Game Core Rulebook</b>",
+      "at": 1796313310842
+    },
+    {
       "t": "Added <b>Unnatural Disaster</b>",
       "at": 1796313252056
     },
@@ -3571,10 +3590,6 @@
     {
       "t": "Added <b>UVG 2E: Ultraviolet Grasslands and the Black City</b>",
       "at": 1796275336321
-    },
-    {
-      "t": "Added <b>Old Gods of Appalachia Roleplaying Game</b>",
-      "at": 1796275305586
     }
   ]
 }
