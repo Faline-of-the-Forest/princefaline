@@ -1511,10 +1511,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "q7ce6b4uhr23",
+      "added": 1796272877883,
+      "title": "The Age of Goblins Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "The Age of Goblins Roleplaying Game",
+      "engine": "Q System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/585483/the-age-of-goblins-roleplaying-game",
+      "desc": "You play goblins living on the edge of survival in a huge, untamed wilderness filled with ancient ruins, forgotten magic, enormous monsters and things that really should have been left alone.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/34006/585483.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Age of Goblins Roleplaying Game</b>",
+      "at": 1796272877883
+    },
     {
       "t": "Added <b>Return of the Living Dead Cinematic Sourcebook</b>",
       "at": 1796272835412
@@ -1830,10 +1849,6 @@
     {
       "t": "Added <b>Fear Itself 2nd Edition</b>",
       "at": 1796249250086
-    },
-    {
-      "t": "Added <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
-      "at": 1796249139895
     }
   ]
 }
