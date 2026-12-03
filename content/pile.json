@@ -3278,6 +3278,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "dp3d8l3aos2p",
+      "added": 1796316875809,
+      "title": "Beneath the Helmet",
+      "type": "Supplement",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479715/power-rangers-roleplaying-game-beneath-the-helmet-sourcebook",
+      "desc": "Beneath the Helmet presents new story opportunities for teenagers with attitude in any Power Rangers Roleplaying Game campaign. How does your Ranger balance saving the world with pop quizzes, performance reviews, and the challenges of everyday life? And what happens when your principal or boss is more of a monster than they appear?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479715.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4252,6 +4267,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Beneath the Helmet</b>",
+      "at": 1796316875809
+    },
+    {
       "t": "Added <b>A Jump Through Time</b>",
       "at": 1796316852922
     },
@@ -4566,10 +4585,6 @@
     {
       "t": "Planned <b>Electric Bastionland</b> (Medium)",
       "at": 1796313074606
-    },
-    {
-      "t": "Planned <b>Do: Pilgrims of the Flying Temple</b> (One-Shot)",
-      "at": 1796313017200
     }
   ]
 }
