@@ -3091,9 +3091,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "djs84n187op8",
+      "added": 1796312719052,
+      "name": "Classroom Deathmatch",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "b2ko0230olxq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Classroom Deathmatch</b> (One-Shot)",
+      "at": 1796312719052
+    },
     {
       "t": "Planned <b>Avatar Legends</b> (Medium)",
       "at": 1796312690911
@@ -3409,10 +3427,6 @@
     {
       "t": "Added <b>The Bride of Pendle</b>",
       "at": 1796274534397
-    },
-    {
-      "t": "Edited <b>Scion Second Edition Book One: Origin</b>",
-      "at": 1796274475709
     }
   ]
 }
