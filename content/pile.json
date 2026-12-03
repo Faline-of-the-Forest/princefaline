@@ -3105,9 +3105,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ap40igm585cl",
+      "added": 1796312740629,
+      "name": "Amentalio",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qmbc591vd7si",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Amentalio</b> (One-Shot)",
+      "at": 1796312740629
+    },
     {
       "t": "Planned <b>Classroom Deathmatch</b> (One-Shot)",
       "at": 1796312719052
@@ -3423,10 +3441,6 @@
     {
       "t": "Added <b>HEATSIGNATURE</b>",
       "at": 1796274569046
-    },
-    {
-      "t": "Added <b>The Bride of Pendle</b>",
-      "at": 1796274534397
     }
   ]
 }
