@@ -1337,14 +1337,15 @@
       "added": 1796271087287,
       "title": "Ronin: Densetsu",
       "type": "Supplement",
-      "system": "Mörk Borg",
+      "system": "Ronin",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/584203/ronin-densetsu",
       "desc": "A 300+ page expansion to Rōnin chronicling the legends, warriors, and traditions of Kage no Shima.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29341/584203.webp",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "engine": "Borg"
     },
     {
       "id": "2dp87loqg7g6",
@@ -1406,6 +1407,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>Ronin: Densetsu</b>",
+      "at": 1796272068881
+    },
     {
       "t": "Edited <b>Punk Is Dead</b>",
       "at": 1796272054623
@@ -1721,10 +1726,6 @@
     {
       "t": "Added <b>They Came From Beneath the Sea!</b>",
       "at": 1796247214148
-    },
-    {
-      "t": "Added <b>Threefold: A Modern AGE Campaign Setting</b>",
-      "at": 1796247171727
     }
   ]
 }
