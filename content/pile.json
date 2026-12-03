@@ -600,7 +600,7 @@
       "added": 1796248332972,
       "title": "Punk Is Dead",
       "type": "Core Rulebook",
-      "system": "Mörk Borg",
+      "system": "Punk Is Dead",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/499817/punk-is-dead",
       "desc": "A TTRPG set in the Un-united Kingdom where the world is going to sh*t in a sack cart, and music is all you've got left. Just like those four brave bozos on the Titanic, you're gonna keep playing until your last amp falls into the abyss.",
@@ -611,7 +611,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/499817/punk-is-dead"
       },
-      "read": false
+      "read": false,
+      "engine": "Borg"
     },
     {
       "id": "qceq2xndxv8l",
@@ -1406,6 +1407,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Punk Is Dead</b>",
+      "at": 1796272054623
+    },
+    {
       "t": "Edited <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
       "at": 1796272011970
     },
@@ -1720,10 +1725,6 @@
     {
       "t": "Added <b>Threefold: A Modern AGE Campaign Setting</b>",
       "at": 1796247171727
-    },
-    {
-      "t": "Edited <b>Cloud Empress: Rulebook</b>",
-      "at": 1796247115042
     }
   ]
 }
