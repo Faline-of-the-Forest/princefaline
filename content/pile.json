@@ -2112,10 +2112,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "5k6l52act5h4",
+      "added": 1796275089400,
+      "title": "Salvage Union",
+      "type": "Core Rulebook",
+      "system": "Salvage Union",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/470816/salvage-union",
+      "desc": "Salvage Union is a post-apocalyptic mech tabletop roleplaying game with simple to learn mechanics. You play as salvager mech pilots who scour the wasteland for salvage in scrap built mechs.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/22126/470816.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Salvage Union</b>",
+      "at": 1796275089400
+    },
     {
       "t": "Added <b>Outgunned Adventure</b>",
       "at": 1796275011196
@@ -2431,10 +2450,6 @@
     {
       "t": "Edited <b>Power Rangers Roleplaying Game Core Rulebook</b>",
       "at": 1796271909790
-    },
-    {
-      "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
-      "at": 1796271892488
     }
   ]
 }
