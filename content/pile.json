@@ -3839,9 +3839,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "y5qrzjhmi16i",
+      "added": 1796314881402,
+      "name": "The Between",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ltp8k102hmo7",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Between</b> (Long)",
+      "at": 1796314881402
+    },
     {
       "t": "Added <b>The Between</b>",
       "at": 1796314862599
@@ -4157,10 +4175,6 @@
     {
       "t": "Added <b>InSpectres</b>",
       "at": 1796276877291
-    },
-    {
-      "t": "Added <b>Dead Inside</b>",
-      "at": 1796276857799
     }
   ]
 }
