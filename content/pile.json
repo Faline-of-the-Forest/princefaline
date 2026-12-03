@@ -1646,10 +1646,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "b5ob51j5scph",
+      "added": 1796273372501,
+      "title": "France Occulte",
+      "type": "Setting",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/577695/french-france-occulte",
+      "desc": "France Occulte is a complete guide dedicated to France and its colonial empire during the 1920s.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/577695.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>France Occulte</b>",
+      "at": 1796273372501
+    },
     {
       "t": "Added <b>Discworld: Adventures in Ankh-Morpork - Digest Edition Core Rulebook</b>",
       "at": 1796273319327
@@ -1965,10 +1984,6 @@
     {
       "t": "Added <b>Call of Cthulhu - Keeper&#39;s Rulebook</b>",
       "at": 1796249828440
-    },
-    {
-      "t": "Added <b>Castle Falkenstein</b>",
-      "at": 1796249780305
     }
   ]
 }
