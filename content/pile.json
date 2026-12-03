@@ -3602,9 +3602,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "1uuc2xaj8vk7",
+      "added": 1796314454215,
+      "name": "World of Killers",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e39husf4zxhb",
+          "role": "core"
+        },
+        {
+          "id": "wmd1exlo82qx",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>World of Killers</b> (Short)",
+      "at": 1796314454215
+    },
     {
       "t": "Edited <b>World of Killers</b>",
       "at": 1796314434573
@@ -3920,10 +3942,6 @@
     {
       "t": "Added <b>Do: Pilgrims of the Flying Temple</b>",
       "at": 1796276313109
-    },
-    {
-      "t": "Added <b>Witch: The Road to Lindisfarne</b>",
-      "at": 1796276291524
     }
   ]
 }
