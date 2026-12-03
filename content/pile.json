@@ -2487,10 +2487,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "fjuuu7cogp79",
+      "added": 1796276188053,
+      "title": "Numenera",
+      "type": "Core Rulebook",
+      "system": "Numenera",
+      "engine": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/114133/numenera",
+      "desc": "Set in a far, far distant future, the NumeneraTM RPG puts a new spin on traditional fantasy, creating something unique to reinvigorate the imagination of gamers everywhere. Player characters explore a world of mystery and danger to find leftover artifacts of the past: bits of nanotechnology, the datasphere threaded among still-orbiting satellites, bio-engineered creatures, and myriad strange and wondrous devices that defy understanding. Numenera is about discovering the wonders of the worlds that came before, not for their own sake, but as the means to improve the present and build a future.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/114133.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Numenera</b>",
+      "at": 1796276188053
+    },
     {
       "t": "Added <b>Motobushido</b>",
       "at": 1796276161673
@@ -2806,10 +2825,6 @@
     {
       "t": "Edited <b>Slugblaster</b>",
       "at": 1796272403162
-    },
-    {
-      "t": "Edited <b>RuneQuest - Roleplaying in Glorantha</b>",
-      "at": 1796272383309
     }
   ]
 }
