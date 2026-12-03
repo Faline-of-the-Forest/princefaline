@@ -1736,10 +1736,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "2lc54aktz2ix",
+      "added": 1796273685897,
+      "title": "They Came From the Danger Zone!",
+      "type": "Core Rulebook",
+      "system": "They Came From...",
+      "engine": "StoryPath",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/566290/they-came-from-the-danger-zone",
+      "desc": "They Came from the Danger Zone! is the latest in the They Came From line of tabletop roleplaying games. Danger Zone! sees characters ranging from muscular commandos and buzzing cyborgs, to grizzled cops, dangerous clones, and lethal combat masters taking on the array of evil forces who want to dominate, nuke, or otherwise terrorize the world!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/566290.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>They Came From the Danger Zone!</b>",
+      "at": 1796273685897
+    },
     {
       "t": "Added <b>The Year of the Goat</b>",
       "at": 1796273646319
@@ -2055,10 +2074,6 @@
     {
       "t": "Added <b>4D Mixtape</b>",
       "at": 1796250071159
-    },
-    {
-      "t": "Added <b>Public Access</b>",
-      "at": 1796250031604
     }
   ]
 }
