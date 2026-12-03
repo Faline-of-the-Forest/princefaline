@@ -1856,10 +1856,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "u6h7m11e85f2",
+      "added": 1796274109550,
+      "title": "Cats! The Conspurracy - Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Cats! The Conspurracy",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/530634/cats-the-conspurracy-core-rulebook",
+      "desc": "Cats ! The Conspurracy is a complete tabletop roleplaying game. You play « awakened » cats with great psychic powers, whose ancestors created mankind ! And your mission is to protect « the Conspurracy », the veil cast over human reality in order to make them think cats are only pets.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3891/530634.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Cats! The Conspurracy - Core Rulebook</b>",
+      "at": 1796274109550
+    },
     {
       "t": "Added <b>Planet of the Apes RPG Core Rulebook</b>",
       "at": 1796274075703
@@ -2175,10 +2194,6 @@
     {
       "t": "Added <b>PSYCHOMORTIS</b>",
       "at": 1796270811490
-    },
-    {
-      "t": "Added <b>Cryo Drakus</b>",
-      "at": 1796270762793
     }
   ]
 }
