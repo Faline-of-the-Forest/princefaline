@@ -1916,10 +1916,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mf5axovodwi3",
+      "added": 1796274377931,
+      "title": "Specters",
+      "type": "Core Rulebook",
+      "system": "Specters",
+      "engine": "Year Zero Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/539351/specters",
+      "desc": "Step into the shadows where the living and the dead collide. Specters is a tabletop role-playing game of haunted places, restless spirits, and those brave, or foolish, enough to face them.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/8015/539351.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Specters</b>",
+      "at": 1796274377931
+    },
     {
       "t": "Added <b>Plan 9 from Outer Space the Game</b>",
       "at": 1796274354126
@@ -2235,10 +2254,6 @@
     {
       "t": "Added <b>Witching Hour</b>",
       "at": 1796271038635
-    },
-    {
-      "t": "Added <b>Flesh</b>",
-      "at": 1796271012894
     }
   ]
 }
