@@ -22,7 +22,7 @@
 .pl-stats{display:flex;gap:34px;flex-wrap:wrap;margin:0 0 26px}
 .pl-stats div{font-size:14px;color:var(--ink2)}
 .pl-stats b{display:block;font:700 34px/1.05 var(--display);color:var(--ink)}
-.pl-tabs{display:flex;gap:6px;border-bottom:2px solid var(--line);margin-bottom:28px}
+.pl-tabs{margin-top:34px;display:flex;gap:6px;border-bottom:2px solid var(--line);margin-bottom:28px}
 .pl-tabs button{padding:10px 16px;font-size:17px;font-weight:600;color:var(--ink2);border-bottom:3px solid transparent;margin-bottom:-2px}
 .pl-tabs button:hover{color:var(--red)}
 .pl-tabs button.on{color:var(--red);border-color:var(--red)}
@@ -50,6 +50,7 @@
 /* status pills + stars */
 .pl-pill{display:inline-block;font:700 11px/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;padding:4px 7px;border-radius:3px;color:#fff}
 .pl-pill.unread{background:#a99b78}.pl-pill.read{background:#3f6b8a}.pl-pill.assigned{background:#76924f}
+.pl-pill.running{background:#3f6b8a}
 .pl-pill.used,.pl-pill.completed{background:var(--gold);color:var(--ink)}.pl-pill.passed{background:var(--ink)}.pl-pill.planned{background:#76924f}
 .pl-pill.shelf{background:var(--red)}
 .pl-stars{color:var(--red);letter-spacing:1px;font-size:14px}.pl-stars .o{color:#e0d2a6}
@@ -83,7 +84,12 @@
 .pl-camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
 .pl-camp{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 14px 30px -20px rgba(70,50,10,.45);display:flex;flex-direction:column}
 .pl-camp .band{height:8px;background:#76924f;color:inherit}
+.pl-camp.running .band{background:#3f6b8a}
 .pl-camp.completed .band{background:var(--gold)}
+.pl-phase{margin-bottom:38px}
+.pl-phase>h3{font:700 26px var(--display);margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+.pl-phase>h3 .c{font:600 14px var(--ui);color:var(--ink2);margin-left:6px}
+.pl-phase.running>h3{border-color:#3f6b8a}.pl-phase.planned>h3{border-color:#76924f}.pl-phase.completed>h3{border-color:var(--gold)}
 .pl-camp .in{padding:16px 18px;flex:1;display:flex;flex-direction:column}
 .pl-camp .tagrow{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--ink2)}
 .pl-camp h3{font:700 24px/1.15 var(--display);margin:6px 0 4px}

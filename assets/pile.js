@@ -198,16 +198,14 @@
     sessions.forEach(function (x) { if (x.campaignSlug) last[x.campaignSlug] = Math.max(last[x.campaignSlug] || 0, Date.parse(x.d) || 0); });
     site = campaigns.map(function (c) {
       var l = link(c.materials), running = c.status === "running";
-      return { id: "c:" + c.slug, site: true, kind: "campaign", slug: c.slug, name: c.name, sys: c.sys + (c.ed ? " " + c.ed : ""), status: running ? "planned" : "completed", label: running ? "running" : "concluded", added: last[c.slug] || 0, items: l.items, extra: l.extra };
+      return { id: "c:" + c.slug, site: true, kind: "campaign", slug: c.slug, name: c.name, sys: c.sys + (c.ed ? " " + c.ed : ""), status: running ? "running" : "completed", label: "", added: last[c.slug] || 0, items: l.items, extra: l.extra };
     }).concat(sessions.filter(function (x) { return !x.campaignSlug; }).map(function (x) {
       var l = link(x.materials);
       return { id: "o:" + x.n, site: true, kind: "oneshot", n: x.n, name: x.t, sys: x.s + (x.ed ? " " + x.ed : ""), status: "completed", label: "one-shot", added: Date.parse(x.d) || 0, href: x.slug ? "/one-shots/" + x.slug + "/" : "/one-shots/", items: l.items, extra: l.extra };
     }));
   }
   function shell() {
-    root.innerHTML = '<header class="page-h"><h1 id="pl-title"></h1></header>' +
-      '<div class="pl-stats" id="pl-stats"></div>' +
-      '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
+    root.innerHTML = '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
       '<div id="pl-view"></div>';
     $("#pl-tabs").onclick = function (e) { var b = e.target.closest("button"); if (!b) return; ui.view = b.dataset.v; saveUI(); render(); };
   }
@@ -224,13 +222,6 @@
   function render() {
     if (!loaded) return;
     $$("#pl-tabs button").forEach(function (b) { b.classList.toggle("on", b.dataset.v === ui.view); });
-    var cnt = counts();
-    var H = { materials: ["The Pile", "Every book that caught my eye, owned or wished for. Reviewed ones live on the Shelf too."],
-      campaigns: ["Campaigns", "The tables the pile is bound for, planned and completed."],
-      passed: ["Passed", "Left on the shelf, and why."], log: ["The Log", "The state of the pile."] }[ui.view];
-    $("#pl-title").textContent = H[0];
-    $("#pl-stats").innerHTML = ui.view === "log" ? "" : [["In the pile", db.materials.length], ["Unread", cnt.unread], ["Unused", cnt.unused], ["Used", cnt.used], ["Reviewed", cnt.reviewed], ["Campaigns", camps().length]]
-      .map(function (p) { return "<div><b>" + p[1] + "</b>" + p[0] + "</div>"; }).join("");
     ({ materials: vMaterials, campaigns: vCampaigns, passed: vPassed, log: vLog })[ui.view]();
   }
 
@@ -466,8 +457,10 @@
 
   /* ---------- campaigns ---------- */
   var KINDS = [["", "Everything"], ["campaign", "Campaigns"], ["oneshot", "One-shots"], ["planned", "Planned tables"]];
+  var PHASES = [["running", "Running"], ["planned", "Planned"], ["completed", "Completed"]];
+  var NEXT = { planned: ["running", "Start running"], running: ["completed", "Mark completed"], completed: ["planned", "Reopen"] };
   var kindOf = function (c) { return c.site ? c.kind : "planned"; };
-  function cGet(c, k) { return { length: LORD.indexOf(c.length), name: c.name.toLowerCase(), added: c.added || 0, status: c.status === "completed" ? 1 : 0, count: c.items.length, done: c.done || 0 }[k]; }
+  function cGet(c, k) { return { length: LORD.indexOf(c.length), name: c.name.toLowerCase(), added: c.added || 0, count: c.items.length }[k]; }
   function vCampaigns() {
     var s = ui.c, all = camps();
     var list = all.filter(function (c) { return s.filter === "all" || c.status === s.filter; });
@@ -477,34 +470,43 @@
     sortBy(list, s.sort, s.dir, cGet);
     var n = function (k) { return all.filter(function (c) { return c.status === k; }).length; };
     var items = function (c) { return c.items.slice().sort(function (a, b) { return (a.role === "core" ? 0 : 1) - (b.role === "core" ? 0 : 1); }); };
-    var sub = function (c) { return c.site ? esc(c.sys || "") : esc(c.length) + " · " + esc((LENGTHS.find(function (l) { return l[0] === c.length; }) || [])[1] || ""); };
+    var sub = function (c) { return c.site ? esc(c.sys || "") : (c.length ? esc(c.length) + " · " + esc((LENGTHS.find(function (l) { return l[0] === c.length; }) || [])[1] || "") : ""); };
     var link = function (c) { return c.site ? '<a class="pl-shelf-link" href="' + (c.kind === "campaign" ? "/campaigns/" + esc(c.slug) + "/" : c.href) + '">Open ↗</a>' : ""; };
-    var body;
-    if (!list.length) body = '<div class="pl-empty">' + (all.length ? "Nothing matches these filters." : "No campaigns yet.") + "</div>";
-    else if (s.layout === "grid") body = '<div class="pl-camps">' + list.map(function (c) {
-      return '<div class="pl-camp ' + c.status + '"><div class="band"></div><div class="in"><div class="tagrow">' + pill(c.status, c.label) + "<span>" + sub(c) + "</span>" + (c.done ? "<span>· done " + fmtD(c.done) + "</span>" : "") + '<span class="grow"></span>' + link(c) + "</div><h3>" + esc(c.name) + "</h3>" + (c.pitch ? "<p>" + esc(c.pitch) + "</p>" : "") +
-        '<div class="covers">' + (items(c).map(function (i) { return cov(mat(i.id), i.role === "core" ? "core" : ""); }).join("") || '<span class="pl-dim">No materials yet</span>') + '</div></div><div class="acts">' +
-        (c.site ? '<button type="button" class="pl-btn sm" data-e="' + c.id + '">Materials</button>' :
-          '<button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + (c.status === "completed" ? "Reopen" : "Mark completed") + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button>') + "</div></div>";
-    }).join("") + "</div>";
-    else body = '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + '<th class="hide-m">Game</th>' + th(s, "status", "Status") + '<th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Latest", "hide-m") + "</tr></thead><tbody>" +
-      list.map(function (c) {
-        var core = c.items.filter(function (i) { return i.role === "core"; }).map(function (i) { var x = mat(i.id); return x && x.title; }).filter(Boolean);
-        return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + '</td><td class="hide-m">' + (c.site ? esc(c.sys || "") : esc(c.length)) + "</td><td>" + pill(c.status, c.label) + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + (c.added ? fmtD(c.added) : "—") + "</td></tr>";
-      }).join("") + "</tbody></table>";
+    function cards(g) {
+      return '<div class="pl-camps">' + g.map(function (c) {
+        return '<div class="pl-camp ' + c.status + '"><div class="band"></div><div class="in"><div class="tagrow">' + pill(c.status, c.label) + "<span>" + sub(c) + "</span>" + '<span class="grow"></span>' + link(c) + "</div><h3>" + esc(c.name) + "</h3>" + (c.pitch ? "<p>" + esc(c.pitch) + "</p>" : "") +
+          '<div class="covers">' + (items(c).map(function (i) { return cov(mat(i.id), i.role === "core" ? "core" : ""); }).join("") || '<span class="pl-dim">No materials yet</span>') + '</div></div><div class="acts">' +
+          (c.site ? '<button type="button" class="pl-btn sm" data-e="' + c.id + '">Materials</button>' :
+            '<button type="button" class="pl-btn sm ' + (c.status === "completed" ? "ghost" : "") + '" data-t="' + c.id + '">' + NEXT[c.status][1] + '</button><span class="grow"></span><button type="button" class="pl-btn ghost sm" data-e="' + c.id + '">Edit</button><button type="button" class="pl-btn ghost sm" data-d="' + c.id + '">Delete</button>') + "</div></div>";
+      }).join("") + "</div>";
+    }
+    function table(g) {
+      return '<table class="pl-list"><thead><tr>' + th(s, "name", "Campaign") + '<th class="hide-m">Game</th><th class="hide-m">Length</th><th class="hide-m">Core</th>' + th(s, "count", "Materials", "n") + th(s, "added", "Latest", "hide-m") + "<th></th></tr></thead><tbody>" +
+        g.map(function (c) {
+          var core = c.items.filter(function (i) { return i.role === "core"; }).map(function (i) { var x = mat(i.id); return x && x.title; }).filter(Boolean);
+          return '<tr class="r" data-e="' + c.id + '"><td class="t">' + esc(c.name) + (c.label ? ' <span class="pl-dim">' + esc(c.label) + "</span>" : "") + '</td><td class="hide-m">' + (c.site ? esc(c.sys || "") : "") + '</td><td class="hide-m">' + esc(c.length || "") + '</td><td class="hide-m">' + (esc(core.join(", ")) || "—") + '</td><td class="n">' + c.items.length + '</td><td class="hide-m">' + (c.added ? fmtD(c.added) : "—") + '</td><td style="text-align:right">' + (c.site ? "" : '<button type="button" class="pl-btn ghost sm" data-t="' + c.id + '">' + NEXT[c.status][1] + "</button>") + "</td></tr>";
+        }).join("") + "</tbody></table>";
+    }
+    var body = !list.length ? '<div class="pl-empty">' + (all.length ? "Nothing matches these filters." : "No campaigns yet.") + "</div>" :
+      PHASES.map(function (ph) {
+        var g = list.filter(function (c) { return c.status === ph[0]; });
+        return g.length ? '<section class="pl-phase ' + ph[0] + '"><h3>' + ph[1] + ' <span class="c">' + g.length + "</span></h3>" + (s.layout === "grid" ? cards(g) : table(g)) + "</section>" : "";
+      }).join("");
     $("#pl-view").innerHTML =
       '<div class="pl-head"><h2>Campaigns</h2><button type="button" class="pl-btn dash" id="pl-addc">+ New planned campaign</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
-      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + [["all", "All", all.length], ["planned", "Planned / running", n("planned")], ["completed", "Completed", n("completed")]].map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
+      '<div class="pl-controls"><div class="pl-chips" id="pl-chips">' + [["all", "All", all.length]].concat(PHASES.map(function (p) { return [p[0], p[1], n(p[0])]; })).map(function (f) { return '<button type="button" class="pl-chip ' + (s.filter === f[0] ? "on" : "") + '" data-f="' + f[0] + '">' + f[1] + '<span class="c">' + f[2] + "</span></button>"; }).join("") + "</div>" +
       '<span class="grow"></span><select id="pl-kf">' + KINDS.map(function (k) { return opt(k[0], k[1], s.kind || ""); }).join("") + "</select>" +
-      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["name|1", "Name A–Z"], ["count|-1", "Most materials"], ["status|1", "Planned first"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
+      '<select id="pl-lf" title="Planned length">' + opt("", "Any length", s.length) + LENGTHS.map(function (l) { return opt(l[0], l[0] + " · " + l[1], s.length); }).join("") + "</select>" +
+      '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["name|1", "Name A–Z"], ["length|1", "Length, short first"], ["length|-1", "Length, long first"], ["count|-1", "Most materials"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
       '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
     $("#pl-addc").onclick = function () { editCampaign(); };
     $("#pl-chips").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (b) { s.filter = b.dataset.f; saveUI(); vCampaigns(); } };
     $("#pl-kf").onchange = function (e) { s.kind = e.target.value; saveUI(); vCampaigns(); };
+    $("#pl-lf").onchange = function (e) { s.length = e.target.value; saveUI(); vCampaigns(); };
     wireCommon(s, vCampaigns);
     var C = function (id) { return camps().find(function (c) { return c.id === id; }); };
     $$("#pl-view [data-e]").forEach(function (b) { b.onclick = function () { editCampaign(C(b.dataset.e)); }; });
-    $$("#pl-view [data-t]").forEach(function (b) { b.onclick = function (ev) { ev.stopPropagation(); toggleDone(C(b.dataset.t)); }; });
+    $$("#pl-view [data-t]").forEach(function (b) { b.onclick = function (ev) { ev.stopPropagation(); advance(C(b.dataset.t)); }; });
     $$("#pl-view [data-d]").forEach(function (b) {
       b.onclick = function () {
         var c = C(b.dataset.d);
@@ -513,9 +515,13 @@
     });
     $$("#pl-view .covers [data-m]").forEach(function (l) { l.onclick = function () { showMaterial(l.dataset.m); }; });
   }
-  function toggleDone(c) {
-    if (c.status === "completed") { c.status = "planned"; c.label = ""; delete c.done; addLog("Reopened <b>" + esc(c.name) + "</b>"); toast("Reopened"); }
-    else { c.status = "completed"; c.label = ""; c.done = Date.now(); addLog("Completed <b>" + esc(c.name) + "</b> — " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + " marked used"); toast("Completed · " + c.items.length + " marked used"); }
+  // planned -> running -> completed -> (reopen) planned
+  function advance(c) {
+    var nx = NEXT[c.status][0];
+    c.status = nx;
+    if (nx === "completed") c.done = Date.now(); else delete c.done;
+    addLog((nx === "running" ? "Started" : nx === "completed" ? "Completed" : "Reopened") + " <b>" + esc(c.name) + "</b>");
+    toast(nx === "running" ? "Running" : nx === "completed" ? "Completed · " + c.items.length + " marked used" : "Back to planned");
     saveSoon(); render();
   }
   function editCampaign(c, preset) {
@@ -533,7 +539,7 @@
       '<div class="pl-form">' + (isSite ? '<p class="full pl-dim">' + esc(c.label) + (c.sys ? " · " + esc(c.sys) : "") + ' · <a class="pl-shelf-link" href="' + (c.kind === "campaign" ? "/campaigns/" + esc(c.slug) + "/" : c.href) + '">Open on the site ↗</a></p>' :
         '<label class="f full">Name<input type="text" id="cn" value="' + esc(c && c.name) + '" placeholder="Working title…"></label>' +
         '<div class="full"><span class="lbl">Length</span><div class="pl-chips" id="cl">' + LENGTHS.map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + ' <span class="c">' + l[1] + "</span></button>"; }).join("") + "</div></div>" +
-        '<div class="full"><span class="lbl">Status</span><div class="pl-chips" id="cs">' + ["planned", "completed"].map(function (k) { return '<button type="button" class="pl-chip ' + (st === k ? "on" : "") + '" data-s="' + k + '">' + k[0].toUpperCase() + k.slice(1) + "</button>"; }).join("") + "</div></div>" +
+        '<div class="full"><span class="lbl">Status</span><div class="pl-chips" id="cs">' + ["planned", "running", "completed"].map(function (k) { return '<button type="button" class="pl-chip ' + (st === k ? "on" : "") + '" data-s="' + k + '">' + k[0].toUpperCase() + k.slice(1) + "</button>"; }).join("") + "</div></div>" +
         '<label class="f full">Pitch<textarea id="cp" rows="2">' + esc(c && c.pitch) + "</textarea></label>") + pick + "</div>" +
       '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="csave">' + (c ? "Save" : "Create") + "</button></div>");
     if ($("#cl")) $("#cl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#cl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
@@ -555,7 +561,7 @@
       if (c) {
         var bf = {}; c.items.forEach(function (i) { bf[i.id] = 1; });
         sel.filter(function (i) { return !bf[i.id]; }).forEach(function (i) { addLog("Assigned <b>" + esc(mat(i.id).title) + "</b> to <b>" + esc(name) + "</b>"); });
-        if (c.status !== st) addLog((st === "completed" ? "Completed" : "Reopened") + " <b>" + esc(name) + "</b>");
+        if (c.status !== st) addLog("Now " + st + ": <b>" + esc(name) + "</b>");
         Object.assign(c, o);
       } else { db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")"); }
       saveSoon(); close(); ui.view = "campaigns"; render(); toast("Campaign saved");
