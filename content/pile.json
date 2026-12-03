@@ -1125,7 +1125,7 @@
       "added": 1796250071159,
       "title": "4D Mixtape",
       "type": "Core Rulebook",
-      "system": "d100",
+      "system": "4D Mixtape",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/565167/4d-mixtape",
       "desc": "This exciting collection of games, scenarios, and essays is written for in-character play and fast resolution. Using the same simple d100 system, these entries put roleplay first.",
@@ -1136,7 +1136,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/565167/4d-mixtape"
       },
-      "read": false
+      "read": false,
+      "engine": "d100"
     },
     {
       "id": "p4chzhi4xk0b",
@@ -1395,6 +1396,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>4D Mixtape</b>",
+      "at": 1796271872148
+    },
     {
       "t": "Edited <b>Cypher System Rulebook</b>",
       "at": 1796271860695
@@ -1710,10 +1715,6 @@
     {
       "t": "Edited <b>crapland. splatter edition</b>",
       "at": 1796246371831
-    },
-    {
-      "t": "Added <b>crapland. splatter edition</b>",
-      "at": 1796246330686
     }
   ]
 }
