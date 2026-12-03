@@ -548,7 +548,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/246765/scion-second-edition-book-one-origin"
       },
-      "read": false
+      "read": false,
+      "engine": "StoryPath"
     },
     {
       "id": "2k5ska5oq701",
@@ -1966,6 +1967,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Scion Second Edition Book One: Origin</b>",
+      "at": 1796274475709
+    },
+    {
       "t": "Added <b>Rock Gods &amp; Road Trips</b>",
       "at": 1796274458917
     },
@@ -2280,10 +2285,6 @@
     {
       "t": "Added <b>Ronin: The Book of Yo</b>",
       "at": 1796271164208
-    },
-    {
-      "t": "Added <b>Ronin</b>",
-      "at": 1796271126198
     }
   ]
 }
