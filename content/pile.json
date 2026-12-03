@@ -3740,9 +3740,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "00n3q56acxv3",
+      "added": 1796314643823,
+      "name": "Scion",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gtdk8ehkogf4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Scion</b> (Long)",
+      "at": 1796314643823
+    },
     {
       "t": "Planned <b>Sentai &amp; Sensibility</b> (One-Shot)",
       "at": 1796314611438
@@ -4058,10 +4076,6 @@
     {
       "t": "Added <b>The Zorcerer of Zo</b>",
       "at": 1796276657308
-    },
-    {
-      "t": "Added <b>Hollow Earth Expedition RPG</b>",
-      "at": 1796276623033
     }
   ]
 }
