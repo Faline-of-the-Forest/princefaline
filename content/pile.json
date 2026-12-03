@@ -2919,9 +2919,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6goyn519usxr",
+      "added": 1796312118015,
+      "name": "Avatar Legends",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "49bfap3vunpb",
+          "role": "core"
+        },
+        {
+          "id": "f6wi3nbvu5jn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Avatar Legends</b> (Medium)",
+      "at": 1796312118015
+    },
     {
       "t": "Added <b>Wan Shi Tong&#39;s Adventure Guide</b>",
       "at": 1796312087699
@@ -3237,10 +3259,6 @@
     {
       "t": "Added <b>Campfire Tales</b>",
       "at": 1796273901124
-    },
-    {
-      "t": "Added <b>Vermis</b>",
-      "at": 1796273871837
     }
   ]
 }
