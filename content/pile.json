@@ -3545,9 +3545,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "kls0kpwy2va0",
+      "added": 1796314173912,
+      "name": "Now Playing Dungeon Tour",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0soim8mxdy8g",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Now Playing Dungeon Tour</b> (One-Shot)",
+      "at": 1796314173912
+    },
     {
       "t": "Planned <b>octaNe</b> (One-Shot)",
       "at": 1796314159332
@@ -3863,10 +3881,6 @@
     {
       "t": "Added <b>The Strange Corebook</b>",
       "at": 1796276138276
-    },
-    {
-      "t": "Added <b>Blue Rose: The AGE RPG of Romantic Fantasy</b>",
-      "at": 1796276100093
     }
   ]
 }
