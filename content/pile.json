@@ -3113,6 +3113,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "l8m7tlfeamks",
+      "added": 1796316215500,
+      "title": "The Time is Now",
+      "type": "Core Rulebook",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/445406/transformers-roleplaying-game-the-time-is-now-adventure-book",
+      "desc": "The Decepticons are enacting a nefarious scheme that could change the face of the galaxy in this Adventure Series for the Transformers Roleplaying Game! The Time is Now takes your Autobots on a massive four-part adventure. Your team will face perils from both the ancient past and outer space! This Adventure Series can be used immediately after playing the \"Troubled Waters\" and/or \"Beacon of Hope\" introductory adventures.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/445406.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4087,6 +4102,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Time is Now</b>",
+      "at": 1796316215500
+    },
+    {
       "t": "Added <b>Technorganic Secrets</b>",
       "at": 1796316159752
     },
@@ -4401,10 +4420,6 @@
     {
       "t": "Planned <b>Two-Headed Serpent</b> (Long)",
       "at": 1796312311740
-    },
-    {
-      "t": "Assigned <b>Nephews in Peril</b> to <b>Brindlewood Bay</b>",
-      "at": 1796312260140
     }
   ]
 }
