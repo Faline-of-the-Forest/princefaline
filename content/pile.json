@@ -1871,10 +1871,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "7v18drnw9cv1",
+      "added": 1796274165853,
+      "title": "Alien RPG Evolved Edition Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Alien RPG",
+      "engine": "Year Zero Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/520969/alien-rpg-evolved-edition-core-rulebook",
+      "desc": "The ALIEN RPG Evolved Edition expands upon the original experience and provides an updated and revised version that will feel fresh for rookie and veteran players alike. This expanded core rulebook includes new artwork, new content, and various new tools for players and Game Mothers alike, all fully compatible with previous releases. Exciting new features include:",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/520969.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Alien RPG Evolved Edition Core Rulebook</b>",
+      "at": 1796274165853
+    },
     {
       "t": "Added <b>Cats! The Conspurracy - Core Rulebook</b>",
       "at": 1796274109550
@@ -2190,10 +2209,6 @@
     {
       "t": "Added <b>Last Arc: Tactics Analogue</b>",
       "at": 1796270914052
-    },
-    {
-      "t": "Added <b>PSYCHOMORTIS</b>",
-      "at": 1796270811490
     }
   ]
 }
