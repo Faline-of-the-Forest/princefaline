@@ -3038,6 +3038,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ggwtwbyd48o3",
+      "added": 1796315917539,
+      "title": "Cobra/Con Fusion",
+      "type": "Module",
+      "system": "Essence20",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/495962/g-i-joe-transformers-roleplaying-game-cobra-con-fusion-adventure",
+      "desc": "Cobra is up to their villainous deeds again, but this time they've gotten their hands on some Cybertronian technology! With Cobra and the Decepticons teaming up, G.I. Joe and the Autobots will need to work together to stop this dangerous scheme. Cobra/Con Fusion is a crossover scenario, playable with either the G.I. JOE Roleplaying Game or Transformers Roleplaying Game! Six pre-generated characters are available as a digital download.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495962.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4012,6 +4027,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Cobra/Con Fusion</b>",
+      "at": 1796315917539
+    },
+    {
       "t": "Added <b>World&#39;s Collide: Battle for the Multiverse</b>",
       "at": 1796315885222
     },
@@ -4326,10 +4345,6 @@
     {
       "t": "Added <b>Wan Shi Tong&#39;s Adventure Guide</b>",
       "at": 1796312087699
-    },
-    {
-      "t": "Passed on <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b> — Uninteresting system",
-      "at": 1796311870986
     }
   ]
 }
