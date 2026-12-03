@@ -3573,9 +3573,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "897jf2304w1d",
+      "added": 1796314268209,
+      "name": "Numenera",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fjuuu7cogp79",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Numenera</b> (Long)",
+      "at": 1796314268209
+    },
     {
       "t": "Planned <b>Old Gods of Appalachia</b> (One-Shot)",
       "at": 1796314210181
@@ -3891,10 +3909,6 @@
     {
       "t": "Added <b>Numenera</b>",
       "at": 1796276188053
-    },
-    {
-      "t": "Added <b>Motobushido</b>",
-      "at": 1796276161673
     }
   ]
 }
