@@ -1496,10 +1496,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6xwc5lxbguab",
+      "added": 1796272835411,
+      "title": "Return of the Living Dead Cinematic Sourcebook",
+      "type": "Setting",
+      "system": "Everyday Heroes",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/566866/return-of-the-living-dead-cinematic-sourcebook",
+      "desc": "This Cinematic Sourcebook contains a wealth of lore about the world of Return of the Living Dead™, new hero-building options, tools and guidance for Game Masters, as well as four hair-raising adventures.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/21898/566866.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Return of the Living Dead Cinematic Sourcebook</b>",
+      "at": 1796272835412
+    },
     {
       "t": "Added <b>At The Gates Core Rulebook</b>",
       "at": 1796272754350
@@ -1815,10 +1834,6 @@
     {
       "t": "Added <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
       "at": 1796249139895
-    },
-    {
-      "t": "Added <b>Goblin Quest</b>",
-      "at": 1796249107113
     }
   ]
 }
