@@ -3442,7 +3442,7 @@
       "img": "https://img.itch.zone/aW1nLzMxMzkxODQucG5n/347x500/4nivnp.png",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": true
     },
     {
       "id": "v263gv63n7ze",
@@ -4574,6 +4574,10 @@
   ],
   "log": [
     {
+      "t": "Marked <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> read",
+      "at": 1796342289118
+    },
+    {
       "t": "Added <b>Walks of Life</b>",
       "at": 1796342277056
     },
@@ -4888,10 +4892,6 @@
     {
       "t": "Planned <b>The Wildsea</b> (Long)",
       "at": 1796314928060
-    },
-    {
-      "t": "Planned <b>The Between</b> (Long)",
-      "at": 1796314881402
     }
   ]
 }
