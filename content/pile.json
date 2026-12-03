@@ -3964,9 +3964,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "c7oi4abpvzyq",
+      "added": 1796315533010,
+      "name": "Vaesen",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "h499mtymvjj4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Vaesen</b> (Long)",
+      "at": 1796315533010
+    },
     {
       "t": "Planned <b>XII: Inner Demons</b> (One-Shot)",
       "at": 1796315510442
@@ -4281,10 +4299,6 @@
     },
     {
       "t": "Assigned <b>Heart of Darkness</b> to <b>Chariot of the Gods</b>",
-      "at": 1796311712744
-    },
-    {
-      "t": "Assigned <b>Destroyer of Worlds</b> to <b>Chariot of the Gods</b>",
       "at": 1796311712744
     }
   ]
