@@ -2847,6 +2847,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "2zj62lbpl47y",
+      "added": 1796311666078,
+      "title": "Destroyer of Worlds",
+      "type": "Module",
+      "system": "Alien RPG",
+      "engine": "Year Zero Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/320111/alien-rpg-destroyer-of-worlds",
+      "desc": "Destroyer of Worlds is a complete Cinematic Scenario for the ALIEN roleplaying game, written by sci-fi novelist Andrew E.C. Gaska. In Destroyer of Worlds, players take the roles of Colonial Marines. The scenario is designed for 3–5 players plus the Game Mother, and it’s a gauntlet of one hell after another. Expect it to take three sessions to complete. This set contains:",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/320111.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -2866,6 +2881,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Added <b>Destroyer of Worlds</b>",
+      "at": 1796311666078
+    },
     {
       "t": "Added <b>Heart of Darkness</b>",
       "at": 1796311632043
@@ -3181,10 +3200,6 @@
     {
       "t": "Added <b>Carry-On</b>",
       "at": 1796273560737
-    },
-    {
-      "t": "Added <b>Twilight Sword - Core Rulebook</b>",
-      "at": 1796273469941
     }
   ]
 }
