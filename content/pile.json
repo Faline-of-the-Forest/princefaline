@@ -160,7 +160,11 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/413916/be-like-a-crow-a-solo-ttrpg"
       },
-      "read": true
+      "read": true,
+      "pass": {
+        "why": "No use for journaling games",
+        "at": 1796312163819
+      }
     },
     {
       "id": "mfynvgzror3y",
@@ -2919,30 +2923,12 @@
           "role": "core"
         }
       ]
-    },
-    {
-      "id": "6goyn519usxr",
-      "added": 1796312118015,
-      "name": "Avatar Legends",
-      "length": "Medium",
-      "status": "planned",
-      "pitch": "",
-      "items": [
-        {
-          "id": "49bfap3vunpb",
-          "role": "core"
-        },
-        {
-          "id": "f6wi3nbvu5jn",
-          "role": "core"
-        }
-      ]
     }
   ],
   "log": [
     {
-      "t": "Planned <b>Avatar Legends</b> (Medium)",
-      "at": 1796312118015
+      "t": "Passed on <b>Be Like a Crow</b> — No use for journaling games",
+      "at": 1796312163819
     },
     {
       "t": "Added <b>Wan Shi Tong&#39;s Adventure Guide</b>",
