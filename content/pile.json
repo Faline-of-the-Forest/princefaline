@@ -2502,10 +2502,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "nnywxe9mi0q3",
+      "added": 1796276249643,
+      "title": "Mekayana",
+      "type": "Core Rulebook",
+      "system": "Mekayana",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/117360/mekayana-a-bollywood-supplement-for-mecha",
+      "desc": "Equal parts meticulous research into Bollywood and Hindu themes, this game gives players the ability to travel a rakshasa-filled world of magic, mantra and mecha and the chance to win back a mechanical future filled with corrupt governments and mecha powered by the transcendental powers of the pilot itself.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2550/117360.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Mekayana</b>",
+      "at": 1796276249644
+    },
     {
       "t": "Added <b>Numenera</b>",
       "at": 1796276188053
@@ -2821,10 +2840,6 @@
     {
       "t": "Edited <b>They Came From Beneath the Sea!</b>",
       "at": 1796272419347
-    },
-    {
-      "t": "Edited <b>Slugblaster</b>",
-      "at": 1796272403162
     }
   ]
 }
