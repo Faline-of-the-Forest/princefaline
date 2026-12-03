@@ -3499,9 +3499,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4czk16u01poa",
+      "added": 1796314119994,
+      "name": "The Dracula Dossier",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bdxv0u1l1jkq",
+          "role": "core"
+        },
+        {
+          "id": "lbjddq3zxma8",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Dracula Dossier</b> (Epic)",
+      "at": 1796314119994
+    },
     {
       "t": "Planned <b>Mystery Flesh Pit National Park</b> (Short)",
       "at": 1796314037702
@@ -3817,10 +3839,6 @@
     {
       "t": "Added <b>BESM Fourth Edition</b>",
       "at": 1796276022814
-    },
-    {
-      "t": "Added <b>Fight! 2nd Edition</b>",
-      "at": 1796275975773
     }
   ]
 }
