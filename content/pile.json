@@ -1216,10 +1216,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mmv3yr137qdg",
+      "added": 1796270730820,
+      "title": "Level One Realms",
+      "type": "Core Rulebook",
+      "system": "Level One Realms",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/600336/level-one-realms-an-introductory-roleplaying-game",
+      "desc": "Level One Realms is a FREE roleplaying game, simplified to its most basic concepts and specially designed so that people who have never played an RPG can enter this world in an accessible way without having to read a 500-Page rulebook;",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29779/600336.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Level One Realms</b>",
+      "at": 1796270730820
+    },
     {
       "t": "Added <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
       "at": 1796270703577
