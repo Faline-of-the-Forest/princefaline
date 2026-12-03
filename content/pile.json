@@ -3473,6 +3473,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "4mukb2elt7sw",
+      "added": 1796342277056,
+      "title": "Walks of Life",
+      "type": "Toolkit / GM Aid",
+      "system": "Mothership",
+      "engine": "Panic Engine",
+      "edition": "1e",
+      "link": "https://docdraws.itch.io/walks-of-life-toolkit",
+      "desc": "Walks of Life is a re-envisioned character creation guideline for the  Mothership 1E RPG, which expands on a character’s backstory using simple choices. This module offers:",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1k2QdTVxe2RwGzK9yowERkdCN9BQuAQgnVWMTLX-SeQ&s=10",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4559,6 +4574,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Walks of Life</b>",
+      "at": 1796342277056
+    },
+    {
       "t": "Edited <b>Oni</b>",
       "at": 1796342188855
     },
@@ -4873,10 +4892,6 @@
     {
       "t": "Planned <b>The Between</b> (Long)",
       "at": 1796314881402
-    },
-    {
-      "t": "Added <b>The Between</b>",
-      "at": 1796314862599
     }
   ]
 }
