@@ -2697,10 +2697,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "y1b2l1k3s734",
+      "added": 1796276724448,
+      "title": "Chill Second Edition",
+      "type": "Core Rulebook",
+      "system": "Chill",
+      "engine": "",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/2888/chill-second-edition",
+      "desc": "Chill is a horror role-playing game for 2 to 9 palyers ages 12 and up.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/6439/2888.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Chill Second Edition</b>",
+      "at": 1796276724448
+    },
     {
       "t": "Added <b>Ninja Burger: The RPG 2nd Edition</b>",
       "at": 1796276696338
@@ -3016,10 +3035,6 @@
     {
       "t": "Added <b>Gothic by Gaslight</b>",
       "at": 1796272938911
-    },
-    {
-      "t": "Added <b>The Age of Goblins Roleplaying Game</b>",
-      "at": 1796272877883
     }
   ]
 }
