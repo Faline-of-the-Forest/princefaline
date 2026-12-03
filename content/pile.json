@@ -1721,10 +1721,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "8k8wny9jy7zj",
+      "added": 1796273646319,
+      "title": "The Year of the Goat",
+      "type": "Core Rulebook",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/567850/the-year-of-the-goat",
+      "desc": "The Year of the Goat anthology celebrates the Great Old One in all her guises through 12 scenarios by new and veteran authors of the Miskatonic Repository exploring themes of family, conception, self-improvement, mutation, creation, and many more.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/567850.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Year of the Goat</b>",
+      "at": 1796273646319
+    },
     {
       "t": "Added <b>Replicant Rebellion</b>",
       "at": 1796273614084
@@ -2040,10 +2059,6 @@
     {
       "t": "Added <b>Public Access</b>",
       "at": 1796250031604
-    },
-    {
-      "t": "Added <b>Apocalypse World</b>",
-      "at": 1796250006712
     }
   ]
 }
