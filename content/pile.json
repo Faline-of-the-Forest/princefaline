@@ -1901,10 +1901,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ptu2l51wde4u",
+      "added": 1796274354126,
+      "title": "Plan 9 from Outer Space the Game",
+      "type": "Core Rulebook",
+      "system": "Plan 9 from Outer Space the Game",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/542469/plan-9-from-outer-space-the-game-a-science-fiction-gothic-horror-cult-film-rpg-with-everything-needed-to-play",
+      "desc": "“Plan 9 from Outer Space the Game” is a self-standing role-playing game inspired by the iconic sci-fi/horror film of the same name!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2132/542469.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Plan 9 from Outer Space the Game</b>",
+      "at": 1796274354126
+    },
     {
       "t": "Added <b>The Calling</b>",
       "at": 1796274305677
@@ -2220,10 +2239,6 @@
     {
       "t": "Added <b>Flesh</b>",
       "at": 1796271012894
-    },
-    {
-      "t": "Added <b>Amentalio</b>",
-      "at": 1796270986674
     }
   ]
 }
