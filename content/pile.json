@@ -3268,9 +3268,43 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6l2h7st5pluh",
+      "added": 1796313555161,
+      "name": "Hasbro All-Stars",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "z5scl9lucypj",
+          "role": "core"
+        },
+        {
+          "id": "7jvbupsxkdbu",
+          "role": "core"
+        },
+        {
+          "id": "qceq2xndxv8l",
+          "role": "core"
+        },
+        {
+          "id": "84m7ltrq1zwr",
+          "role": "core"
+        },
+        {
+          "id": "c0fxcp7aj3yw",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Hasbro All-Stars</b> (One-Shot)",
+      "at": 1796313555161
+    },
     {
       "t": "Added <b>My Little Pony Roleplaying Game Core Rulebook</b>",
       "at": 1796313310842
@@ -3586,10 +3620,6 @@
     {
       "t": "Added <b>Signal to Noise</b>",
       "at": 1796275361499
-    },
-    {
-      "t": "Added <b>UVG 2E: Ultraviolet Grasslands and the Black City</b>",
-      "at": 1796275336321
     }
   ]
 }
