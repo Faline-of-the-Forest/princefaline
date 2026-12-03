@@ -3867,9 +3867,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "keiju2d6jj2h",
+      "added": 1796314951241,
+      "name": "The Yellow King",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "p1uwsmnw9666",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Yellow King</b> (Long)",
+      "at": 1796314951241
+    },
     {
       "t": "Planned <b>The Wildsea</b> (Long)",
       "at": 1796314928060
@@ -4185,10 +4203,6 @@
     {
       "t": "Added <b>Land of OG</b>",
       "at": 1796276974348
-    },
-    {
-      "t": "Added <b>octaNe: premium uNleaded</b>",
-      "at": 1796276950438
     }
   ]
 }
