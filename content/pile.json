@@ -2532,10 +2532,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "t0vzhzzijdp1",
+      "added": 1796276313109,
+      "title": "Do: Pilgrims of the Flying Temple",
+      "type": "Core Rulebook",
+      "system": "Do: Pilgrims of the Flying Temple",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/92348/do-pilgrims-of-the-flying-temple",
+      "desc": "Do: Pilgrims of the Flying Temple is a slapstick fantasy storytelling game. This book contains the complete rules for play. Together with a notebook, pencils, a small pouch, two handfuls of stones, and your friends, you'll be ready to answer letters, help people, and make trouble.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2152/92348.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Do: Pilgrims of the Flying Temple</b>",
+      "at": 1796276313109
+    },
     {
       "t": "Added <b>Witch: The Road to Lindisfarne</b>",
       "at": 1796276291524
@@ -2851,10 +2870,6 @@
     {
       "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
       "at": 1796272462606
-    },
-    {
-      "t": "Edited <b>Symbaroum - Core Rulebook</b>",
-      "at": 1796272448132
     }
   ]
 }
