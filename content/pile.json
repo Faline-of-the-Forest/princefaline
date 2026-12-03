@@ -1384,7 +1384,7 @@
       "title": "COLDSTORAGE",
       "type": "Supplement",
       "system": "Mothership",
-      "edition": "",
+      "edition": "1e",
       "link": "https://www.drivethrurpg.com/en/product/587592/coldstorage-101-skill-specific-items-for-mothership-ttrpg",
       "desc": "A brutal gear expansion for Mothership that rewires how progression works. Every item is more than equipment, it’s a gateway to power, profit, or catastrophic failure, depending on who’s using it.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/30753/587592.webp",
@@ -1411,6 +1411,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>COLDSTORAGE</b>",
+      "at": 1796272198599
+    },
     {
       "t": "Edited <b>COLDSTORAGE</b>",
       "at": 1796272194580
@@ -1726,10 +1730,6 @@
     {
       "t": "Added <b>Symbaroum - Core Rulebook</b>",
       "at": 1796247728340
-    },
-    {
-      "t": "Added <b>The Yokai Compendium</b>",
-      "at": 1796247533723
     }
   ]
 }
