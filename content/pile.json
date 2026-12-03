@@ -2978,6 +2978,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ltp8k102hmo7",
+      "added": 1796314862599,
+      "title": "The Between",
+      "type": "Core Rulebook",
+      "system": "The Between",
+      "engine": "The Between",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/360858/the-between-preview-edition?src=hottest_filtered&ruleSystem=1000107-essence20",
+      "desc": "The Between is a tabletop roleplaying game about a group of mysterious monster hunters in Victorian-era London. They are residents of a place called Hargrave House, and their job is to investigate and neutralize monstrous threats terrorizing the city—threats that Scotland Yard won’t or can’t handle themselves. As the story progresses, they become aware of the plans of a Moriarty-style criminal mastermind they will eventually have to face in order to save Queen and country.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12676/360858.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3828,6 +3843,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Between</b>",
+      "at": 1796314862599
+    },
+    {
       "t": "Planned <b>Teenagers from Outerspace</b> (One-Shot)",
       "at": 1796314737282
     },
@@ -4142,10 +4161,6 @@
     {
       "t": "Added <b>Dead Inside</b>",
       "at": 1796276857799
-    },
-    {
-      "t": "Added <b>Big Eyes, Small Mouth Revised Second Edition</b>",
-      "at": 1796276826553
     }
   ]
 }
