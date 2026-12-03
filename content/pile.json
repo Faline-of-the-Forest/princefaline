@@ -3782,9 +3782,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rskpsosqee9z",
+      "added": 1796314711751,
+      "name": "Spire: The City Must Fall",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6ufqppq5jf0r",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Spire: The City Must Fall</b> (Long)",
+      "at": 1796314711751
+    },
     {
       "t": "Planned <b>Slugblaster</b> (Medium)",
       "at": 1796314690001
@@ -4100,10 +4118,6 @@
     {
       "t": "Added <b>Buffy RPG Revised Corebook</b>",
       "at": 1796276762046
-    },
-    {
-      "t": "Added <b>Chill Second Edition</b>",
-      "at": 1796276724448
     }
   ]
 }
