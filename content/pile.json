@@ -3008,6 +3008,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "gw80h04b2p33",
+      "added": 1796315845503,
+      "title": "Essence20 Field Guide to Action and Adventure",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/445402/essence-20-roleplaying-system-field-guide-to-action-and-adventure-crossover-sourcebook",
+      "desc": "A sourcebook for the Power Rangers Roleplaying Game, G.I. JOE Roleplaying Game, and Transformers Roleplaying Game, the Field Guide to Action and Adventure provides advice for all three games individually plus options for combining characters or threats in an epic crossover adventure!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/445402.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3982,6 +3997,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Essence20 Field Guide to Action and Adventure</b>",
+      "at": 1796315845504
+    },
+    {
       "t": "Planned <b>Vaesen</b> (Long)",
       "at": 1796315533010
     },
@@ -4296,10 +4315,6 @@
     {
       "t": "Planned <b>Apocalypse World</b> (Medium)",
       "at": 1796311806921
-    },
-    {
-      "t": "Assigned <b>Heart of Darkness</b> to <b>Chariot of the Gods</b>",
-      "at": 1796311712744
     }
   ]
 }
