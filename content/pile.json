@@ -2992,9 +2992,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "w9qiyyjt2m2e",
+      "added": 1796312482358,
+      "name": "Viral",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "vt31jy0831zw",
+          "role": "supp"
+        },
+        {
+          "id": "wr1kx4oz5qni",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Viral</b> (Long)",
+      "at": 1796312482358
+    },
     {
       "t": "Planned <b>Campfire Tales</b> (Short)",
       "at": 1796312417332
@@ -3310,10 +3336,6 @@
     {
       "t": "Added <b>The Calling</b>",
       "at": 1796274305677
-    },
-    {
-      "t": "Added <b>Alien RPG Evolved Edition Core Rulebook</b>",
-      "at": 1796274165853
     }
   ]
 }
