@@ -511,7 +511,7 @@
       "added": 1796247950024,
       "title": "Sentai & Sensibility",
       "type": "Core Rulebook",
-      "system": "Polymorph",
+      "system": "Sentai & Sensibility",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/500294/sentai-sensibility",
       "desc": "Sentai & Sensibility brings together the childlike abandon of Sunday morning tokusatsu with the profound joy of regency romance novels.",
@@ -522,7 +522,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/500294/sentai-sensibility"
       },
-      "read": false
+      "read": false,
+      "engine": "Polymorph"
     },
     {
       "id": "gtdk8ehkogf4",
@@ -1413,6 +1414,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Sentai &amp; Sensibility</b>",
+      "at": 1796272217259
+    },
+    {
       "t": "Edited <b>Night&#39;s Black Agents</b>",
       "at": 1796272208529
     },
@@ -1727,10 +1732,6 @@
     {
       "t": "Added <b>Sentai &amp; Sensibility</b>",
       "at": 1796247950024
-    },
-    {
-      "t": "Added <b>Slugblaster</b>",
-      "at": 1796247795593
     }
   ]
 }
