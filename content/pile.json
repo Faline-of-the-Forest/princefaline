@@ -1258,10 +1258,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "h1m7sybgbnr8",
+      "added": 1796270914052,
+      "title": "Last Arc: Tactics Analogue",
+      "type": "Core Rulebook",
+      "system": "Last Arc: Tactics Analogue - Rules Cyclopedia",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/572401/last-arc-tactics-analogue-rules-cyclopedia",
+      "desc": "A JRPG experience torn from the digital screen of your favorite tactics game and made manifest into a traditional table top role playing game experience.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/34856/572401.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Last Arc: Tactics Analogue</b>",
+      "at": 1796270914052
+    },
     {
       "t": "Added <b>PSYCHOMORTIS</b>",
       "at": 1796270811490
@@ -1577,10 +1595,6 @@
     {
       "t": "Added <b>DC20 Core Rules</b>",
       "at": 1796245406577
-    },
-    {
-      "t": "Edited <b>Kids on Bikes</b> (on the Shelf)",
-      "at": 1796243655302
     }
   ]
 }
