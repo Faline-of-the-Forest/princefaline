@@ -3754,9 +3754,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "36f7uky4dm3n",
+      "added": 1796314675235,
+      "name": "Specters",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mf5axovodwi3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Specters</b> (One-Shot)",
+      "at": 1796314675235
+    },
     {
       "t": "Planned <b>Scion</b> (Long)",
       "at": 1796314643823
@@ -4072,10 +4090,6 @@
     {
       "t": "Added <b>Ninja Burger: The RPG 2nd Edition</b>",
       "at": 1796276696338
-    },
-    {
-      "t": "Added <b>The Zorcerer of Zo</b>",
-      "at": 1796276657308
     }
   ]
 }
