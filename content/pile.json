@@ -3383,6 +3383,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "tyu2r41hvg72",
+      "added": 1796317187006,
+      "title": "Story of the Seasons",
+      "type": "Supplement",
+      "system": "My Little Pony Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479719/my-little-pony-roleplaying-game-story-of-the-seasons-adventure-sourcebook",
+      "desc": "With the turn of each season, there are new adventures and exciting festivals to take part in for the Ponies of Ponyville. A multitude of contests, parties, festivals, and fairs take place across the year, with each one bringing fun and new adventures.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479719.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4357,6 +4372,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Story of the Seasons</b>",
+      "at": 1796317187006
+    },
+    {
       "t": "Added <b>Knights of Canterlot</b>",
       "at": 1796317155109
     },
@@ -4671,10 +4690,6 @@
     {
       "t": "Planned <b>Houses of the Blooded</b> (Long)",
       "at": 1796313647651
-    },
-    {
-      "t": "Planned <b>Household</b> (Long)",
-      "at": 1796313608216
     }
   ]
 }
