@@ -3353,6 +3353,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "j9yt6xcytqn8",
+      "added": 1796317107236,
+      "title": "The Phantom Gambit",
+      "type": "Module",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/456845/power-rangers-roleplaying-game-the-phantom-gambit-adventure",
+      "desc": "Journey across space to stop Darkonda’s Phantom Gambit in this adventure for Power Rangers Roleplaying Game and face off against the vicious bounty hunter and his mistress, Astronema, the Princess of Evil. The Phantom Gambit drops your players’ heroes into the thick of Power Rangers: In Space, searching for the kidnapped Zordon while Dark Specter’s lieutenants try to stop them at every turn.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/456845.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4327,6 +4342,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Phantom Gambit</b>",
+      "at": 1796317107236
+    },
+    {
       "t": "Added <b>A Time of Knight</b>",
       "at": 1796317034847
     },
@@ -4641,10 +4660,6 @@
     {
       "t": "Planned <b>Green Oaks</b> (One-Shot)",
       "at": 1796313577602
-    },
-    {
-      "t": "Planned <b>Hasbro All-Stars</b> (One-Shot)",
-      "at": 1796313555161
     }
   ]
 }
