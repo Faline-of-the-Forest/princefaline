@@ -2885,6 +2885,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "1rukldfgxgfn",
+      "added": 1796312241779,
+      "title": "Nephews in Peril",
+      "type": "Module",
+      "system": "Brindlewood Bay",
+      "engine": "Carved by Brindlewood",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/424072/nephews-in-peril-kickstarter-edition",
+      "desc": "Nephews in Peril is a supplement for Brindlewood Bay, the cozy murder mystery game!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12676/424072.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -2940,6 +2955,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Added <b>Nephews in Peril</b>",
+      "at": 1796312241779
+    },
     {
       "t": "Planned <b>Brindlewood Bay</b> (Long)",
       "at": 1796312197777
@@ -3255,10 +3274,6 @@
     {
       "t": "Added <b>Action Flicks Vol. 3</b>",
       "at": 1796273996360
-    },
-    {
-      "t": "Added <b>Hood, the Legend of Sherwood</b>",
-      "at": 1796273952920
     }
   ]
 }
