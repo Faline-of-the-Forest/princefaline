@@ -3293,6 +3293,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "b1acat8sl1hw",
+      "added": 1796316701396,
+      "title": "The Emerald Oubliette",
+      "type": "Module",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/442378/g-i-joe-roleplaying-game-the-emerald-oubliette-adventure",
+      "desc": "This 32-page adventure for the G.I. JOE Roleplaying Game \"The Emerald Oubliette,\" makes a great follow up to the introductory adventure found in the G.I. JOE Roleplaying Game Core Rulebook.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/442378.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4267,6 +4282,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Emerald Oubliette</b>",
+      "at": 1796316701396
+    },
+    {
       "t": "Added <b>Operation Cold Iron</b>",
       "at": 1796316674096
     },
@@ -4581,10 +4600,6 @@
     {
       "t": "Planned <b>Armatures</b> (One-Shot)",
       "at": 1796312778662
-    },
-    {
-      "t": "Edited <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
-      "at": 1796312766819
     }
   ]
 }
