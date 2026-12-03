@@ -2918,6 +2918,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "c0fxcp7aj3yw",
+      "added": 1796313252056,
+      "title": "Unnatural Disaster",
+      "type": "Setting",
+      "system": "Essence20",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/537244/essence-20-roleplaying-system-unnatural-disaster-my-little-pony-power-rangers-g-i-joe-transformers?src=hottest_filtered",
+      "desc": "When an earthquake rips open the ground in a populated city, which heroes rise to the occasion? Is it a local Power\nRangers team, a squad of G.I. Joes, a fleet of Autobots, or a group of Ponies? Or perhaps all of the above? You decide in this adventure for any of the Essence20 Roleplaying System games!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/537244.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3242,6 +3257,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Unnatural Disaster</b>",
+      "at": 1796313252056
+    },
+    {
       "t": "Planned <b>Fight!</b> (One-Shot)",
       "at": 1796313098794
     },
@@ -3556,10 +3575,6 @@
     {
       "t": "Added <b>Old Gods of Appalachia Roleplaying Game</b>",
       "at": 1796275305586
-    },
-    {
-      "t": "Added <b>Action Flicks</b>",
-      "at": 1796275184912
     }
   ]
 }
