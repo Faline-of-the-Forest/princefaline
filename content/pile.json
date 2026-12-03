@@ -3662,9 +3662,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "cl2mm2xlahx1",
+      "added": 1796314529845,
+      "name": "Ronin",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2dp87loqg7g6",
+          "role": "core"
+        },
+        {
+          "id": "zaubq0qofdfb",
+          "role": "supp"
+        },
+        {
+          "id": "mlz3vsy8h0s0",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Ronin</b> (One-Shot)",
+      "at": 1796314529845
+    },
     {
       "t": "Planned <b>Public Access</b> (Long)",
       "at": 1796314496598
@@ -3980,10 +4006,6 @@
     {
       "t": "Added <b>Annalise Final Edition</b>",
       "at": 1796276515017
-    },
-    {
-      "t": "Added <b>Dead of Night</b>",
-      "at": 1796276485483
     }
   ]
 }
