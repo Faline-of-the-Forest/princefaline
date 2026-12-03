@@ -111,8 +111,8 @@
       "added": 1796246068081,
       "title": "The Two-Headed Serpent",
       "type": "Module",
-      "system": "Pulp Cthulhu",
-      "edition": "",
+      "system": "Call of Cthulhu",
+      "edition": "7e",
       "link": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent",
       "desc": "The Two-Headed Serpent is an action-packed, globe-spanning, and high-octane campaign set in the 1930s for Pulp Cthulhu. The heroes face the sinister conspiracies of an ancient race of monsters hell-bent on taking back a world that was once theirs.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/206770.webp",
@@ -122,7 +122,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/206770/the-two-headed-serpent"
       },
-      "read": false
+      "read": false,
+      "engine": "Basic Roleplaying"
     },
     {
       "id": "l4vpt0cxk90j",
@@ -1417,6 +1418,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>The Two-Headed Serpent</b>",
+      "at": 1796272331222
+    },
+    {
       "t": "Edited <b>Public Access</b>",
       "at": 1796272255833
     },
@@ -1731,10 +1736,6 @@
     {
       "t": "Added <b>Root: The Roleplaying Game</b>",
       "at": 1796248241038
-    },
-    {
-      "t": "Added <b>RuneQuest - Roleplaying in Glorantha</b>",
-      "at": 1796248209875
     }
   ]
 }
