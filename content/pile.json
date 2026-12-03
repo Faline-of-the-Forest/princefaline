@@ -2956,9 +2956,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "mv5oa7wmyyf0",
+      "added": 1796312311740,
+      "name": "Two-Headed Serpent",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "zy2hbldmj4hd",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Two-Headed Serpent</b> (Long)",
+      "at": 1796312311740
+    },
     {
       "t": "Assigned <b>Nephews in Peril</b> to <b>Brindlewood Bay</b>",
       "at": 1796312260140
@@ -3274,10 +3296,6 @@
     {
       "t": "Added <b>Cats! The Conspurracy - Core Rulebook</b>",
       "at": 1796274109550
-    },
-    {
-      "t": "Added <b>Planet of the Apes RPG Core Rulebook</b>",
-      "at": 1796274075703
     }
   ]
 }
