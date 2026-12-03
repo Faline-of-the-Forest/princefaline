@@ -3326,9 +3326,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "sf41oexlrl7n",
+      "added": 1796313647651,
+      "name": "Houses of the Blooded",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ttsr4h5kzhe3",
+          "role": "core"
+        },
+        {
+          "id": "5lio51muyrj7",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Houses of the Blooded</b> (Long)",
+      "at": 1796313647651
+    },
     {
       "t": "Planned <b>Household</b> (Long)",
       "at": 1796313608216
@@ -3644,10 +3666,6 @@
     {
       "t": "Added <b>CY_BORG Core Rules</b>",
       "at": 1796275467925
-    },
-    {
-      "t": "Added <b>The Between: The Nutcracker</b>",
-      "at": 1796275442814
     }
   ]
 }
