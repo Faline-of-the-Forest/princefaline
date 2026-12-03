@@ -3248,6 +3248,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "5q9p06v4i4t5",
+      "added": 1796316565721,
+      "title": "Intercontinental Adventures: Factions in Action Vol. 2",
+      "type": "Core Rulebook",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/510285/g-i-joe-roleplaying-game-intercontinental-adventures-factions-in-action-vol-2-sourcebook",
+      "desc": "Intercontinental Adventures: Factions in Action Vol. 2 gives a deep dive into three unaligned key factions in the G.I. JOE Roleplaying Game: The Arashikage ninja clan, the Dreadnok mercenary biker gang, and the Oktober Guard who defend Warsaw Pact countries!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/510285.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4222,6 +4237,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Intercontinental Adventures: Factions in Action Vol. 2</b>",
+      "at": 1796316565721
+    },
+    {
       "t": "Added <b>Ferocious Fighters: Factions in Action Vol. 1</b>",
       "at": 1796316535616
     },
@@ -4536,10 +4555,6 @@
     {
       "t": "Planned <b>Amentalio</b> (One-Shot)",
       "at": 1796312740629
-    },
-    {
-      "t": "Planned <b>Classroom Deathmatch</b> (One-Shot)",
-      "at": 1796312719052
     }
   ]
 }
