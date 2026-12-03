@@ -2370,9 +2370,9 @@
       "title": "Kamigakari: God Hunters",
       "type": "Core Rulebook",
       "system": "Kamigakari: God Hunters",
-      "engine": "https://www.drivethrurpg.com/en/product/240304/kamigakari-god-hunters",
+      "engine": "",
       "edition": "",
-      "link": "",
+      "link": "https://www.drivethrurpg.com/en/product/240304/kamigakari-god-hunters",
       "desc": "Kamigakari: God Hunters is an action-packed Japanese RPG about everyday people imbued with shards of godhood. As dark gods encroach on our world, these innocents must become God Hunters and protect the thinning borders of the supernatural world!",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/5289/240304.webp",
       "own": [],
@@ -3954,6 +3954,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Kamigakari: God Hunters</b>",
+      "at": 1796315372547
+    },
+    {
       "t": "Planned <b>Troika!</b> (One-Shot)",
       "at": 1796315127445
     },
@@ -4268,10 +4272,6 @@
     {
       "t": "Edited <b>Heart of Darkness</b>",
       "at": 1796311678633
-    },
-    {
-      "t": "Added <b>Destroyer of Worlds</b>",
-      "at": 1796311666078
     }
   ]
 }
