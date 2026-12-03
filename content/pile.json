@@ -853,7 +853,7 @@
       "added": 1796249139895,
       "title": "G.I. JOE Roleplaying Game Core Rulebook",
       "type": "Core Rulebook",
-      "system": "Essence20",
+      "system": "G.I. JOE Roleplaying Game",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/440382/g-i-joe-roleplaying-game-core-rulebook",
       "desc": "In the G.I. JOE Roleplaying game, create your own Joe by choosing your military training origin, personal traits, and role within the G.I. Joe organization to become a Real American Hero and save the day!",
@@ -864,7 +864,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/440382/g-i-joe-roleplaying-game-core-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": "Essence20"
     },
     {
       "id": "w8atyi97fbqd",
@@ -1399,6 +1400,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
+      "at": 1796271920943
+    },
+    {
       "t": "Edited <b>Power Rangers Roleplaying Game Core Rulebook</b>",
       "at": 1796271909790
     },
@@ -1713,10 +1718,6 @@
     {
       "t": "Added <b>Warhammer Fantasy Roleplay: Core Rulebook</b>",
       "at": 1796246589721
-    },
-    {
-      "t": "Added <b>Brindlewood Bay</b>",
-      "at": 1796246547601
     }
   ]
 }
