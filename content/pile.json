@@ -2367,10 +2367,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "p1uwsmnw9666",
+      "added": 1796275836798,
+      "title": "The Yellow King Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "The Yellow King Roleplaying Game",
+      "engine": "GUMSHOE",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/309847/the-yellow-king-roleplaying-game",
+      "desc": "The Yellow King RPG is an innovative new GUMSHOE core game written and designed by GUMSHOE creator Robin D. Laws. YKRPG takes you on a brain-bending spiral through multiple selves and timelines.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/309847.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Yellow King Roleplaying Game</b>",
+      "at": 1796275836798
+    },
     {
       "t": "Added <b>Kamigakari: God Hunters</b>",
       "at": 1796275817088
@@ -2686,10 +2705,6 @@
     {
       "t": "Edited <b>Night&#39;s Black Agents</b>",
       "at": 1796272208529
-    },
-    {
-      "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
-      "at": 1796272203130
     }
   ]
 }
