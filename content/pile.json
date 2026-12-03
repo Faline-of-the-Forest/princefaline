@@ -2052,10 +2052,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "t0g4ko4fol6w",
+      "added": 1796274876488,
+      "title": "Green Oaks",
+      "type": "Core Rulebook",
+      "system": "Green Oaks",
+      "engine": "ArterioscleroSys",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/513415/green-oaks",
+      "desc": "Green Oaks is a beautiful structure surrounded by nature, where those who have reached the winter of their lives can indulge in a variety of recreational activities, cultivate new friendships, and rely upon the expertise of nursing personnel of the highest order.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/16633/513415.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Green Oaks</b>",
+      "at": 1796274876488
+    },
     {
       "t": "Added <b>Land of Eem: Core Rulebook</b>",
       "at": 1796274818392
@@ -2371,10 +2390,6 @@
     {
       "t": "Edited <b>Avatar Legends: The Roleplaying Game</b>",
       "at": 1796271848230
-    },
-    {
-      "t": "Edited <b>Tidal Blades: the Roleplaying Game</b>",
-      "at": 1796271830965
     }
   ]
 }
