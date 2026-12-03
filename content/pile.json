@@ -3293,6 +3293,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "y62mlglmpyw6",
+      "added": 1796316931302,
+      "title": "Through the Shattered Grid",
+      "type": "Setting",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://renegadegamestudios.com/power-rangers-roleplaying-game-through-the-shattered-grid-sourcebook/?searchuuid=78b40869-f65b-494c-a72f-bb0fd11bc86f&search_query=Through+the+Shattered+Grid",
+      "desc": "Through the Shattered Grid collects aspects from the most exciting stories from across the Mighty Morphin Power Rangers, Go Go Power Rangers, Power Rangers Unlimited, and other comics in the BOOM! Universe for your Power Rangers Roleplaying Game adventures! Do your Rangers dare to wander the Void to save countless worlds, or are they busy defending Earth from an Eltarian invasion and the machinations of Promethea?",
+      "img": "https://cdn11.bigcommerce.com/s-kftzvkkgjv/images/stencil/1280x1280/products/3557/6397/PR_Through_the_Shattered_Grid_Front_Cover__13989.1728073383.jpg?c=1",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4267,6 +4282,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Through the Shattered Grid</b>",
+      "at": 1796316931302
+    },
+    {
       "t": "Added <b>Beneath the Helmet</b>",
       "at": 1796316875809
     },
@@ -4581,10 +4600,6 @@
     {
       "t": "Planned <b>Fight!</b> (One-Shot)",
       "at": 1796313098794
-    },
-    {
-      "t": "Planned <b>Electric Bastionland</b> (Medium)",
-      "at": 1796313074606
     }
   ]
 }
