@@ -3043,6 +3043,10 @@
           "role": "core"
         },
         {
+          "id": "gfp0z2ey4hgn",
+          "role": "supp"
+        },
+        {
           "id": "q7h0y1xoyzff",
           "role": "supp"
         },
@@ -3058,6 +3062,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Nakuko</b> to <b>The Sutra of Pale Leaves</b>",
+      "at": 1796312577766
+    },
     {
       "t": "Added <b>Nakuko</b>",
       "at": 1796312569703
@@ -3373,10 +3381,6 @@
     {
       "t": "Added <b>The Sutra of Pale Leaves 2 - Carcosa Manifest</b>",
       "at": 1796274414141
-    },
-    {
-      "t": "Added <b>Specters</b>",
-      "at": 1796274377931
     }
   ]
 }
