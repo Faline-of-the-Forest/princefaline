@@ -1826,10 +1826,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "g7g7q9cg5q2w",
+      "added": 1796273996360,
+      "title": "Action Flicks Vol. 3",
+      "type": "Supplement",
+      "system": "Outgunned",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/553348/outgunned-action-flicks-vol-3",
+      "desc": "Action Flicks Vol. 3 is a video store of mini-expansions for outgunned, the cinematic role-playing game. It’s a collection of ideas, mechanics, tips, and tools to get straight into the action in ever-changing and surprising contexts.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/553348.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Action Flicks Vol. 3</b>",
+      "at": 1796273996360
+    },
     {
       "t": "Added <b>Hood, the Legend of Sherwood</b>",
       "at": 1796273952920
@@ -2145,10 +2164,6 @@
     {
       "t": "Added <b>Level One Realms</b>",
       "at": 1796270730820
-    },
-    {
-      "t": "Added <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
-      "at": 1796270703577
     }
   ]
 }
