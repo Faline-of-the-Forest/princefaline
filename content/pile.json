@@ -2834,8 +2834,27 @@
       "read": true
     }
   ],
-  "campaigns": [],
+  "campaigns": [
+    {
+      "id": "c3a1q8emit6z",
+      "added": 1796311558475,
+      "name": "Chariot of the Gods",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "A playthrough of the Draconis Strain saga",
+      "items": [
+        {
+          "id": "7v18drnw9cv1",
+          "role": "core"
+        }
+      ]
+    }
+  ],
   "log": [
+    {
+      "t": "Planned <b>Chariot of the Gods</b> (Short)",
+      "at": 1796311558478
+    },
     {
       "t": "Added <b>Strange Adventures: Volume One</b>",
       "at": 1796277121671
@@ -3151,10 +3170,6 @@
     {
       "t": "Added <b>ElfQuest Classic Boxed Set</b>",
       "at": 1796273443916
-    },
-    {
-      "t": "Added <b>France Occulte</b>",
-      "at": 1796273372501
     }
   ]
 }
