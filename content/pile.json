@@ -2802,10 +2802,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ftks7arcxjws",
+      "added": 1796276974348,
+      "title": "Land of OG",
+      "type": "Core Rulebook",
+      "system": "Land of OG",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/16506/land-of-og",
+      "desc": "Players continue to no use big words play Og in Land of Og! It's more fun than you can shake a club at. Revised rules, expanded rules, live action rules and more for Og: The Role Playing Game. All of this in one book that continues the spirit of a prehistoric world of limited words and unlimited fun.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3444/16506.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Land of OG</b>",
+      "at": 1796276974348
+    },
     {
       "t": "Added <b>octaNe: premium uNleaded</b>",
       "at": 1796276950438
@@ -3121,10 +3140,6 @@
     {
       "t": "Added <b>Discworld: Adventures in Ankh-Morpork - Digest Edition Core Rulebook</b>",
       "at": 1796273319327
-    },
-    {
-      "t": "Added <b>Fossilized Violence</b>",
-      "at": 1796273186427
     }
   ]
 }
