@@ -1571,10 +1571,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ajyu5mlxlrib",
+      "added": 1796273065091,
+      "title": "Corpse Road to the Cranklands",
+      "type": "Module",
+      "system": "Torque Borg",
+      "engine": "Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578696/torque-borg-corpse-road-to-the-cranklands",
+      "desc": "Corpse Road to the Cranklands is an 22 page standalone adventure for Torque Borg, focusing on vehicular combat. Players will make a desperate escape through Fumer territory with the Octane Horde in a hot pursuit. Battle the Fumer lieutenants and their soldiers, survive road and location hazards, and hope you see the other side of the Spinewall.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/35077/578696.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Corpse Road to the Cranklands</b>",
+      "at": 1796273065091
+    },
     {
       "t": "Added <b>Waste of Water</b>",
       "at": 1796273006629
@@ -1890,10 +1909,6 @@
     {
       "t": "Added <b>Deadlands: The Weird West - Core Rules</b>",
       "at": 1796249590130
-    },
-    {
-      "t": "Added <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
-      "at": 1796249371143
     }
   ]
 }
