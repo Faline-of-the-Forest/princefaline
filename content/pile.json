@@ -3338,6 +3338,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "zph2dgbms6sf",
+      "added": 1796317034847,
+      "title": "A Time of Knight",
+      "type": "Core Rulebook",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479703/power-rangers-roleplaying-game-a-time-of-knight-adventure",
+      "desc": "When Power Rangers learn about the Black Knight’s scheme to rule the future, they must face the past to stand a chance against the Knight’s draconic dynasty! Can the Rangers overcome the knight’s sinister allies, recover magic artifacts, and prevail against a timeless evil?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479703.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4312,6 +4327,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>A Time of Knight</b>",
+      "at": 1796317034847
+    },
+    {
       "t": "Added <b>A Glutton for Punishment</b>",
       "at": 1796317007832
     },
@@ -4626,10 +4645,6 @@
     {
       "t": "Planned <b>Hasbro All-Stars</b> (One-Shot)",
       "at": 1796313555161
-    },
-    {
-      "t": "Added <b>My Little Pony Roleplaying Game Core Rulebook</b>",
-      "at": 1796313310842
     }
   ]
 }
