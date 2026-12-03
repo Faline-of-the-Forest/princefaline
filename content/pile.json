@@ -1841,10 +1841,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "wffdben27fau",
+      "added": 1796274075702,
+      "title": "Planet of the Apes RPG Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Planet of the Apes RPG",
+      "engine": "D6 System",
+      "edition": "MV",
+      "link": "https://www.drivethrurpg.com/en/product/506403/the-official-planet-of-the-apes-rpg-core-rulebook",
+      "desc": "In a world turned upside down, civilized apes sit at the top of the evolutionary ladder, ruling over a population of primal humans. But this dominion will not go unchallenged. Wayward astronauts arrive to lead an uprising, questioning this madness and the events that led to this topsy-turvy, backward future.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/20062/506403.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Planet of the Apes RPG Core Rulebook</b>",
+      "at": 1796274075703
+    },
     {
       "t": "Added <b>Action Flicks Vol. 3</b>",
       "at": 1796273996360
@@ -2160,10 +2179,6 @@
     {
       "t": "Added <b>Cryo Drakus</b>",
       "at": 1796270762793
-    },
-    {
-      "t": "Added <b>Level One Realms</b>",
-      "at": 1796270730820
     }
   ]
 }
