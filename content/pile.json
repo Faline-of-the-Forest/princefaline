@@ -1481,10 +1481,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "oq6zg7x3f3qm",
+      "added": 1796272754350,
+      "title": "At The Gates Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "At The Gates",
+      "engine": "StoryPath",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578315/at-the-gates-core-rulebook",
+      "desc": "At the Gates is the core rulebook for a high fantasy game inspired by Japanese RPG video games.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/578315.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>At The Gates Core Rulebook</b>",
+      "at": 1796272754350
+    },
     {
       "t": "Added <b>Now Playing Dungeon Tour</b>",
       "at": 1796272700560
@@ -1800,10 +1819,6 @@
     {
       "t": "Added <b>Goblin Quest</b>",
       "at": 1796249107113
-    },
-    {
-      "t": "Added <b>Household</b>",
-      "at": 1796249022844
     }
   ]
 }
