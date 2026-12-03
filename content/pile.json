@@ -1616,10 +1616,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "khygxouiod4r",
+      "added": 1796273186427,
+      "title": "Fossilized Violence",
+      "type": "Core Rulebook",
+      "system": "Fossilized Violence",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578261/fossilized-violence",
+      "desc": "In Fossilized Violence, early humanity risks everything to fight back against evolving dinosaurs on primeval Pangeon. As you hunt, you’ll unlock 140+ pieces of equipment to give your cavemen a chance of surviving long enough to become an elder.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/578261.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Fossilized Violence</b>",
+      "at": 1796273186427
+    },
     {
       "t": "Added <b>The Horror</b>",
       "at": 1796273134587
@@ -1935,10 +1954,6 @@
     {
       "t": "Added <b>Cyberpunk RED</b>",
       "at": 1796249711471
-    },
-    {
-      "t": "Added <b>Cypher System Rulebook</b>",
-      "at": 1796249652934
     }
   ]
 }
