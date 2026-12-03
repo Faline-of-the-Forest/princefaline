@@ -2637,10 +2637,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "u95ewqzhp65n",
+      "added": 1796276583275,
+      "title": "Teenagers from Outerspace",
+      "type": "Core Rulebook",
+      "system": "Teenagers from Outerspace",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/25121/teenagers-from-outerspace",
+      "desc": "Welcome to the world of TEENAGERS FROM OUTER SPACE: the amazingly weird role-playing game that lets you become a character in your very own (or even somebody else's) Japanese Animation Comedy Show! Complete with everything you'll need to create Silly Superpowers, Gonzo Gadgets, Bikini Battlesuits, Mecha Mayhem, Magical Girlfriends and the ever popular sex-changing Boy / Girl Gun, this new edition of the original award-winning game is guaranteed to change the way you look at anime (and roleplaying) forever!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/25121.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Teenagers from Outerspace</b>",
+      "at": 1796276583275
+    },
     {
       "t": "Added <b>Classroom Deathmatch</b>",
       "at": 1796276557070
@@ -2956,10 +2975,6 @@
     {
       "t": "Added <b>Now Playing Dungeon Tour</b>",
       "at": 1796272700560
-    },
-    {
-      "t": "Added <b>XII: Inner Demons</b>",
-      "at": 1796272654497
     }
   ]
 }
