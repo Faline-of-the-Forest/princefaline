@@ -3358,9 +3358,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "kn506wv9stv6",
+      "added": 1796313705522,
+      "name": "InSpectres",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lz0e3i05vh0r",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>InSpectres</b> (One-Shot)",
+      "at": 1796313705522
+    },
     {
       "t": "Planned <b>Kobolds Ate My Baby!</b> (One-Shot)",
       "at": 1796313685842
@@ -3676,10 +3694,6 @@
     {
       "t": "Added <b>Broken Tales</b>",
       "at": 1796275585802
-    },
-    {
-      "t": "Added <b>The Between: Ghosts of El Paso</b>",
-      "at": 1796275554887
     }
   ]
 }
