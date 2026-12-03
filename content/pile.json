@@ -2787,10 +2787,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "un8vw6wex1gm",
+      "added": 1796276950438,
+      "title": "octaNe: premium uNleaded",
+      "type": "Core Rulebook",
+      "system": "octaNe",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/17890/octane-premium-unleaded",
+      "desc": "octaNe blends high adventure, sci-fi weirdness and a rock n' roll attitude to create one of the strangest RPG's in existence.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/548/17890.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>octaNe: premium uNleaded</b>",
+      "at": 1796276950438
+    },
     {
       "t": "Added <b>InSpectres</b>",
       "at": 1796276877291
@@ -3106,10 +3125,6 @@
     {
       "t": "Added <b>Fossilized Violence</b>",
       "at": 1796273186427
-    },
-    {
-      "t": "Added <b>The Horror</b>",
-      "at": 1796273134587
     }
   ]
 }
