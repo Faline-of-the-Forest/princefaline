@@ -3471,9 +3471,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lqhzkffmyzk0",
+      "added": 1796313992832,
+      "name": "Mutant City Blues",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q948o0mo3ltn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mutant City Blues</b> (Short)",
+      "at": 1796313992832
+    },
     {
       "t": "Planned <b>Motobushido</b> (One-Shot)",
       "at": 1796313958624
@@ -3789,10 +3807,6 @@
     {
       "t": "Added <b>Electric Bastionland</b>",
       "at": 1796275935740
-    },
-    {
-      "t": "Added <b>The Yellow King Roleplaying Game</b>",
-      "at": 1796275836798
     }
   ]
 }
