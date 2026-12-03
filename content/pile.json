@@ -2352,10 +2352,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "92escert8qyo",
+      "added": 1796275817088,
+      "title": "Kamigakari: God Hunters",
+      "type": "Core Rulebook",
+      "system": "Kamigakari: God Hunters",
+      "engine": "https://www.drivethrurpg.com/en/product/240304/kamigakari-god-hunters",
+      "edition": "",
+      "link": "",
+      "desc": "Kamigakari: God Hunters is an action-packed Japanese RPG about everyday people imbued with shards of godhood. As dark gods encroach on our world, these innocents must become God Hunters and protect the thinning borders of the supernatural world!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/5289/240304.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Kamigakari: God Hunters</b>",
+      "at": 1796275817088
+    },
     {
       "t": "Added <b>The Dare</b>",
       "at": 1796275794325
@@ -2671,10 +2690,6 @@
     {
       "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
       "at": 1796272203130
-    },
-    {
-      "t": "Edited <b>COLDSTORAGE</b>",
-      "at": 1796272198599
     }
   ]
 }
