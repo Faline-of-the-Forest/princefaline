@@ -3278,6 +3278,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "3dsls35zkgfk",
+      "added": 1796316674096,
+      "title": "Operation Cold Iron",
+      "type": "Core Rulebook",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/442379/g-i-joe-roleplaying-game-operation-cold-iron-adventure-book",
+      "desc": "Picking up where Emerald Oubliette leaves off, this four-part adventure takes 3-6 G.I. JOE characters from level 2 all the way up to level 6. This world trotting adventure takes your squad from the fiery deserts of Addis Ababa to the frozen plateaus of Siberia.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/442379.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4252,6 +4267,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Operation Cold Iron</b>",
+      "at": 1796316674096
+    },
+    {
       "t": "Added <b>Hawk’s Personnel Files</b>",
       "at": 1796316615881
     },
@@ -4566,10 +4585,6 @@
     {
       "t": "Edited <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
       "at": 1796312766819
-    },
-    {
-      "t": "Planned <b>Annalise</b> (One-Shot)",
-      "at": 1796312751610
     }
   ]
 }
