@@ -3196,9 +3196,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "wx9umhgfe2r4",
+      "added": 1796313017200,
+      "name": "Do: Pilgrims of the Flying Temple",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "t0vzhzzijdp1",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Do: Pilgrims of the Flying Temple</b> (One-Shot)",
+      "at": 1796313017200
+    },
     {
       "t": "Planned <b>First Responders</b> (Short)",
       "at": 1796312995488
@@ -3514,10 +3532,6 @@
     {
       "t": "Added <b>Salvage Union</b>",
       "at": 1796275089400
-    },
-    {
-      "t": "Added <b>Outgunned Adventure</b>",
-      "at": 1796275011196
     }
   ]
 }
