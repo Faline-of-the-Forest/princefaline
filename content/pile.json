@@ -2712,10 +2712,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "05bxrtj0t03i",
+      "added": 1796276762046,
+      "title": "Buffy RPG Revised Corebook",
+      "type": "Core Rulebook",
+      "system": "Buffy RPG",
+      "engine": "Unisystem",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/2667/buffy-rpg-revised-corebook",
+      "desc": "The Buffy Unisystem, streamlined for cinematic slayage and sneakage A primer on magic mojo, for those who dare",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/10/2667.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Buffy RPG Revised Corebook</b>",
+      "at": 1796276762046
+    },
     {
       "t": "Added <b>Chill Second Edition</b>",
       "at": 1796276724448
@@ -3031,10 +3050,6 @@
     {
       "t": "Added <b>Fictosocial</b>",
       "at": 1796272963114
-    },
-    {
-      "t": "Added <b>Gothic by Gaslight</b>",
-      "at": 1796272938911
     }
   ]
 }
