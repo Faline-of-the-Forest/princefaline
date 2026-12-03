@@ -1058,7 +1058,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/431991/basic-roleplaying-universal-game-engine"
       },
-      "read": false
+      "read": false,
+      "engine": "Basic Roleplaying"
     },
     {
       "id": "49bfap3vunpb",
@@ -1391,6 +1392,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Basic Roleplaying: Universal Game Engine</b>",
+      "at": 1796271777152
+    },
+    {
       "t": "Edited <b>Apocalypse World</b>",
       "at": 1796271765242
     },
@@ -1705,10 +1710,6 @@
     {
       "t": "Added <b>Be Like a Crow</b>",
       "at": 1796246165679
-    },
-    {
-      "t": "Added <b>The Misty Isles</b>",
-      "at": 1796246120611
     }
   ]
 }
