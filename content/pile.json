@@ -3233,6 +3233,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "vjp9rjb9hhkv",
+      "added": 1796316535615,
+      "title": "Ferocious Fighters: Factions in Action Vol. 1",
+      "type": "Supplement",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479710/g-i-joe-roleplaying-game-ferocious-fighters-factions-in-action-vol-1-sourcebook",
+      "desc": "Ferocious Fighters: Factions in Action Vol. 1 introduces seven new factions for the G.I. JOE Roleplaying Game: G.I. Joe’s Tiger Force, Anti-Venom Task Force, Dino Hunters, and Mega Marines teams, along with Cobra’s Python Patrol, Cobra-La, and Mega-Monsters!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479710.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4207,6 +4222,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Ferocious Fighters: Factions in Action Vol. 1</b>",
+      "at": 1796316535616
+    },
+    {
       "t": "Added <b>Quartermaster’s Guide to Gear</b>",
       "at": 1796316486483
     },
@@ -4521,10 +4540,6 @@
     {
       "t": "Planned <b>Classroom Deathmatch</b> (One-Shot)",
       "at": 1796312719052
-    },
-    {
-      "t": "Planned <b>Avatar Legends</b> (Medium)",
-      "at": 1796312690911
     }
   ]
 }
