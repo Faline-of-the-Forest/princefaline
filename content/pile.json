@@ -930,7 +930,7 @@
       "added": 1796249371143,
       "title": "Dishonored: The Roleplaying Game Core Rulebook",
       "type": "Core Rulebook",
-      "system": "Modiphius 2d20",
+      "system": "Dishonored: The Roleplaying Game",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/307505/dishonored-the-roleplaying-game-core-rulebook",
       "desc": "In Dishonored: The Roleplaying Game, players delve into the turbulent Empire of the Isles, to tell stories of occult lore, intrigue and drama.",
@@ -941,7 +941,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/307505/dishonored-the-roleplaying-game-core-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": "Modiphius 2d20"
     },
     {
       "id": "cbl7jrrhmm42",
@@ -1405,6 +1406,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
+      "at": 1796272011970
+    },
+    {
       "t": "Edited <b>Masks: A New Generation</b>",
       "at": 1796272001096
     },
@@ -1719,10 +1724,6 @@
     {
       "t": "Edited <b>Cloud Empress: Rulebook</b>",
       "at": 1796247115042
-    },
-    {
-      "t": "Added <b>Tidal Blades: the Roleplaying Game</b>",
-      "at": 1796247105083
     }
   ]
 }
