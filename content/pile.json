@@ -2866,6 +2866,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "f6wi3nbvu5jn",
+      "added": 1796312087699,
+      "title": "Wan Shi Tong's Adventure Guide",
+      "type": "Core Rulebook",
+      "system": "Avatar Legends",
+      "engine": "Powered by the Apocalypse",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/389068/avatar-legends-wan-shi-tong-s-adventure-guide",
+      "desc": "Avatar Legends RPG Wan Shi Tong's Adventure Guide is an optional expansion that adds four new character playbooks, new techniques, and five ready-to-run adventures across different eras.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4353/389068.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -2907,6 +2922,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Added <b>Wan Shi Tong&#39;s Adventure Guide</b>",
+      "at": 1796312087699
+    },
     {
       "t": "Passed on <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b> — Uninteresting system",
       "at": 1796311870986
@@ -3222,10 +3241,6 @@
     {
       "t": "Added <b>Vermis</b>",
       "at": 1796273871837
-    },
-    {
-      "t": "Added <b>A Familiar Tower</b>",
-      "at": 1796273800347
     }
   ]
 }
