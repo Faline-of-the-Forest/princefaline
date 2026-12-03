@@ -2097,10 +2097,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "qrnlx4svrh4s",
+      "added": 1796275011196,
+      "title": "Outgunned Adventure",
+      "type": "Core Rulebook",
+      "system": "Outgunned",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/494182/outgunned-adventure",
+      "desc": "In Outgunned Adventure, Players take on the role of brave Adventurers in search of an invaluable treasure.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/494182.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Outgunned Adventure</b>",
+      "at": 1796275011196
+    },
     {
       "t": "Added <b>Action Flicks Vol. 2</b>",
       "at": 1796274942189
@@ -2416,10 +2435,6 @@
     {
       "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
       "at": 1796271892488
-    },
-    {
-      "t": "Edited <b>4D Mixtape</b>",
-      "at": 1796271872148
     }
   ]
 }
