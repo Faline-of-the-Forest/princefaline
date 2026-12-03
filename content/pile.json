@@ -3853,9 +3853,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "7l5rz8r0j16k",
+      "added": 1796314928060,
+      "name": "The Wildsea",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wh2nt4tz9b9r",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Wildsea</b> (Long)",
+      "at": 1796314928060
+    },
     {
       "t": "Planned <b>The Between</b> (Long)",
       "at": 1796314881402
@@ -4171,10 +4189,6 @@
     {
       "t": "Added <b>octaNe: premium uNleaded</b>",
       "at": 1796276950438
-    },
-    {
-      "t": "Added <b>InSpectres</b>",
-      "at": 1796276877291
     }
   ]
 }
