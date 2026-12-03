@@ -2142,10 +2142,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6hc8ilw2v768",
+      "added": 1796275184912,
+      "title": "Action Flicks",
+      "type": "Supplement",
+      "system": "Outgunned",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/459734/outgunned-action-flicks",
+      "desc": "Action Flicks is a video store of mini-expansions for outgunned, the cinematic role-playing game. It’s a collection of ideas, mechanics, tips, and tools to get straight into the action in ever-changing and surprising contexts.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/459734.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Action Flicks</b>",
+      "at": 1796275184912
+    },
     {
       "t": "Added <b>Candela Obscura Corebook</b>",
       "at": 1796275156517
@@ -2461,10 +2480,6 @@
     {
       "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
       "at": 1796271944950
-    },
-    {
-      "t": "Edited <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
-      "at": 1796271920943
     }
   ]
 }
