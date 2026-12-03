@@ -2622,10 +2622,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "b2ko0230olxq",
+      "added": 1796276557070,
+      "title": "Classroom Deathmatch",
+      "type": "Core Rulebook",
+      "system": "Classroom Deathmatch",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/25820/classroom-deathmatch",
+      "desc": "In Classroom Deathmatch you and your friends take the roles of Japanese high school students. Your entire class of 50 Students has been kidnapped by the Japanese government and will be forced to participate in the deadly televised contest called Classroom Deathmatch. The contest will be brutal and unforgiving, and unless you can figure out how to outsmart the government you will be forced to do battle against your friends until only one of you is left alive. As a group you’ll tell the story of your Students five-day ordeal in the Classroom Deathmatch. Most of you will die horrible and gruesome deaths at the hands of your closest friends, but if you are smart and lucky you may just find a way to outwit your captors and survive!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/385/25820.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Classroom Deathmatch</b>",
+      "at": 1796276557070
+    },
     {
       "t": "Added <b>Noumenon</b>",
       "at": 1796276536445
@@ -2941,10 +2960,6 @@
     {
       "t": "Added <b>XII: Inner Demons</b>",
       "at": 1796272654497
-    },
-    {
-      "t": "Added <b>Death City</b>",
-      "at": 1796272622612
     }
   ]
 }
