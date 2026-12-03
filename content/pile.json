@@ -2262,10 +2262,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "171fqguu3si2",
+      "added": 1796275585802,
+      "title": "Broken Tales",
+      "type": "Core Rulebook",
+      "system": "Broken Tales",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/400775/broken-tales-eng",
+      "desc": "Broken Tales is a tabletop RPG of dark stories, reinterpreting fairytales from an upside-down perspective. Players will become part of the Order, a secret group operating on behalf of the Papacy to investigate supernatural events beyond human comprehension.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/10548/400775.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Broken Tales</b>",
+      "at": 1796275585802
+    },
     {
       "t": "Added <b>The Between: Ghosts of El Paso</b>",
       "at": 1796275554887
@@ -2581,10 +2600,6 @@
     {
       "t": "Edited <b>Ronin</b>",
       "at": 1796272075766
-    },
-    {
-      "t": "Edited <b>Ronin: Densetsu</b>",
-      "at": 1796272068881
     }
   ]
 }
