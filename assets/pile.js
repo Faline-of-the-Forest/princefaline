@@ -36,7 +36,7 @@
   var loaded = false, dirty = false, saveT = 0, saving = false;
   var ui = Object.assign({
     view: "materials",
-    m: { layout: "grid", f: {}, type: "", system: "", own: "", sort: "added", dir: -1, q: "" },
+    m: { layout: "grid", f: {}, type: "", system: "", sort: "added", dir: -1, q: "" },
     c: { layout: "grid", filter: "all", kind: "", length: "", sort: "added", dir: -1, q: "" }
   }, JSON.parse(localStorage.getItem(UIKEY) || "{}"));
   function saveUI() { try { localStorage.setItem(UIKEY, JSON.stringify(ui)); } catch (e) {} }
@@ -266,8 +266,6 @@
     var list = live.filter(function (m) { return Object.keys(s.f).every(function (g) { return !s.f[g] || FILTERS[g][s.f[g]].test(m); }); });
     if (s.type) list = list.filter(function (m) { return m.type === s.type; });
     if (s.system) list = list.filter(function (m) { return m.system === s.system; });
-    if (s.own === "owned") list = list.filter(function (m) { return m.own && m.own.length; });
-    if (s.own === "wish") list = list.filter(function (m) { return !(m.own && m.own.length); });
     if (s.q) { var q = s.q.toLowerCase(); list = list.filter(function (m) { return [m.title, m.system, m.edition].join(" ").toLowerCase().indexOf(q) >= 0; }); }
     sortBy(list, s.sort, s.dir, mGet);
     var systems = db.materials.map(function (m) { return m.system; }).filter(function (v, i, a) { return v && a.indexOf(v) === i; }).sort();
@@ -289,7 +287,6 @@
       '<div class="pl-filters" id="pl-chips">' + groupsHtml + '</div><div class="pl-controls">' +
       '<span class="grow"></span><select id="pl-tf">' + opt("", "All types", s.type) + TYPES.map(function (t) { return opt(t, t, s.type); }).join("") + "</select>" +
       '<select id="pl-sf">' + opt("", "All systems", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
-      '<select id="pl-of">' + opt("", "Owned + wishlist", s.own) + opt("owned", "Owned", s.own) + opt("wish", "Wishlist", s.own) + "</select>" +
       '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "System"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
       '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
     $("#pl-add").onclick = function () { editMaterial(); };
@@ -301,7 +298,6 @@
     };
     $("#pl-tf").onchange = function (e) { s.type = e.target.value; saveUI(); vMaterials(); };
     $("#pl-sf").onchange = function (e) { s.system = e.target.value; saveUI(); vMaterials(); };
-    $("#pl-of").onchange = function (e) { s.own = e.target.value; saveUI(); vMaterials(); };
     wireCommon(s, vMaterials);
     $$("#pl-view [data-id]").forEach(function (t) { t.onclick = function () { showMaterial(t.dataset.id); }; });
   }
