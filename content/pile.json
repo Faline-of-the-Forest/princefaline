@@ -3178,9 +3178,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "adgg3qdgdm00",
+      "added": 1796312995488,
+      "name": "First Responders",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bkk66uf2nykl",
+          "role": "core"
+        },
+        {
+          "id": "tn47k9fj4y74",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>First Responders</b> (Short)",
+      "at": 1796312995488
+    },
     {
       "t": "Edited <b>DC20 Core Rules</b>",
       "at": 1796312975020
@@ -3496,10 +3518,6 @@
     {
       "t": "Added <b>Outgunned Adventure</b>",
       "at": 1796275011196
-    },
-    {
-      "t": "Added <b>Action Flicks Vol. 2</b>",
-      "at": 1796274942189
     }
   ]
 }
