@@ -2876,11 +2876,27 @@
         {
           "id": "7v18drnw9cv1",
           "role": "core"
+        },
+        {
+          "id": "2zj62lbpl47y",
+          "role": "supp"
+        },
+        {
+          "id": "lnodt0vrkdyj",
+          "role": "supp"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Heart of Darkness</b> to <b>Chariot of the Gods</b>",
+      "at": 1796311712744
+    },
+    {
+      "t": "Assigned <b>Destroyer of Worlds</b> to <b>Chariot of the Gods</b>",
+      "at": 1796311712744
+    },
     {
       "t": "Edited <b>Heart of Darkness</b>",
       "at": 1796311678633
@@ -3192,14 +3208,6 @@
     {
       "t": "Added <b>They Came From the Danger Zone!</b>",
       "at": 1796273685897
-    },
-    {
-      "t": "Added <b>The Year of the Goat</b>",
-      "at": 1796273646319
-    },
-    {
-      "t": "Added <b>Replicant Rebellion</b>",
-      "at": 1796273614084
     }
   ]
 }
