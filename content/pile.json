@@ -1367,14 +1367,15 @@
       "added": 1796271164208,
       "title": "Ronin: The Book of Yo",
       "type": "Bestiary",
-      "system": "Mörk Borg",
+      "system": "Ronin",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/584205/ronin-the-book-of-yo",
       "desc": "This is no mere bestiary. It is an expansion to Rōnin, a record of 100 yōkai, their stories, abilities, and the lingering curses they leave behind.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29341/584205.webp",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "engine": "Borg"
     },
     {
       "id": "4vstj0pti476",
@@ -1408,6 +1409,10 @@
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Edited <b>Ronin: The Book of Yo</b>",
+      "at": 1796272082860
+    },
     {
       "t": "Edited <b>Ronin</b>",
       "at": 1796272075766
@@ -1723,10 +1728,6 @@
     {
       "t": "Added <b>The Wildsea</b>",
       "at": 1796247289935
-    },
-    {
-      "t": "Added <b>The Witcher</b>",
-      "at": 1796247257236
     }
   ]
 }
