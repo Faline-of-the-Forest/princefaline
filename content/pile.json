@@ -2427,10 +2427,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "lo7bd098dtlh",
+      "added": 1796276053781,
+      "title": "Strange Things Afoot",
+      "type": "Core Rulebook",
+      "system": "Strange Things Afoot",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/299567/strange-things-afoot-role-playing-game",
+      "desc": "Set in the modern day, Strange Things Afoot draws influence from the world of creepy pasta and urban legends. Players in the campaign take the role of middle to high school age students who must struggle against supernatural beings known as tulpas. These are mysterious creatures that can only manifest in our reality when people believe in them and they use the internet as a way to spread that belief.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2995/299567.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Strange Things Afoot</b>",
+      "at": 1796276053781
+    },
     {
       "t": "Added <b>BESM Fourth Edition</b>",
       "at": 1796276022814
@@ -2746,10 +2765,6 @@
     {
       "t": "Edited <b>Public Access</b>",
       "at": 1796272255833
-    },
-    {
-      "t": "Edited <b>Kobolds Ate My Baby! The Orange Book</b>",
-      "at": 1796272241792
     }
   ]
 }
