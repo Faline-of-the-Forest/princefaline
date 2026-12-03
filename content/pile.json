@@ -970,7 +970,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/289943/cypher-system-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": "Cypher System"
     },
     {
       "id": "o3gr20xwp7qn",
@@ -1395,6 +1396,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Cypher System Rulebook</b>",
+      "at": 1796271860695
+    },
+    {
       "t": "Edited <b>Avatar Legends: The Roleplaying Game</b>",
       "at": 1796271848230
     },
@@ -1709,10 +1714,6 @@
     {
       "t": "Added <b>crapland. splatter edition</b>",
       "at": 1796246330686
-    },
-    {
-      "t": "Edited <b>The Two-Headed Serpent</b>",
-      "at": 1796246279214
     }
   ]
 }
