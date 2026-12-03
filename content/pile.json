@@ -3068,6 +3068,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "hlebj0je70zd",
+      "added": 1796316047545,
+      "title": "The Decepticon Directive",
+      "type": "Supplement",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479712/transformers-roleplaying-game-decepticon-directive-sourcebook",
+      "desc": "The Decepticons aren’t merely a faction of disaffected Cybertronians, they are a political movement. They simply were looking for a way out from under the strict morality of the Primes and were branded criminals because of it. But now it’s time to put those smug Autobots back in their places!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479712.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4042,6 +4057,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Decepticon Directive</b>",
+      "at": 1796316047545
+    },
+    {
       "t": "Added <b>Shock &amp; Mayhem</b>",
       "at": 1796315993814
     },
@@ -4356,10 +4375,6 @@
     {
       "t": "Planned <b>Brindlewood Bay</b> (Long)",
       "at": 1796312197777
-    },
-    {
-      "t": "Passed on <b>Be Like a Crow</b> — No use for journaling games",
-      "at": 1796312163819
     }
   ]
 }
