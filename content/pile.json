@@ -1962,10 +1962,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "vqjb9dtth98d",
+      "added": 1796274534397,
+      "title": "The Bride of Pendle",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/535380/the-bride-of-pendle",
+      "desc": "The Bride of Pendle is a Call of Cthulhu 7th edition scenario designed for three to six players, to be run over multiple sessions (16 hours or more).",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/535380.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Bride of Pendle</b>",
+      "at": 1796274534397
+    },
     {
       "t": "Edited <b>Scion Second Edition Book One: Origin</b>",
       "at": 1796274475709
@@ -2281,10 +2300,6 @@
     {
       "t": "Added <b>COLDSTORAGE</b>",
       "at": 1796271215298
-    },
-    {
-      "t": "Added <b>Ronin: The Book of Yo</b>",
-      "at": 1796271164208
     }
   ]
 }
