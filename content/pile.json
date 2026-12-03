@@ -2007,10 +2007,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "wnqe7zlfljhi",
+      "added": 1796274734310,
+      "title": "Dolmenwood Campaign Book",
+      "type": "Core Rulebook",
+      "system": "Dolmenwood",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/497358/dolmenwood-campaign-book",
+      "desc": "Dolmenwood is a weird fairy tale adventure game, conjuring the wonder, horror, whimsy, and strangeness of British folklore.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/5606/497358.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Dolmenwood Campaign Book</b>",
+      "at": 1796274734310
+    },
     {
       "t": "Added <b>The Laundry Roleplaying Game: Operative&#39;s Handbook</b>",
       "at": 1796274661110
@@ -2326,10 +2345,6 @@
     {
       "t": "Edited <b>Basic Roleplaying: Universal Game Engine</b>",
       "at": 1796271777152
-    },
-    {
-      "t": "Edited <b>Apocalypse World</b>",
-      "at": 1796271765242
     }
   ]
 }
