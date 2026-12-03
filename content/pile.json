@@ -2923,9 +2923,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "tv39trr8wihd",
+      "added": 1796312197777,
+      "name": "Brindlewood Bay",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ez9bzbv7tehd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Brindlewood Bay</b> (Long)",
+      "at": 1796312197777
+    },
     {
       "t": "Passed on <b>Be Like a Crow</b> — No use for journaling games",
       "at": 1796312163819
@@ -3241,10 +3259,6 @@
     {
       "t": "Added <b>Hood, the Legend of Sherwood</b>",
       "at": 1796273952920
-    },
-    {
-      "t": "Added <b>Campfire Tales</b>",
-      "at": 1796273901124
     }
   ]
 }
