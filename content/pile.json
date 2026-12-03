@@ -1272,10 +1272,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "qmbc591vd7si",
+      "added": 1796270986674,
+      "title": "Amentalio",
+      "type": "Core Rulebook",
+      "system": "Amentalio",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/591044/amentalio",
+      "desc": "Amentalio is a horror TTRPG about inhabiting the mindset of the aspects of an old house's trauma.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27211/591044.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Amentalio</b>",
+      "at": 1796270986674
+    },
     {
       "t": "Added <b>Last Arc: Tactics Analogue</b>",
       "at": 1796270914052
@@ -1591,10 +1609,6 @@
     {
       "t": "Added <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796245499305
-    },
-    {
-      "t": "Added <b>DC20 Core Rules</b>",
-      "at": 1796245406577
     }
   ]
 }
