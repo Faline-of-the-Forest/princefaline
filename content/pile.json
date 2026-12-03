@@ -3372,9 +3372,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "j5821qtzu32v",
+      "added": 1796313764119,
+      "name": "Mekayana",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "nnywxe9mi0q3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mekayana</b> (One-Shot)",
+      "at": 1796313764119
+    },
     {
       "t": "Planned <b>InSpectres</b> (One-Shot)",
       "at": 1796313705522
@@ -3690,10 +3708,6 @@
     {
       "t": "Added <b>First Responders</b>",
       "at": 1796275639840
-    },
-    {
-      "t": "Added <b>Broken Tales</b>",
-      "at": 1796275585802
     }
   ]
 }
