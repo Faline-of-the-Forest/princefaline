@@ -807,7 +807,7 @@
       "added": 1796248989792,
       "title": "Kobolds Ate My Baby! The Orange Book",
       "type": "Core Rulebook",
-      "system": "Polymorph",
+      "system": "Kobolds Ate My Baby!",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/477040/kobolds-ate-my-baby-the-orange-book",
       "desc": "In KOBOLDS ATE MY BABY! you are a KOBOLD! Being cannon fodder has never been this much fun!",
@@ -818,7 +818,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/477040/kobolds-ate-my-baby-the-orange-book"
       },
-      "read": false
+      "read": false,
+      "engine": "Polymorph"
     },
     {
       "id": "fpltmeykage3",
@@ -1415,6 +1416,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Kobolds Ate My Baby! The Orange Book</b>",
+      "at": 1796272241792
+    },
+    {
       "t": "Edited <b>Mazes Fantasy Roleplaying</b>",
       "at": 1796272229162
     },
@@ -1729,10 +1734,6 @@
     {
       "t": "Added <b>Savage Rifts: The Tomorrow Legion Player&#39;s Guide</b>",
       "at": 1796248077554
-    },
-    {
-      "t": "Added <b>Scion Second Edition Book One: Origin</b>",
-      "at": 1796247996449
     }
   ]
 }
