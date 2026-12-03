@@ -287,7 +287,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/260788/trinity-continuum-core-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": "StoryPath"
     },
     {
       "id": "84m7ltrq1zwr",
@@ -1423,6 +1424,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Trinity Continuum Core Rulebook</b>",
+      "at": 1796272469109
+    },
+    {
       "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
       "at": 1796272462606
     },
@@ -1737,10 +1742,6 @@
     {
       "t": "Added <b>Modern AGE Basic Rulebook</b>",
       "at": 1796248738901
-    },
-    {
-      "t": "Added <b>Mutant City Blues 2nd Edition</b>",
-      "at": 1796248703291
     }
   ]
 }
