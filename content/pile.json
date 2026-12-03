@@ -2442,10 +2442,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "3m9ghkgwetbx",
+      "added": 1796276100093,
+      "title": "Blue Rose: The AGE RPG of Romantic Fantasy",
+      "type": "Core Rulebook",
+      "system": "Blue Rose",
+      "engine": "AGE System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/203007/blue-rose-the-age-rpg-of-romantic-fantasy",
+      "desc": "A decade ago Blue Rose shook up the RPG scene with its vision of romantic fantasy and inclusive gaming. Now the world of Aldea returns in a new edition using the Adventure Game Engine (AGE), the popular rules that power the Fantasy AGE and Dragon Age RPGs. This beautiful, full-color book contains everything needed to create and tell stories of heroic envoys of the Sovereign’s Finest as they protect their homeland of Aldis from threats like the shadowy Kingdom of Kern and the fanatical Theocracy of Jarzon, as well as monsters and artifacts from the cruel reign of the Sorcerer Kings. Aided by the rhydan—their psychic animal allies—the champions of the Kingdom of the Blue Rose safeguard the light of the world against the power of Shadow.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/536/203007.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Blue Rose: The AGE RPG of Romantic Fantasy</b>",
+      "at": 1796276100093
+    },
     {
       "t": "Added <b>Strange Things Afoot</b>",
       "at": 1796276053781
@@ -2761,10 +2780,6 @@
     {
       "t": "Edited <b>The Two-Headed Serpent</b>",
       "at": 1796272331222
-    },
-    {
-      "t": "Edited <b>Public Access</b>",
-      "at": 1796272255833
     }
   ]
 }
