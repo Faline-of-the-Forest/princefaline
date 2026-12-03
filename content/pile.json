@@ -3796,9 +3796,45 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rhtelbbjeosb",
+      "added": 1796314725371,
+      "name": "Strange Things Afoot",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lo7bd098dtlh",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "4mb873ohexz6",
+      "added": 1796314737282,
+      "name": "Teenagers from Outerspace",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "u95ewqzhp65n",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Teenagers from Outerspace</b> (One-Shot)",
+      "at": 1796314737282
+    },
+    {
+      "t": "Planned <b>Strange Things Afoot</b> (One-Shot)",
+      "at": 1796314725371
+    },
     {
       "t": "Planned <b>Spire: The City Must Fall</b> (Long)",
       "at": 1796314711751
@@ -4110,14 +4146,6 @@
     {
       "t": "Added <b>Big Eyes, Small Mouth Revised Second Edition</b>",
       "at": 1796276826553
-    },
-    {
-      "t": "Added <b>Armageddon the End Times</b>",
-      "at": 1796276798398
-    },
-    {
-      "t": "Added <b>Buffy RPG Revised Corebook</b>",
-      "at": 1796276762046
     }
   ]
 }
