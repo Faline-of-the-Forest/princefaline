@@ -3726,9 +3726,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "049h0gzgc8vi",
+      "added": 1796314611438,
+      "name": "Sentai & Sensibility",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "j1jnwpylnglk",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Sentai &amp; Sensibility</b> (One-Shot)",
+      "at": 1796314611438
+    },
     {
       "t": "Planned <b>Salvage Union</b> (One-Shot)",
       "at": 1796314599364
@@ -4044,10 +4062,6 @@
     {
       "t": "Added <b>Hollow Earth Expedition RPG</b>",
       "at": 1796276623033
-    },
-    {
-      "t": "Added <b>Teenagers from Outerspace</b>",
-      "at": 1796276583275
     }
   ]
 }
