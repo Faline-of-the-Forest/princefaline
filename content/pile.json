@@ -1541,10 +1541,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "m43fy9ikjktm",
+      "added": 1796272963114,
+      "title": "Fictosocial",
+      "type": "Toolkit / GM Aid",
+      "system": "",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/560156/fictosocial",
+      "desc": "Fictosocial is a universal role-playing game accessory that brings NPCs to life.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/21768/560156.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Fictosocial</b>",
+      "at": 1796272963114
+    },
     {
       "t": "Added <b>Gothic by Gaslight</b>",
       "at": 1796272938911
@@ -1860,10 +1879,6 @@
     {
       "t": "Added <b>Doctor Who: The Roleplaying Game</b>",
       "at": 1796249330981
-    },
-    {
-      "t": "Added <b>Dragonbane Core Set</b>",
-      "at": 1796249278886
     }
   ]
 }
