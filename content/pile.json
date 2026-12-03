@@ -1601,10 +1601,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6p6pe2gnn94r",
+      "added": 1796273134587,
+      "title": "The Horror",
+      "type": "Core Rulebook",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/578676/the-horror",
+      "desc": "A group of kids enjoying summer camp comes face to face with a sinister plot. Can they stop it in time, or will they face The Horror?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/578676.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Horror</b>",
+      "at": 1796273134587
+    },
     {
       "t": "Added <b>Echo of Steel</b>",
       "at": 1796273090479
@@ -1920,10 +1939,6 @@
     {
       "t": "Added <b>Cypher System Rulebook</b>",
       "at": 1796249652934
-    },
-    {
-      "t": "Edited <b>Deadlands: The Weird West - Core Rules</b>",
-      "at": 1796249617991
     }
   ]
 }
