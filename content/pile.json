@@ -2562,10 +2562,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "gaatz8b3ld9x",
+      "added": 1796276405877,
+      "title": "Bob, Lord of Evil",
+      "type": "Core Rulebook",
+      "system": "Murphy's World",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/88452/bob-lord-of-evil",
+      "desc": "A Humorous Techno-Horror Roleplay Game & Setting Supplement for Murphy's World.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3523/88452.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Bob, Lord of Evil</b>",
+      "at": 1796276405877
+    },
     {
       "t": "Added <b>Murphy&#39;s World</b>",
       "at": 1796276373717
@@ -2881,10 +2900,6 @@
     {
       "t": "Edited <b>Under Hollow Hills</b>",
       "at": 1796272476662
-    },
-    {
-      "t": "Edited <b>Trinity Continuum Core Rulebook</b>",
-      "at": 1796272469109
     }
   ]
 }
