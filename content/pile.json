@@ -310,7 +310,7 @@
       "added": 1796247105082,
       "title": "Tidal Blades: the Roleplaying Game",
       "type": "Core Rulebook",
-      "system": "Cypher System",
+      "system": "Tidal Blades: the Roleplaying Game",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/501425/tidal-blades-the-roleplaying-game",
       "desc": "Track down dangerous thieves, battle sea monsters, race watercrafts across the sparkling sea, befriend local wildlife, and compete in contests of skill and strength to become one of the greatest heroes defending Naviri against creatures from beyond the Fold: a Tidal Blade!",
@@ -321,7 +321,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/501425/tidal-blades-the-roleplaying-game"
       },
-      "read": false
+      "read": false,
+      "engine": "Cypher System"
     },
     {
       "id": "jj1m42p56s27",
@@ -1393,6 +1394,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Tidal Blades: the Roleplaying Game</b>",
+      "at": 1796271830965
+    },
+    {
       "t": "Edited <b>Brindlewood Bay</b>",
       "at": 1796271788829
     },
@@ -1707,10 +1712,6 @@
     {
       "t": "Edited <b>The Misty Isles</b>",
       "at": 1796246255499
-    },
-    {
-      "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
-      "at": 1796246226939
     }
   ]
 }
