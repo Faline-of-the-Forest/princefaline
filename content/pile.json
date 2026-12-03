@@ -1314,10 +1314,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "zaubq0qofdfb",
+      "added": 1796271087287,
+      "title": "Ronin: Densetsu",
+      "type": "Supplement",
+      "system": "Mörk Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/584203/ronin-densetsu",
+      "desc": "A 300+ page expansion to Rōnin chronicling the legends, warriors, and traditions of Kage no Shima.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29341/584203.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Ronin: Densetsu</b>",
+      "at": 1796271087287
+    },
     {
       "t": "Added <b>Witching Hour</b>",
       "at": 1796271038635
@@ -1633,10 +1651,6 @@
     {
       "t": "Added <b>The Longest Night</b>",
       "at": 1796245788121
-    },
-    {
-      "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
-      "at": 1796245579405
     }
   ]
 }
