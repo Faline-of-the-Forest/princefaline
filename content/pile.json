@@ -3298,9 +3298,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7k25zfn0q35u",
+      "added": 1796313577602,
+      "name": "Green Oaks",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "t0g4ko4fol6w",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Green Oaks</b> (One-Shot)",
+      "at": 1796313577602
+    },
     {
       "t": "Planned <b>Hasbro All-Stars</b> (One-Shot)",
       "at": 1796313555161
@@ -3616,10 +3634,6 @@
     {
       "t": "Added <b>Cowboy Bebop Roleplaying Game - Corebook</b>",
       "at": 1796275413757
-    },
-    {
-      "t": "Added <b>Signal to Noise</b>",
-      "at": 1796275361499
     }
   ]
 }
