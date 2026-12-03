@@ -2457,10 +2457,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "38luknqufmsk",
+      "added": 1796276138276,
+      "title": "The Strange Corebook",
+      "type": "Core Rulebook",
+      "system": "The Strange",
+      "engine": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/129405/the-strange-corebook",
+      "desc": "Monte Cook and Bruce R. Cordell, in their first major collaboration, bring you The Strange. It’s an RPG set on Earth, in the modern day. But a few people—a very few people—have discovered how to travel to other places. They call them recursions, and they’re like limited pocket dimensions with their own laws of reality, connected to Earth via a dark energy network beneath the normal matter of the universe. A dangerous, chaotic network they call the Strange.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/129405.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Strange Corebook</b>",
+      "at": 1796276138276
+    },
     {
       "t": "Added <b>Blue Rose: The AGE RPG of Romantic Fantasy</b>",
       "at": 1796276100093
@@ -2776,10 +2795,6 @@
     {
       "t": "Edited <b>Root: The Roleplaying Game</b>",
       "at": 1796272347264
-    },
-    {
-      "t": "Edited <b>The Two-Headed Serpent</b>",
-      "at": 1796272331222
     }
   ]
 }
