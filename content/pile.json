@@ -3932,9 +3932,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ipmskzc9nb11",
+      "added": 1796315127445,
+      "name": "Troika!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "iotwd7unmka5",
+          "role": "core"
+        },
+        {
+          "id": "mfynvgzror3y",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Troika!</b> (One-Shot)",
+      "at": 1796315127445
+    },
     {
       "t": "Added <b>Troika!</b>",
       "at": 1796315092781
@@ -4250,10 +4272,6 @@
     {
       "t": "Added <b>Destroyer of Worlds</b>",
       "at": 1796311666078
-    },
-    {
-      "t": "Added <b>Heart of Darkness</b>",
-      "at": 1796311632043
     }
   ]
 }
