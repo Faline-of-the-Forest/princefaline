@@ -3173,6 +3173,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ccrn3606dzwx",
+      "added": 1796316372753,
+      "title": "Winner’s Cup",
+      "type": "Core Rulebook",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/495965/transformers-roleplaying-game-winner-s-cup",
+      "desc": "Teletraan-1 has discovered a source of Energon in the Midwestern region of the United States. Unfortunately, it has turned up in the most unlikely of places, and the Decepticons have their eyes on the prize as well! It will be a race to the finish line to keep it out of the hands of your enemy, as you team up in this new adventure for the Transformers Roleplaying Game from Renegade Games Studios!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495965.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4147,6 +4162,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Winner’s Cup</b>",
+      "at": 1796316372753
+    },
+    {
       "t": "Added <b>Catch a Falling Starscream</b>",
       "at": 1796316344177
     },
@@ -4461,10 +4480,6 @@
     {
       "t": "Added <b>Nakuko</b>",
       "at": 1796312569703
-    },
-    {
-      "t": "Planned <b>The Sutra of Pale Leaves</b> (Short)",
-      "at": 1796312517631
     }
   ]
 }
