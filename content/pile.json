@@ -1421,10 +1421,29 @@
       "ownLinks": {},
       "read": false,
       "engine": "GUMSHOE"
+    },
+    {
+      "id": "nj2i0t1panb6",
+      "added": 1796272546434,
+      "title": "Fear Itself Shattered Veil Edition",
+      "type": "Core Rulebook",
+      "system": "Fear Itself",
+      "engine": "GUMSHOE",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/564906/fear-itself-shattered-veil-edition",
+      "desc": "Fear Itself plunges ordinary people into a disturbing contemporary world of madness and violence —and inexorably draws them into confrontation with creatures of the Outer Dark, a realm of alien menace.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/564906.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Fear Itself Shattered Veil Edition</b>",
+      "at": 1796272546434
+    },
     {
       "t": "Edited <b>The Longest Night</b>",
       "at": 1796272510996
@@ -1740,10 +1759,6 @@
     {
       "t": "Added <b>Masks: A New Generation</b>",
       "at": 1796248881379
-    },
-    {
-      "t": "Added <b>Mazes Fantasy Roleplaying</b>",
-      "at": 1796248825586
     }
   ]
 }
