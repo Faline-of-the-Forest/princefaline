@@ -1946,10 +1946,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "n67i3slffmzp",
+      "added": 1796274458917,
+      "title": "Rock Gods & Road Trips",
+      "type": "Supplement",
+      "system": "Scion",
+      "engine": "StoryPath",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/537351/rock-gods-road-trips",
+      "desc": "Rock Gods & Road Trips takes the legend-fueled, epic narrative of Scion and puts it on a tour bus on the path to fame and glory. In this book, celebrity and Legend merge in a thrilling combination of badass story beats, mythic concerts, and road-trip shenanigans.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/537351.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Rock Gods &amp; Road Trips</b>",
+      "at": 1796274458917
+    },
     {
       "t": "Added <b>The Sutra of Pale Leaves 2 - Carcosa Manifest</b>",
       "at": 1796274414141
@@ -2265,10 +2284,6 @@
     {
       "t": "Added <b>Ronin</b>",
       "at": 1796271126198
-    },
-    {
-      "t": "Added <b>Ronin: Densetsu</b>",
-      "at": 1796271087287
     }
   ]
 }
