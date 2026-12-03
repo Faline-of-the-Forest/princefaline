@@ -3457,9 +3457,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pk34n39zy95s",
+      "added": 1796313958624,
+      "name": "Motobushido",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "w192khavg4u5",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Motobushido</b> (One-Shot)",
+      "at": 1796313958624
+    },
     {
       "t": "Planned <b>Mazes Fantasy Roleplaying</b> (One-Shot)",
       "at": 1796313942380
@@ -3775,10 +3793,6 @@
     {
       "t": "Added <b>The Yellow King Roleplaying Game</b>",
       "at": 1796275836798
-    },
-    {
-      "t": "Added <b>Kamigakari: God Hunters</b>",
-      "at": 1796275817088
     }
   ]
 }
