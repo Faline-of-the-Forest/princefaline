@@ -1556,10 +1556,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ffyposs8kied",
+      "added": 1796273006629,
+      "title": "Waste of Water",
+      "type": "Module",
+      "system": "Torque Borg",
+      "engine": "Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578697/torque-borg-waste-of-water",
+      "desc": "Waste of Water is an 28 page standalone, solo play adventure for Torque Borg. You have been forced/volunteered/kidnapped and are forced to compete in a series of ever escalating deadly games for the Aureate. Will you secure the prize for your village, will you make it out alive?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/35077/578697.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Waste of Water</b>",
+      "at": 1796273006629
+    },
     {
       "t": "Added <b>Fictosocial</b>",
       "at": 1796272963114
@@ -1875,10 +1894,6 @@
     {
       "t": "Added <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
       "at": 1796249371143
-    },
-    {
-      "t": "Added <b>Doctor Who: The Roleplaying Game</b>",
-      "at": 1796249330981
     }
   ]
 }
