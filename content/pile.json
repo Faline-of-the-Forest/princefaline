@@ -2247,10 +2247,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "q23ur7e834nb",
+      "added": 1796275554887,
+      "title": "The Between: Ghosts of El Paso",
+      "type": "Core Rulebook",
+      "system": "The Between",
+      "engine": "Powered by the Apocalypse",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/413131/the-between-ghosts-of-el-paso",
+      "desc": "The Between: Ghosts of El Paso is a tabletop roleplaying game about a group of ghost hunters—the Vigilance Committee—in the township of El Paso, Texas in the late 19th century, after the War but before the ﬁrst railroad came through.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12676/413131.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Between: Ghosts of El Paso</b>",
+      "at": 1796275554887
+    },
     {
       "t": "Added <b>CY_BORG Core Rules</b>",
       "at": 1796275467925
@@ -2566,10 +2585,6 @@
     {
       "t": "Edited <b>Ronin: Densetsu</b>",
       "at": 1796272068881
-    },
-    {
-      "t": "Edited <b>Punk Is Dead</b>",
-      "at": 1796272054623
     }
   ]
 }
