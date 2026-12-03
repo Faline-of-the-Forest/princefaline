@@ -2172,10 +2172,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "qaytwcloyg01",
+      "added": 1796275336321,
+      "title": "UVG 2E: Ultraviolet Grasslands and the Black City",
+      "type": "Core Rulebook",
+      "system": "Ultraviolet Grasslands",
+      "engine": "",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/447868/uvg-2e-ultraviolet-grasslands-and-the-black-city",
+      "desc": "Welcome to The Ultraviolet Grasslands, the roleplaying game of heroes on a strange trip through mythic steppes in search of lost time, broken space, and deep riffs. Half setting, half adventure, and half epic trip; inspired by psychedelic heavy metal, the Dying Earth genre, and classic Oregon Trail games.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/14157/447868.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>UVG 2E: Ultraviolet Grasslands and the Black City</b>",
+      "at": 1796275336321
+    },
     {
       "t": "Added <b>Old Gods of Appalachia Roleplaying Game</b>",
       "at": 1796275305586
@@ -2491,10 +2510,6 @@
     {
       "t": "Edited <b>The Ocean Game</b>",
       "at": 1796271976811
-    },
-    {
-      "t": "Edited <b>Fear Itself 2nd Edition</b>",
-      "at": 1796271964240
     }
   ]
 }
