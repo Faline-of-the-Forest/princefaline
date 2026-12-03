@@ -3559,9 +3559,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "7z5bk82r3n9h",
+      "added": 1796314210181,
+      "name": "Old Gods of Appalachia",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3sc7gn9gxsaa",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Old Gods of Appalachia</b> (One-Shot)",
+      "at": 1796314210181
+    },
     {
       "t": "Planned <b>Now Playing Dungeon Tour</b> (One-Shot)",
       "at": 1796314173912
@@ -3877,10 +3895,6 @@
     {
       "t": "Added <b>Motobushido</b>",
       "at": 1796276161673
-    },
-    {
-      "t": "Added <b>The Strange Corebook</b>",
-      "at": 1796276138276
     }
   ]
 }
