@@ -3755,10 +3755,34 @@
       "name": "Hasbro All-Stars",
       "length": "One-Shot",
       "status": "planned",
-      "pitch": "",
+      "pitch": "Also:\n- M.A.S.K.\n- Jem and the Holograms\n- Teenage Mutant Ninja Turtles\n- ThunderCats\n- Masters of the Universe\n- Voltron",
       "items": [
         {
+          "id": "uclbkru8rly0",
+          "role": "core"
+        },
+        {
+          "id": "zph2dgbms6sf",
+          "role": "core"
+        },
+        {
+          "id": "yktshzqknrtw",
+          "role": "core"
+        },
+        {
+          "id": "ztvelm2kfheb",
+          "role": "core"
+        },
+        {
+          "id": "gw80h04b2p33",
+          "role": "core"
+        },
+        {
           "id": "z5scl9lucypj",
+          "role": "core"
+        },
+        {
+          "id": "5q9p06v4i4t5",
           "role": "core"
         },
         {
@@ -3766,12 +3790,100 @@
           "role": "core"
         },
         {
+          "id": "3dsls35zkgfk",
+          "role": "core"
+        },
+        {
           "id": "qceq2xndxv8l",
+          "role": "core"
+        },
+        {
+          "id": "t03vo8b85viu",
+          "role": "core"
+        },
+        {
+          "id": "l8m7tlfeamks",
           "role": "core"
         },
         {
           "id": "84m7ltrq1zwr",
           "role": "core"
+        },
+        {
+          "id": "092rzm7n3jqe",
+          "role": "core"
+        },
+        {
+          "id": "iqp5mtxkbcek",
+          "role": "supp"
+        },
+        {
+          "id": "s5283lxsoaex",
+          "role": "supp"
+        },
+        {
+          "id": "tv29fxe2r1h4",
+          "role": "supp"
+        },
+        {
+          "id": "dp3d8l3aos2p",
+          "role": "supp"
+        },
+        {
+          "id": "ggwtwbyd48o3",
+          "role": "supp"
+        },
+        {
+          "id": "z01el4a3wl3r",
+          "role": "supp"
+        },
+        {
+          "id": "vjp9rjb9hhkv",
+          "role": "supp"
+        },
+        {
+          "id": "n7m89fh8j7ih",
+          "role": "supp"
+        },
+        {
+          "id": "7hyjaw39xdoy",
+          "role": "supp"
+        },
+        {
+          "id": "dgdpzzmnurl0",
+          "role": "supp"
+        },
+        {
+          "id": "3chw0btzgfo3",
+          "role": "supp"
+        },
+        {
+          "id": "tyu2r41hvg72",
+          "role": "supp"
+        },
+        {
+          "id": "xpy31c1o9fk8",
+          "role": "supp"
+        },
+        {
+          "id": "hlebj0je70zd",
+          "role": "supp"
+        },
+        {
+          "id": "b1acat8sl1hw",
+          "role": "supp"
+        },
+        {
+          "id": "biklsq6w8jej",
+          "role": "supp"
+        },
+        {
+          "id": "j9yt6xcytqn8",
+          "role": "supp"
+        },
+        {
+          "id": "y62mlglmpyw6",
+          "role": "supp"
         },
         {
           "id": "c0fxcp7aj3yw",
@@ -4402,6 +4514,118 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Through the Shattered Grid</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>The Phantom Gambit</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>The Enigma of Combination</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>The Emerald Oubliette</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>The Decepticon Directive</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Technorganic Secrets</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Story of the Seasons</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Quartermaster’s Guide to Gear</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Knights of Canterlot</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>In A Jam</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Hawk’s Personnel Files</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Ferocious Fighters: Factions in Action Vol. 1</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Dark Skies Over Equestria</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Cobra/Con Fusion</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Beneath the Helmet</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Adventures in Angel Grove</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>A Jump Through Time</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>A Beacon of Hope</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>World&#39;s Collide: Battle for the Multiverse</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>The Time is Now</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Shock &amp; Mayhem</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Operation Cold Iron</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Intercontinental Adventures: Factions in Action Vol. 2</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Essence20 Field Guide to Action and Adventure</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Cobra Codex</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>Across the Stars</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>A Time of Knight</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
+      "t": "Assigned <b>A Glutton for Punishment</b> to <b>Hasbro All-Stars</b>",
+      "at": 1796318094200
+    },
+    {
       "t": "Added <b>In A Jam</b>",
       "at": 1796317277074
     },
@@ -4608,118 +4832,6 @@
     {
       "t": "Planned <b>Specters</b> (One-Shot)",
       "at": 1796314675235
-    },
-    {
-      "t": "Planned <b>Scion</b> (Long)",
-      "at": 1796314643823
-    },
-    {
-      "t": "Planned <b>Sentai &amp; Sensibility</b> (One-Shot)",
-      "at": 1796314611438
-    },
-    {
-      "t": "Planned <b>Salvage Union</b> (One-Shot)",
-      "at": 1796314599364
-    },
-    {
-      "t": "Planned <b>Punk Is Dead</b> (One-Shot)",
-      "at": 1796314571202
-    },
-    {
-      "t": "Planned <b>Root: The RPG</b> (Long)",
-      "at": 1796314559621
-    },
-    {
-      "t": "Planned <b>Ronin</b> (One-Shot)",
-      "at": 1796314529845
-    },
-    {
-      "t": "Planned <b>Public Access</b> (Long)",
-      "at": 1796314496598
-    },
-    {
-      "t": "Planned <b>PSYCHOMORTIS</b> (One-Shot)",
-      "at": 1796314482408
-    },
-    {
-      "t": "Planned <b>Plan 9 from Outer Space</b> (One-Shot)",
-      "at": 1796314470543
-    },
-    {
-      "t": "Planned <b>World of Killers</b> (Short)",
-      "at": 1796314454215
-    },
-    {
-      "t": "Edited <b>World of Killers</b>",
-      "at": 1796314434573
-    },
-    {
-      "t": "Added <b>World of Killers</b>",
-      "at": 1796314416873
-    },
-    {
-      "t": "Planned <b>Numenera</b> (Long)",
-      "at": 1796314268209
-    },
-    {
-      "t": "Planned <b>Old Gods of Appalachia</b> (One-Shot)",
-      "at": 1796314210181
-    },
-    {
-      "t": "Planned <b>Now Playing Dungeon Tour</b> (One-Shot)",
-      "at": 1796314173912
-    },
-    {
-      "t": "Planned <b>octaNe</b> (One-Shot)",
-      "at": 1796314159332
-    },
-    {
-      "t": "Planned <b>Noumenon</b> (Short)",
-      "at": 1796314147819
-    },
-    {
-      "t": "Planned <b>The Dracula Dossier</b> (Epic)",
-      "at": 1796314119994
-    },
-    {
-      "t": "Planned <b>Mystery Flesh Pit National Park</b> (Short)",
-      "at": 1796314037702
-    },
-    {
-      "t": "Planned <b>Mutant City Blues</b> (Short)",
-      "at": 1796313992832
-    },
-    {
-      "t": "Planned <b>Motobushido</b> (One-Shot)",
-      "at": 1796313958624
-    },
-    {
-      "t": "Planned <b>Mazes Fantasy Roleplaying</b> (One-Shot)",
-      "at": 1796313942380
-    },
-    {
-      "t": "Added <b>The Dracula Dossier: Director&#39;s Handbook</b>",
-      "at": 1796313928976
-    },
-    {
-      "t": "Planned <b>Masks: A New Generation</b> (Long)",
-      "at": 1796313835939
-    },
-    {
-      "t": "Planned <b>Land of Eem</b> (Long)",
-      "at": 1796313818044
-    },
-    {
-      "t": "Planned <b>Kamigakari: God Hunters</b> (One-Shot)",
-      "at": 1796313789011
-    },
-    {
-      "t": "Planned <b>Mekayana</b> (One-Shot)",
-      "at": 1796313764119
-    },
-    {
-      "t": "Planned <b>InSpectres</b> (One-Shot)",
-      "at": 1796313705522
     }
   ]
 }
