@@ -2037,10 +2037,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ggqpvvgyncd4",
+      "added": 1796274818392,
+      "title": "Land of Eem: Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Land of Eem RPG",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/515500/land-of-eem-core-rulebook?src=also_purchased",
+      "desc": "Land of Eem is a game of whimsical, colorful characters exploring a wondrous world full of danger and discovery.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/6030/515500.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Land of Eem: Core Rulebook</b>",
+      "at": 1796274818392
+    },
     {
       "t": "Added <b>The Sutra of Pale Leaves - Twin Suns Rising</b>",
       "at": 1796274776527
@@ -2356,10 +2375,6 @@
     {
       "t": "Edited <b>Tidal Blades: the Roleplaying Game</b>",
       "at": 1796271830965
-    },
-    {
-      "t": "Edited <b>Brindlewood Bay</b>",
-      "at": 1796271788829
     }
   ]
 }
