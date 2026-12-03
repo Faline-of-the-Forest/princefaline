@@ -292,7 +292,7 @@
       "added": 1796246948619,
       "title": "Transformers Roleplaying Game Core Book",
       "type": "Core Rulebook",
-      "system": "Essence20",
+      "system": "Transformers Roleplaying Game Core Book",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book",
       "desc": "In the Transformers Roleplaying game, create your own Autobot character and wage your battle to destroy the evil forces of the Decepticons!",
@@ -303,7 +303,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book"
       },
-      "read": false
+      "read": false,
+      "engine": "Essence20"
     },
     {
       "id": "p8qvgo345cmy",
@@ -1397,6 +1398,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
+      "at": 1796271892488
+    },
+    {
       "t": "Edited <b>4D Mixtape</b>",
       "at": 1796271872148
     },
@@ -1711,10 +1716,6 @@
     {
       "t": "Added <b>Cloud Empress: Rulebook</b>",
       "at": 1796246421953
-    },
-    {
-      "t": "Edited <b>crapland. splatter edition</b>",
-      "at": 1796246371831
     }
   ]
 }
