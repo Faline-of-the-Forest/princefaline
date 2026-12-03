@@ -3210,9 +3210,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ofxyeq9nfb1q",
+      "added": 1796313074606,
+      "name": "Electric Bastionland",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "236722dbbaij",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Electric Bastionland</b> (Medium)",
+      "at": 1796313074606
+    },
     {
       "t": "Planned <b>Do: Pilgrims of the Flying Temple</b> (One-Shot)",
       "at": 1796313017200
@@ -3528,10 +3546,6 @@
     {
       "t": "Added <b>Candela Obscura Corebook</b>",
       "at": 1796275156517
-    },
-    {
-      "t": "Added <b>Salvage Union</b>",
-      "at": 1796275089400
     }
   ]
 }
