@@ -2157,10 +2157,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "3sc7gn9gxsaa",
+      "added": 1796275305586,
+      "title": "Old Gods of Appalachia Roleplaying Game",
+      "type": "Core Rulebook",
+      "system": "Old Gods of Appalachia Roleplaying Game",
+      "engine": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/447290/old-gods-of-appalachia-roleplaying-game",
+      "desc": "Based on the award-winning and amazingly popular fiction podcast, the Old Gods of Appalachia Roleplaying Game is a complete, standalone TTRPG powered by the Cypher System. Old Gods of Appalachia’s unique take on cosmic horror is personal, intimate, and atmospheric.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/447290.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Old Gods of Appalachia Roleplaying Game</b>",
+      "at": 1796275305586
+    },
     {
       "t": "Added <b>Action Flicks</b>",
       "at": 1796275184912
@@ -2476,10 +2495,6 @@
     {
       "t": "Edited <b>Fear Itself 2nd Edition</b>",
       "at": 1796271964240
-    },
-    {
-      "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
-      "at": 1796271944950
     }
   ]
 }
