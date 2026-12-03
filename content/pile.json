@@ -3218,6 +3218,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "3chw0btzgfo3",
+      "added": 1796316486483,
+      "title": "Quartermaster’s Guide to Gear",
+      "type": "Supplement",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479716.webp",
+      "desc": "The Quartermaster’s Guide to Gear is the definitive equipment and vehicle guide for the G.I. JOE Roleplaying Game! From personal weapons to cutting-edge vehicles and battle stations, this book has you covered. This sourcebook includes 16 new weapons from G.I. JOE’s history, a new armor type, 40 upgrades, and 18 new vehicles! Also inside is a new focus for each role, 3 new origins, and 8 new influences!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479716.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4192,6 +4207,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Quartermaster’s Guide to Gear</b>",
+      "at": 1796316486483
+    },
+    {
       "t": "Added <b>Cobra Codex</b>",
       "at": 1796316442067
     },
@@ -4506,10 +4525,6 @@
     {
       "t": "Planned <b>Avatar Legends</b> (Medium)",
       "at": 1796312690911
-    },
-    {
-      "t": "Planned <b>Castle Falkenstein</b> (Medium)",
-      "at": 1796312626433
     }
   ]
 }
