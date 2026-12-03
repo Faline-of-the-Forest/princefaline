@@ -3457,7 +3457,7 @@
       "img": "https://img.itch.zone/aW1hZ2UvMzk5NTI1MC8yNDQ0MTMxNy5wbmc=/347x500/MnjGCM.png",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": true
     },
     {
       "id": "66nznmrir19t",
@@ -4574,6 +4574,10 @@
   ],
   "log": [
     {
+      "t": "Marked <b>Oni</b> read",
+      "at": 1796342293960
+    },
+    {
       "t": "Marked <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> read",
       "at": 1796342289118
     },
@@ -4888,10 +4892,6 @@
     {
       "t": "Planned <b>The Yellow King</b> (Long)",
       "at": 1796314951241
-    },
-    {
-      "t": "Planned <b>The Wildsea</b> (Long)",
-      "at": 1796314928060
     }
   ]
 }
