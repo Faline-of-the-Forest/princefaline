@@ -3712,9 +3712,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pd3jd02tbzk4",
+      "added": 1796314599364,
+      "name": "Salvage Union",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5k6l52act5h4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Salvage Union</b> (One-Shot)",
+      "at": 1796314599364
+    },
     {
       "t": "Planned <b>Punk Is Dead</b> (One-Shot)",
       "at": 1796314571202
@@ -4030,10 +4048,6 @@
     {
       "t": "Added <b>Teenagers from Outerspace</b>",
       "at": 1796276583275
-    },
-    {
-      "t": "Added <b>Classroom Deathmatch</b>",
-      "at": 1796276557070
     }
   ]
 }
