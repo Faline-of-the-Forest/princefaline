@@ -3648,9 +3648,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "b30h4m6u9s9i",
+      "added": 1796314496598,
+      "name": "Public Access",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "kh19l6wkw2r8",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Public Access</b> (Long)",
+      "at": 1796314496598
+    },
     {
       "t": "Planned <b>PSYCHOMORTIS</b> (One-Shot)",
       "at": 1796314482408
@@ -3966,10 +3984,6 @@
     {
       "t": "Added <b>Dead of Night</b>",
       "at": 1796276485483
-    },
-    {
-      "t": "Added <b>Bob, Lord of Evil</b>",
-      "at": 1796276405877
     }
   ]
 }
