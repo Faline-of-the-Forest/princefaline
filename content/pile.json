@@ -1412,6 +1412,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
+      "at": 1796272203130
+    },
+    {
       "t": "Edited <b>COLDSTORAGE</b>",
       "at": 1796272198599
     },
@@ -1726,10 +1730,6 @@
     {
       "t": "Added <b>Spire: The City Must Fall</b>",
       "at": 1796247761355
-    },
-    {
-      "t": "Added <b>Symbaroum - Core Rulebook</b>",
-      "at": 1796247728340
     }
   ]
 }
