@@ -269,7 +269,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/381079/under-hollow-hills"
       },
-      "read": false
+      "read": false,
+      "engine": "Powered by the Apocalypse"
     },
     {
       "id": "pncvc32u13lu",
@@ -1424,6 +1425,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Under Hollow Hills</b>",
+      "at": 1796272476662
+    },
+    {
       "t": "Edited <b>Trinity Continuum Core Rulebook</b>",
       "at": 1796272469109
     },
@@ -1738,10 +1743,6 @@
     {
       "t": "Added <b>Memento Mori</b>",
       "at": 1796248780668
-    },
-    {
-      "t": "Added <b>Modern AGE Basic Rulebook</b>",
-      "at": 1796248738901
     }
   ]
 }
