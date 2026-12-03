@@ -3188,6 +3188,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "43ez8n10ezmy",
+      "added": 1796316419050,
+      "title": "Yesterday to Today",
+      "type": "Core Rulebook",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/509494/transformers-roleplaying-game-yesterday-to-today",
+      "desc": "This adventure is designed for a team of 4–6 Autobot characters hand-picked by Optimus Prime to investigate a brazen Decepticon attack against a corporate megafarmer’s fields not too far from the Ark. While stopping the rogue Cybertronians, the heroes discover that there is more in those fields than corn waiting to be harvested. It’s up to the Autobots to get to the bottom of this prehistoric mystery and strike a blow against Megatron’s goons in the process!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/509494.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4162,6 +4177,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Yesterday to Today</b>",
+      "at": 1796316419050
+    },
+    {
       "t": "Added <b>Winner’s Cup</b>",
       "at": 1796316372753
     },
@@ -4476,10 +4495,6 @@
     {
       "t": "Assigned <b>Nakuko</b> to <b>The Sutra of Pale Leaves</b>",
       "at": 1796312577766
-    },
-    {
-      "t": "Added <b>Nakuko</b>",
-      "at": 1796312569703
     }
   ]
 }
