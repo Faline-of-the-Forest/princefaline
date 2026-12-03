@@ -1249,14 +1249,15 @@
       "added": 1796270703577,
       "title": "Armatures: Tactical Mech Combat & Pilot Intrigue",
       "type": "Core Rulebook",
-      "system": "Armatures: Tactical Mech Combat & Pilot Intrigue",
+      "system": "Armatures",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/600348/armatures-tactical-mech-combat-pilot-intrigue",
       "desc": "Armatures is a tabletop roleplaying game about pilots, customizable war machines, and the people they fight for. Take dangerous jobs, secure salvage, and build a sci-fi world together. Outside the cockpit, negotiate, investigate, infiltrate, and face the past your pilot carries into every mission.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/36546/600348.webp",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "engine": ""
     },
     {
       "id": "mmv3yr137qdg",
@@ -3137,6 +3138,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
+      "at": 1796312766819
+    },
+    {
       "t": "Planned <b>Annalise</b> (One-Shot)",
       "at": 1796312751610
     },
@@ -3451,10 +3456,6 @@
     {
       "t": "Added <b>Dolmenwood Campaign Book</b>",
       "at": 1796274734310
-    },
-    {
-      "t": "Added <b>The Laundry Roleplaying Game: Operative&#39;s Handbook</b>",
-      "at": 1796274661110
     }
   ]
 }
