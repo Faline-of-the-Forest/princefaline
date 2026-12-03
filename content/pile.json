@@ -2742,10 +2742,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "kobz436iudvd",
+      "added": 1796276826553,
+      "title": "Big Eyes, Small Mouth Revised Second Edition",
+      "type": "Core Rulebook",
+      "system": "Big Eyes, Small Mouth",
+      "engine": "",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/365/big-eyes-small-mouth-besm-revised-second-edition-goo-02-201",
+      "desc": "The revised version of BESM Second Edition contains minimal changes in textual content compared to the original 2000 release. Some rules additions and corrections were made as well as substantial layout changes (which only changes the presentation of the book, not the content).",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/15393/365.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Big Eyes, Small Mouth Revised Second Edition</b>",
+      "at": 1796276826553
+    },
     {
       "t": "Added <b>Armageddon the End Times</b>",
       "at": 1796276798398
@@ -3061,10 +3080,6 @@
     {
       "t": "Added <b>Corpse Road to the Cranklands</b>",
       "at": 1796273065091
-    },
-    {
-      "t": "Added <b>Waste of Water</b>",
-      "at": 1796273006629
     }
   ]
 }
