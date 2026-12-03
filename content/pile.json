@@ -3950,9 +3950,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "lt78wh46viju",
+      "added": 1796315510442,
+      "name": "XII: Inner Demons",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5bvmpmmzcyox",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>XII: Inner Demons</b> (One-Shot)",
+      "at": 1796315510442
+    },
     {
       "t": "Edited <b>Kamigakari: God Hunters</b>",
       "at": 1796315372547
@@ -4268,10 +4286,6 @@
     {
       "t": "Assigned <b>Destroyer of Worlds</b> to <b>Chariot of the Gods</b>",
       "at": 1796311712744
-    },
-    {
-      "t": "Edited <b>Heart of Darkness</b>",
-      "at": 1796311678633
     }
   ]
 }
