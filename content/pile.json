@@ -183,7 +183,7 @@
       "added": 1796246421953,
       "title": "Cloud Empress: Rulebook",
       "type": "Core Rulebook",
-      "system": "Mothership",
+      "system": "Cloud Empress",
       "edition": "1e",
       "link": "https://www.drivethrurpg.com/en/product/454022/cloud-empress-rulebook",
       "desc": "Start your journey into an expansive, Nausicaa-inspired fantasy campaign setting ruled by giant Magic Cicadas. Unleash imaginative magic spells and harness ancient relics to survive the summer of the Century Brood.",
@@ -1412,6 +1412,10 @@
   "log": [
     {
       "t": "Edited <b>Cloud Empress: Rulebook</b>",
+      "at": 1796272187462
+    },
+    {
+      "t": "Edited <b>Cloud Empress: Rulebook</b>",
       "at": 1796272175282
     },
     {
@@ -1725,10 +1729,6 @@
     {
       "t": "Added <b>The Rogues Gallery</b>",
       "at": 1796247485408
-    },
-    {
-      "t": "Added <b>The Devil&#39;s Dandy Dogs</b>",
-      "at": 1796247359685
     }
   ]
 }
