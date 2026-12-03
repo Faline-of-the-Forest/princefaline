@@ -3248,6 +3248,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "yktshzqknrtw",
+      "added": 1796316828836,
+      "title": "Across the Stars",
+      "type": "Core Rulebook",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/456836/power-rangers-roleplaying-game-across-the-stars-sourcebook",
+      "desc": "Across the Stars gives your Power Rangers Roleplaying Game stories all players and GMs need for space travel and to face-off against foes from the Machine Empire, Troobian Empire, Pirate Queen Divatox's marauders, and the forces of the United Alliance of Evil! With a whole universe to protect, Rangers can expect to foil the schemes of classic villains like Astronema, General Automon, Scorpius, and even Dark Specter himself. Enemies won’t wait, either, with new bounty hunters like Darkonda and Dayne, and the fearsome Psycho Rangers seeking to stop the forces of good!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/456836.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4222,6 +4237,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Across the Stars</b>",
+      "at": 1796316828836
+    },
+    {
       "t": "Removed <b>Danger at Dinobot Island</b>",
       "at": 1796316769751
     },
@@ -4536,10 +4555,6 @@
     {
       "t": "Planned <b>First Responders</b> (Short)",
       "at": 1796312995488
-    },
-    {
-      "t": "Edited <b>DC20 Core Rules</b>",
-      "at": 1796312975020
     }
   ]
 }
