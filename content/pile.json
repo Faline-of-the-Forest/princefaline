@@ -1230,10 +1230,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "r07joxro8f1l",
+      "added": 1796270762793,
+      "title": "Cryo Drakus",
+      "type": "Core Rulebook",
+      "system": "Cryo Drakus",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/595026/cryo-drakus",
+      "desc": "Cryo Drakus is a game of reconnaissance, fear, and uncertainty. Earth is surrounded by hundreds of newly populated alien clusters and pilots are tasked with deploying to the alien bases to gather samples and scan for intrigue.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/19517/595026.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Cryo Drakus</b>",
+      "at": 1796270762793
+    },
     {
       "t": "Added <b>Level One Realms</b>",
       "at": 1796270730820
