@@ -3517,9 +3517,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "vebwompc2b57",
+      "added": 1796314147819,
+      "name": "Noumenon",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "i5vpnj9zo60t",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Noumenon</b> (Short)",
+      "at": 1796314147819
+    },
     {
       "t": "Planned <b>The Dracula Dossier</b> (Epic)",
       "at": 1796314119994
@@ -3835,10 +3853,6 @@
     {
       "t": "Added <b>Strange Things Afoot</b>",
       "at": 1796276053781
-    },
-    {
-      "t": "Added <b>BESM Fourth Edition</b>",
-      "at": 1796276022814
     }
   ]
 }
