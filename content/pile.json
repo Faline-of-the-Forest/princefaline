@@ -294,7 +294,7 @@
       "added": 1796246948619,
       "title": "Transformers Roleplaying Game Core Book",
       "type": "Core Rulebook",
-      "system": "Transformers Roleplaying Game Core Book",
+      "system": "Transformers Roleplaying Game",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/439745/transformers-roleplaying-game-core-book",
       "desc": "In the Transformers Roleplaying game, create your own Autobot character and wage your battle to destroy the evil forces of the Decepticons!",
@@ -1423,6 +1423,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Transformers Roleplaying Game Core Book</b>",
+      "at": 1796272462606
+    },
+    {
       "t": "Edited <b>Symbaroum - Core Rulebook</b>",
       "at": 1796272448132
     },
@@ -1737,10 +1741,6 @@
     {
       "t": "Added <b>Mutant City Blues 2nd Edition</b>",
       "at": 1796248703291
-    },
-    {
-      "t": "Added <b>Night&#39;s Black Agents</b>",
-      "at": 1796248607066
     }
   ]
 }
