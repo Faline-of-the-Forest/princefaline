@@ -2886,9 +2886,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7cz4a1noo4w9",
+      "added": 1796311806921,
+      "name": "Apocalypse World",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "m6ymlg3mvjjs",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Apocalypse World</b> (Medium)",
+      "at": 1796311806921
+    },
     {
       "t": "Assigned <b>Heart of Darkness</b> to <b>Chariot of the Gods</b>",
       "at": 1796311712744
@@ -3204,10 +3222,6 @@
     {
       "t": "Added <b>Voidheart Symphony Revised Edition</b>",
       "at": 1796273744809
-    },
-    {
-      "t": "Added <b>They Came From the Danger Zone!</b>",
-      "at": 1796273685897
     }
   ]
 }
