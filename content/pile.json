@@ -2592,10 +2592,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6tkorjdznphl",
+      "added": 1796276515017,
+      "title": "Annalise Final Edition",
+      "type": "Core Rulebook",
+      "system": "Annalise",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/64198/annalise-final-edition",
+      "desc": "Annalise is a game for making Gothic horror stories. You and your friends take on the roles of a shadowy creatures lovers, allies and enemies. What is watching you from the darkness? Why is is attracted to you? How will the story end? Answer these questions for yourself with this game of pain, hunger and redemption.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2835/64198.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Annalise Final Edition</b>",
+      "at": 1796276515017
+    },
     {
       "t": "Added <b>Dead of Night</b>",
       "at": 1796276485483
@@ -2911,10 +2930,6 @@
     {
       "t": "Added <b>Fear Itself Shattered Veil Edition</b>",
       "at": 1796272546434
-    },
-    {
-      "t": "Edited <b>The Longest Night</b>",
-      "at": 1796272510996
     }
   ]
 }
