@@ -3162,9 +3162,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8mim10rsc6ja",
+      "added": 1796312928790,
+      "name": "CY_BORG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mqwlswg019jp",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>CY_BORG</b> (One-Shot)",
+      "at": 1796312928790
+    },
     {
       "t": "Planned <b>Cloud Empress</b> (Medium)",
       "at": 1796312905427
@@ -3480,10 +3498,6 @@
     {
       "t": "Added <b>Green Oaks</b>",
       "at": 1796274876488
-    },
-    {
-      "t": "Added <b>Land of Eem: Core Rulebook</b>",
-      "at": 1796274818392
     }
   ]
 }
