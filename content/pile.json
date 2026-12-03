@@ -350,7 +350,7 @@
       "added": 1796247214148,
       "title": "They Came From Beneath the Sea!",
       "type": "Core Rulebook",
-      "system": "StoryPath",
+      "system": "They Came From...",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/300642/they-came-from-beneath-the-sea",
       "desc": "They Came from Beneath the Sea! is a dramatic and farcical tabletop roleplaying game encompassing the wonder, horror, thrills, and humor of 1950s and 1960s science fiction.",
@@ -361,7 +361,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/300642/they-came-from-beneath-the-sea"
       },
-      "read": false
+      "read": false,
+      "engine": "StoryPath"
     },
     {
       "id": "5z01addc8m1g",
@@ -1421,6 +1422,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>They Came From Beneath the Sea!</b>",
+      "at": 1796272419347
+    },
+    {
       "t": "Edited <b>Slugblaster</b>",
       "at": 1796272403162
     },
@@ -1735,10 +1740,6 @@
     {
       "t": "Added <b>Outgunned</b>",
       "at": 1796248531775
-    },
-    {
-      "t": "Added <b>Pinebox Middle School</b>",
-      "at": 1796248507797
     }
   ]
 }
