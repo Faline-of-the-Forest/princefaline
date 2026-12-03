@@ -2382,10 +2382,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "236722dbbaij",
+      "added": 1796275935739,
+      "title": "Electric Bastionland",
+      "type": "Core Rulebook",
+      "system": "Electric Bastionland",
+      "engine": "Into the Odd",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/308100/electric-bastionland",
+      "desc": "Electric Bastionland is a roleplaying game written by Chris McDowall, author of the critically-acclaimed Into The Odd. It uses and expands upon the systems developed in Into The Odd, resulting in a rules-set that’s easy to run as a Referee and even easier to play. It’s not a sourcebook or an expansion - it’s a standalone journey into an unknowable world.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/15830/308100.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Electric Bastionland</b>",
+      "at": 1796275935740
+    },
     {
       "t": "Added <b>The Yellow King Roleplaying Game</b>",
       "at": 1796275836798
@@ -2701,10 +2720,6 @@
     {
       "t": "Edited <b>Sentai &amp; Sensibility</b>",
       "at": 1796272217259
-    },
-    {
-      "t": "Edited <b>Night&#39;s Black Agents</b>",
-      "at": 1796272208529
     }
   ]
 }
