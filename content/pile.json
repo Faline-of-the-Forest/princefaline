@@ -750,7 +750,7 @@
       "added": 1796248825586,
       "title": "Mazes Fantasy Roleplaying",
       "type": "Core Rulebook",
-      "system": "Polymorph",
+      "system": "Mazes Fantasy Roleplaying",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/404181/mazes-fantasy-roleplaying",
       "desc": "Mazes is a return to the classic sword and sorcery dungeon crawler with award-winning, yet delightfully simple modern rules.",
@@ -761,7 +761,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/404181/mazes-fantasy-roleplaying"
       },
-      "read": false
+      "read": false,
+      "engine": "Polymorph"
     },
     {
       "id": "sztqodbu7f8j",
@@ -1414,6 +1415,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Mazes Fantasy Roleplaying</b>",
+      "at": 1796272229162
+    },
+    {
       "t": "Edited <b>Sentai &amp; Sensibility</b>",
       "at": 1796272217259
     },
@@ -1728,10 +1733,6 @@
     {
       "t": "Added <b>Scion Second Edition Book One: Origin</b>",
       "at": 1796247996449
-    },
-    {
-      "t": "Added <b>Sentai &amp; Sensibility</b>",
-      "at": 1796247950024
     }
   ]
 }
