@@ -1631,10 +1631,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "5lvd8v7rr7of",
+      "added": 1796273319327,
+      "title": "Discworld: Adventures in Ankh-Morpork - Digest Edition Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Discworld: Adventures in Ankh-Morpork",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578235/discworld-adventures-in-ankh-morpork-digest-edition-core-rulebook-pdf",
+      "desc": "Based on Sir Terry Pratchett’s beloved fantasy series, Adventures in Ankh-Morpork is the officially licensed Discworld tabletop roleplaying game. Set in the series’ most enthusiastically self-interested city, Adventures in Ank-Morpork invites you to tell stories where heroism, bureaucracy, and improbable coincidence collide with remarkable regularity.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4329/578235.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Discworld: Adventures in Ankh-Morpork - Digest Edition Core Rulebook</b>",
+      "at": 1796273319327
+    },
     {
       "t": "Added <b>Fossilized Violence</b>",
       "at": 1796273186427
@@ -1950,10 +1969,6 @@
     {
       "t": "Added <b>Castle Falkenstein</b>",
       "at": 1796249780305
-    },
-    {
-      "t": "Added <b>Cyberpunk RED</b>",
-      "at": 1796249711471
     }
   ]
 }
