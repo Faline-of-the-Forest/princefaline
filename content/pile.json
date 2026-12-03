@@ -2948,6 +2948,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "lbjddq3zxma8",
+      "added": 1796313928976,
+      "title": "The Dracula Dossier: Director's Handbook",
+      "type": "Module",
+      "system": "Night's Black Agents",
+      "engine": "GUMSHOE",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/165856/the-dracula-dossier-director-s-handbook?src=hottest_filtered&ruleSystem=1000107-essence20",
+      "desc": "Presenting an epic improvised campaign for the Night's Black Agents Roleplaying Game. Do your Agents have what it takes to face the Lord of the Undead himself?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/165856.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3432,6 +3447,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Dracula Dossier: Director&#39;s Handbook</b>",
+      "at": 1796313928976
+    },
+    {
       "t": "Planned <b>Masks: A New Generation</b> (Long)",
       "at": 1796313835939
     },
@@ -3746,10 +3765,6 @@
     {
       "t": "Added <b>The Dare</b>",
       "at": 1796275794325
-    },
-    {
-      "t": "Added <b>Twilight: 2000 4th Edition Core Set</b>",
-      "at": 1796275757200
     }
   ]
 }
