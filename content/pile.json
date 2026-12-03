@@ -3145,21 +3145,6 @@
       "read": false
     },
     {
-      "id": "oz9u37uxct6k",
-      "added": 1796316317372,
-      "title": "Danger at Dinobot Island",
-      "type": "Core Rulebook",
-      "system": "Transformers Roleplaying Game",
-      "engine": "Essence20",
-      "edition": "",
-      "link": "https://www.drivethrurpg.com/en/product/537247/transformers-roleplaying-game-danger-at-dinobot-island",
-      "desc": "“Danger at Dinobot Island” is an adventure for the Transformers Role Playing Game¸ best suited for four to six Autobot characters of 5th level. This adventure can be easily introduced into campaigns, or work as a single-session game. We’ve also included six pre-generated Dinobot characters that work well with this scenario.",
-      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/537247.webp",
-      "own": [],
-      "ownLinks": {},
-      "read": false
-    },
-    {
       "id": "ztvelm2kfheb",
       "added": 1796316442067,
       "title": "Cobra Codex",
@@ -4237,6 +4222,10 @@
   ],
   "log": [
     {
+      "t": "Removed <b>Danger at Dinobot Island</b>",
+      "at": 1796316769751
+    },
+    {
       "t": "Removed <b>Catch a Falling Starscream</b>",
       "at": 1796316749277
     },
@@ -4551,10 +4540,6 @@
     {
       "t": "Edited <b>DC20 Core Rules</b>",
       "at": 1796312975020
-    },
-    {
-      "t": "Edited <b>Cyberpunk RED</b>",
-      "at": 1796312964392
     }
   ]
 }
