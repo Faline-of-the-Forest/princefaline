@@ -1676,10 +1676,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "w0voe5k5ufw5",
+      "added": 1796273469941,
+      "title": "Twilight Sword - Core Rulebook",
+      "type": "Core Rulebook",
+      "system": "Twilight Sword",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/565132/twilight-sword-core-rulebook",
+      "desc": "In Twilight Sword, players take on the role of Champions, brave heroes who depart on a dangerous journey to bring back hope to a once-peaceful land that is being threatened by an evil Scourge.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/565132.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Twilight Sword - Core Rulebook</b>",
+      "at": 1796273469941
+    },
     {
       "t": "Added <b>ElfQuest Classic Boxed Set</b>",
       "at": 1796273443916
@@ -1995,10 +2014,6 @@
     {
       "t": "Added <b>Basic Roleplaying: Universal Game Engine</b>",
       "at": 1796249892610
-    },
-    {
-      "t": "Added <b>Be Like a Cat</b>",
-      "at": 1796249860126
     }
   ]
 }
