@@ -1436,10 +1436,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "3q4blvruca38",
+      "added": 1796272622612,
+      "title": "Death City",
+      "type": "Core Rulebook",
+      "system": "Death City",
+      "engine": "Polyhedra Core Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/573235/death-city-variant-cover",
+      "desc": "Death City is a sprawling urban environment embroiled in supernatural turmoil, home to a metaphorical and literal underworld which is bursting at the seams.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12738/573235.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Death City</b>",
+      "at": 1796272622612
+    },
     {
       "t": "Added <b>Fear Itself Shattered Veil Edition</b>",
       "at": 1796272546434
@@ -1755,10 +1774,6 @@
     {
       "t": "Added <b>Legacy: Rhapsody of Blood</b>",
       "at": 1796248925756
-    },
-    {
-      "t": "Added <b>Masks: A New Generation</b>",
-      "at": 1796248881379
     }
   ]
 }
