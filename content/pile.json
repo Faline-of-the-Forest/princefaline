@@ -1992,10 +1992,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "l792tan1jz06",
+      "added": 1796274661110,
+      "title": "The Laundry Roleplaying Game: Operative's Handbook",
+      "type": "Core Rulebook",
+      "system": "The Laundy Roleplaying Game",
+      "engine": "C7d6 System",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/520693/the-laundry-roleplaying-game-operative-s-handbook",
+      "desc": "The world of Charles Stross’ book series, The Laundry Files, returns to the game table with this new edition of the popular The Laundry Roleplaying Game.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/54/520693.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Laundry Roleplaying Game: Operative&#39;s Handbook</b>",
+      "at": 1796274661110
+    },
     {
       "t": "Added <b>HEATSIGNATURE</b>",
       "at": 1796274569046
@@ -2311,10 +2330,6 @@
     {
       "t": "Edited <b>Apocalypse World</b>",
       "at": 1796271765242
-    },
-    {
-      "t": "Added <b>The Ocean Game</b>",
-      "at": 1796271249805
     }
   ]
 }
