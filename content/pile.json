@@ -3684,9 +3684,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "frzd3975b4w5",
+      "added": 1796314559621,
+      "name": "Root: The RPG",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qfj781u3tp5a",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Root: The RPG</b> (Long)",
+      "at": 1796314559621
+    },
     {
       "t": "Planned <b>Ronin</b> (One-Shot)",
       "at": 1796314529845
@@ -4002,10 +4020,6 @@
     {
       "t": "Added <b>Noumenon</b>",
       "at": 1796276536445
-    },
-    {
-      "t": "Added <b>Annalise Final Edition</b>",
-      "at": 1796276515017
     }
   ]
 }
