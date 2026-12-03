@@ -2337,10 +2337,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mnvrl1iw89ed",
+      "added": 1796275794325,
+      "title": "The Dare",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/220315/the-dare",
+      "desc": "The Dare is a one-shot scenario for Call of Cthulhu® 7th Edition, intended for four or more players. Expanded and revised from Kevin Ross classic scenario from 1996, this scenario has been fully updated for even greater horror.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/7573/220315.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Dare</b>",
+      "at": 1796275794325
+    },
     {
       "t": "Added <b>Twilight: 2000 4th Edition Core Set</b>",
       "at": 1796275757200
@@ -2656,10 +2675,6 @@
     {
       "t": "Edited <b>COLDSTORAGE</b>",
       "at": 1796272198599
-    },
-    {
-      "t": "Edited <b>COLDSTORAGE</b>",
-      "at": 1796272194580
     }
   ]
 }
