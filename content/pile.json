@@ -3443,9 +3443,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "k1ug13aoxwmk",
+      "added": 1796313942380,
+      "name": "Mazes Fantasy Roleplaying",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wzwsvfq6686q",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mazes Fantasy Roleplaying</b> (One-Shot)",
+      "at": 1796313942380
+    },
     {
       "t": "Added <b>The Dracula Dossier: Director&#39;s Handbook</b>",
       "at": 1796313928976
@@ -3761,10 +3779,6 @@
     {
       "t": "Added <b>Kamigakari: God Hunters</b>",
       "at": 1796275817088
-    },
-    {
-      "t": "Added <b>The Dare</b>",
-      "at": 1796275794325
     }
   ]
 }
