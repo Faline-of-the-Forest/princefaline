@@ -3059,9 +3059,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "u5mzu7y95p8h",
+      "added": 1796312626433,
+      "name": "Castle Falkenstein",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tovfb64hqoup",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Castle Falkenstein</b> (Medium)",
+      "at": 1796312626433
+    },
     {
       "t": "Assigned <b>Nakuko</b> to <b>The Sutra of Pale Leaves</b>",
       "at": 1796312577766
@@ -3377,10 +3395,6 @@
     {
       "t": "Added <b>Rock Gods &amp; Road Trips</b>",
       "at": 1796274458917
-    },
-    {
-      "t": "Added <b>The Sutra of Pale Leaves 2 - Carcosa Manifest</b>",
-      "at": 1796274414141
     }
   ]
 }
