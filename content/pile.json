@@ -3413,6 +3413,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "7hyjaw39xdoy",
+      "added": 1796317277074,
+      "title": "In A Jam",
+      "type": "Module",
+      "system": "My Little Pony Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479697/my-little-pony-roleplaying-game-in-a-jam-adventure",
+      "desc": "Candy Apple’s Zap Apple trees have stopped blooming! Not only is the Zap Apple jam not going to be ready, but the tourists who came to see the Zap Apples bloom are heartbroken and about to leave empty-hooved. Can Granny Smith find some ingenious ponies to figure out what’s going on?",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479697.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4387,6 +4402,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>In A Jam</b>",
+      "at": 1796317277074
+    },
+    {
       "t": "Added <b>Dark Skies Over Equestria</b>",
       "at": 1796317240024
     },
@@ -4701,10 +4720,6 @@
     {
       "t": "Planned <b>InSpectres</b> (One-Shot)",
       "at": 1796313705522
-    },
-    {
-      "t": "Planned <b>Kobolds Ate My Baby!</b> (One-Shot)",
-      "at": 1796313685842
     }
   ]
 }
