@@ -873,8 +873,8 @@
       "added": 1796249250085,
       "title": "Fear Itself 2nd Edition",
       "type": "Core Rulebook",
-      "system": "GUMSHOE",
-      "edition": "",
+      "system": "Fear Itself",
+      "edition": "2nd",
       "link": "https://www.drivethrurpg.com/en/product/197312/fear-itself-2nd-edition",
       "desc": "Fear Itself 2nd Edition plunges ordinary people into a disturbing contemporary world of madness and violence —and inexorably draws them into confrontation with creatures of the Outer Dark, a realm of alien menace.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/340/197312.webp",
@@ -884,7 +884,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/197312/fear-itself-2nd-edition"
       },
-      "read": false
+      "read": false,
+      "engine": "GUMSHOE"
     },
     {
       "id": "ngf08lmhfxyd",
@@ -1401,6 +1402,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Fear Itself 2nd Edition</b>",
+      "at": 1796271964240
+    },
+    {
       "t": "Edited <b>Mutant City Blues 2nd Edition</b>",
       "at": 1796271944950
     },
@@ -1715,10 +1720,6 @@
     {
       "t": "Added <b>Under Hollow Hills</b>",
       "at": 1796246694278
-    },
-    {
-      "t": "Added <b>Vaesen</b>",
-      "at": 1796246647456
     }
   ]
 }
