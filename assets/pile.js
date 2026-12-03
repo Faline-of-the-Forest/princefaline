@@ -256,6 +256,7 @@
     use: { used: { label: "Used", test: function (m) { return status(m) === "used"; } }, unused: { label: "Unused", test: function (m) { return status(m) !== "used"; } } },
     read: { read: { label: "Read", test: function (m) { return m.read || isRev(m); } }, unread: { label: "Unread", test: function (m) { return !(m.read || isRev(m)); } } },
     asg: { unassigned: { label: "Unassigned", test: function (m) { return !hasCamp(m); } }, assigned: { label: "Assigned", test: function (m) { return hasCamp(m) && !hasCamp(m, true); } }, inuse: { label: "Used", test: function (m) { return hasCamp(m, true); } } },
+    own: { owned: { label: "Owned", test: function (m) { return !!(m.own && m.own.length); } }, unowned: { label: "Unowned", test: function (m) { return !(m.own && m.own.length); } } },
     rev: { reviewed: { label: "Reviewed", test: isRev }, notrev: { label: "Not reviewed", test: function (m) { return !isRev(m); } } }
   };
   function vMaterials() {
