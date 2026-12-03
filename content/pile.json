@@ -3448,7 +3448,7 @@
       "id": "v263gv63n7ze",
       "added": 1796341997354,
       "title": "Oni",
-      "type": "Core Rulebook",
+      "type": "Module",
       "system": "Mothership",
       "engine": "Panic Engine",
       "edition": "1e",
@@ -4544,6 +4544,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Oni</b>",
+      "at": 1796342014331
+    },
+    {
       "t": "Added <b>Oni</b>",
       "at": 1796341997354
     },
@@ -4858,10 +4862,6 @@
     {
       "t": "Planned <b>Strange Things Afoot</b> (One-Shot)",
       "at": 1796314725371
-    },
-    {
-      "t": "Planned <b>Spire: The City Must Fall</b> (Long)",
-      "at": 1796314711751
     }
   ]
 }
