@@ -3203,6 +3203,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ztvelm2kfheb",
+      "added": 1796316442067,
+      "title": "Cobra Codex",
+      "type": "Core Rulebook",
+      "system": "G.I. JOE Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/456835/g-i-joe-roleplaying-game-cobra-codex-sourcebook",
+      "desc": "The global criminal organization known as Cobra is recruiting, looking for the meanest and most ruthless potential operatives for their dastardly schemes. After all, the world isn’t going to take itself over! This sourcebook presents everything that players need to create a Cobra character, as well as everything a GM needs to run a Cobra campaign.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/456835.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4177,6 +4192,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Cobra Codex</b>",
+      "at": 1796316442067
+    },
+    {
       "t": "Added <b>Yesterday to Today</b>",
       "at": 1796316419050
     },
@@ -4491,10 +4510,6 @@
     {
       "t": "Planned <b>Castle Falkenstein</b> (Medium)",
       "at": 1796312626433
-    },
-    {
-      "t": "Assigned <b>Nakuko</b> to <b>The Sutra of Pale Leaves</b>",
-      "at": 1796312577766
     }
   ]
 }
