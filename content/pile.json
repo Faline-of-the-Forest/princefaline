@@ -2307,10 +2307,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "g5zdhwyc6jyx",
+      "added": 1796275714713,
+      "title": "They Came From Beyond the Grave!",
+      "type": "Core Rulebook",
+      "system": "They Came From...",
+      "engine": "StoryPath",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/371808/they-came-from-beyond-the-grave",
+      "desc": "They Came from Beyond the Grave! is a dramatic, hammy, and horrifying tabletop roleplaying game encompassing the shock, terror, eroticism, and humor of 1970s horror. This game allows you to play with all the magnificent content from the movies of Hammer, Amicus, and Roger Corman, and promises the fun and thrills of the horror movie genre!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4261/371808.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>They Came From Beyond the Grave!</b>",
+      "at": 1796275714713
+    },
     {
       "t": "Added <b>Viral</b>",
       "at": 1796275676718
@@ -2626,10 +2645,6 @@
     {
       "t": "Edited <b>Cloud Empress: Rulebook</b>",
       "at": 1796272187462
-    },
-    {
-      "t": "Edited <b>Cloud Empress: Rulebook</b>",
-      "at": 1796272175282
     }
   ]
 }
