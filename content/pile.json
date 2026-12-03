@@ -1586,10 +1586,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "pitjmfhrmb3j",
+      "added": 1796273090479,
+      "title": "Echo of Steel",
+      "type": "Core Rulebook",
+      "system": "Torque Borg",
+      "engine": "Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/578695/torque-borg-echo-of-steel",
+      "desc": "Echo of Steel is an 18 page standalone adventure for Torque Borg. Players will adventure deep into a mysterious old world relay station, and uncover the mystery within, fighting through their warped senses and enemies.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/35077/578695.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Echo of Steel</b>",
+      "at": 1796273090479
+    },
     {
       "t": "Added <b>Corpse Road to the Cranklands</b>",
       "at": 1796273065091
@@ -1905,10 +1924,6 @@
     {
       "t": "Edited <b>Deadlands: The Weird West - Core Rules</b>",
       "at": 1796249617991
-    },
-    {
-      "t": "Added <b>Deadlands: The Weird West - Core Rules</b>",
-      "at": 1796249590130
     }
   ]
 }
