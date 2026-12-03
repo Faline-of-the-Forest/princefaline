@@ -3224,9 +3224,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "m6ylrkpqftpm",
+      "added": 1796313098794,
+      "name": "Fight!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q65u2rq6c5el",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Fight!</b> (One-Shot)",
+      "at": 1796313098794
+    },
     {
       "t": "Planned <b>Electric Bastionland</b> (Medium)",
       "at": 1796313074606
@@ -3542,10 +3560,6 @@
     {
       "t": "Added <b>Action Flicks</b>",
       "at": 1796275184912
-    },
-    {
-      "t": "Added <b>Candela Obscura Corebook</b>",
-      "at": 1796275156517
     }
   ]
 }
