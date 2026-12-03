@@ -2652,10 +2652,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "k784bwcqq0u1",
+      "added": 1796276623033,
+      "title": "Hollow Earth Expedition RPG",
+      "type": "Core Rulebook",
+      "system": "Hollow Earth Expedition RPG",
+      "engine": "Ubiquity",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/23437/hollow-earth-expedition-rpg",
+      "desc": "Set in the tense and tumultuous 1930s, the action-filled Hollow Earth Expedition is inspired by the literary works of genre giants Edgar Rice Burroughs, Jules Verne, and Sir Arthur Conan Doyle. The subterranean action is powered by Ubiquity, an innovative roleplaying system that emphasizes storytelling and cinematic action.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/772/23437.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Hollow Earth Expedition RPG</b>",
+      "at": 1796276623033
+    },
     {
       "t": "Added <b>Teenagers from Outerspace</b>",
       "at": 1796276583275
@@ -2971,10 +2990,6 @@
     {
       "t": "Added <b>At The Gates Core Rulebook</b>",
       "at": 1796272754350
-    },
-    {
-      "t": "Added <b>Now Playing Dungeon Tour</b>",
-      "at": 1796272700560
     }
   ]
 }
