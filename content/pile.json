@@ -1244,10 +1244,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "cciq1vei9gma",
+      "added": 1796270811490,
+      "title": "PSYCHOMORTIS",
+      "type": "Core Rulebook",
+      "system": "PSYCHOMORTIS",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/591494/psychomortis",
+      "desc": "Is a gothpunk psychological horror tabletop RPG about dungeon crawling and tactical resource management.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/36534/591494.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>PSYCHOMORTIS</b>",
+      "at": 1796270811490
+    },
     {
       "t": "Added <b>Cryo Drakus</b>",
       "at": 1796270762793
