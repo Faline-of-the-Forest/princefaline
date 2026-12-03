@@ -1781,10 +1781,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "vt31jy0831zw",
+      "added": 1796273871836,
+      "title": "Vermis",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/564541/vermis-a-modern-call-of-cthulhu-scenario",
+      "desc": "VERMIS is the sequel to VIRAL.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/564541.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Vermis</b>",
+      "at": 1796273871837
+    },
     {
       "t": "Added <b>A Familiar Tower</b>",
       "at": 1796273800347
@@ -2100,10 +2119,6 @@
     {
       "t": "Added <b>Houses of the Blooded</b>",
       "at": 1796250190539
-    },
-    {
-      "t": "Added <b>Coronets But Never Crowns</b>",
-      "at": 1796250157027
     }
   ]
 }
