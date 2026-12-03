@@ -1811,10 +1811,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "ioqelnjr4sk8",
+      "added": 1796273952920,
+      "title": "Hood, the Legend of Sherwood",
+      "type": "Setting",
+      "system": "Old-School Essentials",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/559257/hood-the-legend-of-sherwood",
+      "desc": "A fantasy retelling of the British legendary!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/26835/559257.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Hood, the Legend of Sherwood</b>",
+      "at": 1796273952920
+    },
     {
       "t": "Added <b>Campfire Tales</b>",
       "at": 1796273901124
@@ -2130,10 +2149,6 @@
     {
       "t": "Added <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
       "at": 1796270703577
-    },
-    {
-      "t": "Added <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b>",
-      "at": 1796250220694
     }
   ]
 }
