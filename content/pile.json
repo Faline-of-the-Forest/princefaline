@@ -2950,11 +2950,19 @@
         {
           "id": "ez9bzbv7tehd",
           "role": "core"
+        },
+        {
+          "id": "1rukldfgxgfn",
+          "role": "supp"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Nephews in Peril</b> to <b>Brindlewood Bay</b>",
+      "at": 1796312260140
+    },
     {
       "t": "Added <b>Nephews in Peril</b>",
       "at": 1796312241779
@@ -3270,10 +3278,6 @@
     {
       "t": "Added <b>Planet of the Apes RPG Core Rulebook</b>",
       "at": 1796274075703
-    },
-    {
-      "t": "Added <b>Action Flicks Vol. 3</b>",
-      "at": 1796273996360
     }
   ]
 }
