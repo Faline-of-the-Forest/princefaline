@@ -3312,9 +3312,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "gwtnidzcqqs8",
+      "added": 1796313608216,
+      "name": "Household",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fpltmeykage3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Household</b> (Long)",
+      "at": 1796313608216
+    },
     {
       "t": "Planned <b>Green Oaks</b> (One-Shot)",
       "at": 1796313577602
@@ -3630,10 +3648,6 @@
     {
       "t": "Added <b>The Between: The Nutcracker</b>",
       "at": 1796275442814
-    },
-    {
-      "t": "Added <b>Cowboy Bebop Roleplaying Game - Corebook</b>",
-      "at": 1796275413757
     }
   ]
 }
