@@ -470,7 +470,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/163293/symbaroum-core-rulebook"
       },
-      "read": false
+      "read": false,
+      "engine": ""
     },
     {
       "id": "6ufqppq5jf0r",
@@ -1422,6 +1423,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>Symbaroum - Core Rulebook</b>",
+      "at": 1796272448132
+    },
+    {
       "t": "Edited <b>They Came From Beneath the Sea!</b>",
       "at": 1796272419347
     },
@@ -1736,10 +1741,6 @@
     {
       "t": "Added <b>Night&#39;s Black Agents</b>",
       "at": 1796248607066
-    },
-    {
-      "t": "Added <b>Outgunned</b>",
-      "at": 1796248531775
     }
   ]
 }
