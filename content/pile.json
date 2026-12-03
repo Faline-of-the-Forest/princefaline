@@ -2817,10 +2817,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "blex6jpp0pl3",
+      "added": 1796277121671,
+      "title": "Strange Adventures: Volume One",
+      "type": "Core Rulebook",
+      "system": "Kids on Bikes",
+      "engine": "",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/266582/strange-adventures-volume-one",
+      "desc": "Strange Adventures: Volume One is a non-core book of adventure hooks and story guidelines to help you find new adventures in the RPG Kids on Bikes.  Featuring 20 unique towns under the writing expertise of both new and seasoned story writers - such as Ross Watson, Scott Woodard, Elisa Teague, Matt Colville, Sen-Foon Lim, and Amanda Harmon Kunz.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/3439/266582.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": true
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Strange Adventures: Volume One</b>",
+      "at": 1796277121671
+    },
     {
       "t": "Added <b>Land of OG</b>",
       "at": 1796276974348
@@ -3136,10 +3155,6 @@
     {
       "t": "Added <b>France Occulte</b>",
       "at": 1796273372501
-    },
-    {
-      "t": "Added <b>Discworld: Adventures in Ankh-Morpork - Digest Edition Core Rulebook</b>",
-      "at": 1796273319327
     }
   ]
 }
