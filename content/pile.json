@@ -2397,10 +2397,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "q65u2rq6c5el",
+      "added": 1796275975773,
+      "title": "Fight! 2nd Edition",
+      "type": "Core Rulebook",
+      "system": "Fight!",
+      "engine": "",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/307634/fight-2nd-edition",
+      "desc": "The greatest role-playing game for telling the stories of fighting game characters returns with an updated edition. Featuring expanded and clarified rules for character generation, Special Move construction, and running combat, Fight! 2nd Edition gives you the tools to generate unique Fighters and run adventures featuring exciting tactical combat designed to play and feel like the techniques used in actual fighting games.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2803/307634.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Fight! 2nd Edition</b>",
+      "at": 1796275975773
+    },
     {
       "t": "Added <b>Electric Bastionland</b>",
       "at": 1796275935740
@@ -2716,10 +2735,6 @@
     {
       "t": "Edited <b>Mazes Fantasy Roleplaying</b>",
       "at": 1796272229162
-    },
-    {
-      "t": "Edited <b>Sentai &amp; Sensibility</b>",
-      "at": 1796272217259
     }
   ]
 }
