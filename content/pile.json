@@ -3023,6 +3023,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "092rzm7n3jqe",
+      "added": 1796315885222,
+      "title": "World's Collide: Battle for the Multiverse",
+      "type": "Core Rulebook",
+      "system": "Essence20",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/495963/essence-20-roleplaying-system-world-s-collide-battle-for-the-multiverse-adventure-power-rangers-g-i-joe-transformers",
+      "desc": "As Power Rangers, G.I. JOEs, and Autobots rapidly teleport to a planetoid at the crossing point of multiple dimensions, confusion sets in. The heroes turn to their bravest for support, their brightest for answers, and their leaders for guidance.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/495963.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3997,6 +4012,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>World&#39;s Collide: Battle for the Multiverse</b>",
+      "at": 1796315885222
+    },
+    {
       "t": "Added <b>Essence20 Field Guide to Action and Adventure</b>",
       "at": 1796315845504
     },
@@ -4311,10 +4330,6 @@
     {
       "t": "Passed on <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b> — Uninteresting system",
       "at": 1796311870986
-    },
-    {
-      "t": "Planned <b>Apocalypse World</b> (Medium)",
-      "at": 1796311806921
     }
   ]
 }
