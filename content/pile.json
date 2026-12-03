@@ -3344,9 +3344,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "xw1y02qwseoi",
+      "added": 1796313685842,
+      "name": "Kobolds Ate My Baby!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qngj9wwa9qw0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Kobolds Ate My Baby!</b> (One-Shot)",
+      "at": 1796313685842
+    },
     {
       "t": "Planned <b>Houses of the Blooded</b> (Long)",
       "at": 1796313647651
@@ -3662,10 +3680,6 @@
     {
       "t": "Added <b>The Between: Ghosts of El Paso</b>",
       "at": 1796275554887
-    },
-    {
-      "t": "Added <b>CY_BORG Core Rules</b>",
-      "at": 1796275467925
     }
   ]
 }
