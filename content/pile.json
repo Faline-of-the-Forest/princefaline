@@ -2667,10 +2667,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "05yadgjpqra4",
+      "added": 1796276657308,
+      "title": "The Zorcerer of Zo",
+      "type": "Core Rulebook",
+      "system": "The Zorcerer of Zo",
+      "engine": "PDQ",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/23431/the-zorcerer-of-zo",
+      "desc": "Fairy tales and folktales have served as fertile ground for many stories, novels, cartoons, movies, and games. They speak to common - possibly timeless - human emotional concerns. Despite being retold again and again until they are cliche and their images instantly familiar, something about fairytales always remains fresh and new, speaking expressively to even long-familiar readers or hearers. Fairytales unite the ordinary and the extraordinary in stories full of magic, wonder, and moral lessons.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/542/23431.jpg",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Zorcerer of Zo</b>",
+      "at": 1796276657308
+    },
     {
       "t": "Added <b>Hollow Earth Expedition RPG</b>",
       "at": 1796276623033
@@ -2986,10 +3005,6 @@
     {
       "t": "Added <b>Return of the Living Dead Cinematic Sourcebook</b>",
       "at": 1796272835412
-    },
-    {
-      "t": "Added <b>At The Gates Core Rulebook</b>",
-      "at": 1796272754350
     }
   ]
 }
