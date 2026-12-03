@@ -1886,10 +1886,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "qsxafv96ccr1",
+      "added": 1796274305677,
+      "title": "The Calling",
+      "type": "Setting",
+      "system": "Mothership",
+      "engine": "Panic Engine",
+      "edition": "1e",
+      "link": "https://www.drivethrurpg.com/en/product/541721/the-calling-a-mothership-1e-horror-module",
+      "desc": "A 3-5 hour psychological horror oneshot for Mothership RPG where the real monster is your crew.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/32490/541721.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Calling</b>",
+      "at": 1796274305677
+    },
     {
       "t": "Added <b>Alien RPG Evolved Edition Core Rulebook</b>",
       "at": 1796274165853
@@ -2205,10 +2224,6 @@
     {
       "t": "Added <b>Amentalio</b>",
       "at": 1796270986674
-    },
-    {
-      "t": "Added <b>Last Arc: Tactics Analogue</b>",
-      "at": 1796270914052
     }
   ]
 }
