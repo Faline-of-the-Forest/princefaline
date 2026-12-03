@@ -3014,9 +3014,39 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "agqhf8i13da7",
+      "added": 1796312517631,
+      "name": "The Sutra of Pale Leaves",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "q7h0y1xoyzff",
+          "role": "supp"
+        },
+        {
+          "id": "iuxcmoghmg27",
+          "role": "supp"
+        },
+        {
+          "id": "swaiqg4aeofx",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Sutra of Pale Leaves</b> (Short)",
+      "at": 1796312517631
+    },
     {
       "t": "Planned <b>Viral</b> (Long)",
       "at": 1796312482358
@@ -3332,10 +3362,6 @@
     {
       "t": "Added <b>Plan 9 from Outer Space the Game</b>",
       "at": 1796274354126
-    },
-    {
-      "t": "Added <b>The Calling</b>",
-      "at": 1796274305677
     }
   ]
 }
