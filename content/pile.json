@@ -2202,10 +2202,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "it3nm10p03r0",
+      "added": 1796275413756,
+      "title": "Cowboy Bebop Roleplaying Game - Corebook",
+      "type": "Core Rulebook",
+      "system": "Cowboy Bebop Roleplaying Game",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/442325/cowboy-bebop-roleplaying-game-corebook",
+      "desc": "Discover the captivating world of Cowboy Bebop(カウボーイビバップ Kaubōi Bibappu), a critically acclaimed Japanese animated television series crafted by the visionary Shinichiro Watanabe. Set in the year 2071, this enthralling narrative orbits around a gang of bounty hunters in space, delving deep into unresolved issues from the past, and exploring concepts such as existentialism, boredom, and loneliness.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/12301/442325.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Cowboy Bebop Roleplaying Game - Corebook</b>",
+      "at": 1796275413757
+    },
     {
       "t": "Added <b>Signal to Noise</b>",
       "at": 1796275361499
@@ -2521,10 +2540,6 @@
     {
       "t": "Edited <b>Masks: A New Generation</b>",
       "at": 1796272001096
-    },
-    {
-      "t": "Edited <b>Legacy: Rhapsody of Blood</b>",
-      "at": 1796271992411
     }
   ]
 }
