@@ -2322,10 +2322,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6q0nwkul7gr4",
+      "added": 1796275757200,
+      "title": "Twilight: 2000 4th Edition Core Set",
+      "type": "Core Rulebook",
+      "system": "Twilight: 2000",
+      "engine": "",
+      "edition": "4e",
+      "link": "https://www.drivethrurpg.com/en/product/358090/twilight-2000-4th-edition-core-set",
+      "desc": "A classic roleplaying game returns. This new retro-apocalyptic edition of Twilight: 2000 goes back to the roots of the franchise with open-world roleplaying in the devastation of World War III. Just like the original 1984 edition, this new game is set in a year 2000 devastated by war – now in an alternate timeline where the Soviet Union never collapsed.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/358090.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Twilight: 2000 4th Edition Core Set</b>",
+      "at": 1796275757200
+    },
     {
       "t": "Added <b>They Came From Beyond the Grave!</b>",
       "at": 1796275714713
@@ -2641,10 +2660,6 @@
     {
       "t": "Edited <b>COLDSTORAGE</b>",
       "at": 1796272194580
-    },
-    {
-      "t": "Edited <b>Cloud Empress: Rulebook</b>",
-      "at": 1796272187462
     }
   ]
 }
