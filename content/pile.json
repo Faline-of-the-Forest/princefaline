@@ -2682,10 +2682,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "tbdtygtfrlea",
+      "added": 1796276696338,
+      "title": "Ninja Burger: The RPG 2nd Edition",
+      "type": "Core Rulebook",
+      "system": "Ninja Burger: The RPG",
+      "engine": "PDQ",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/11881/ninja-burger-the-rpg-2nd-edition",
+      "desc": "Ninja Burger, the world's only fast-food chain run by ninja, is looking for new recruits. Do you have what it takes to work for them? Pirates need not apply! The second edition of the award-winning Ninja Burger RPG has been completely revamped and rewritten, with an all-new game engine and all new ninja content.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/333/11881.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Ninja Burger: The RPG 2nd Edition</b>",
+      "at": 1796276696338
+    },
     {
       "t": "Added <b>The Zorcerer of Zo</b>",
       "at": 1796276657308
@@ -3001,10 +3020,6 @@
     {
       "t": "Added <b>The Age of Goblins Roleplaying Game</b>",
       "at": 1796272877883
-    },
-    {
-      "t": "Added <b>Return of the Living Dead Cinematic Sourcebook</b>",
-      "at": 1796272835412
     }
   ]
 }
