@@ -1234,7 +1234,11 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/528120/askew-1990s-slacker-supernatural-roleplaying-game"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Uninteresting system",
+        "at": 1796311870986
+      }
     },
     {
       "id": "au5763e075cp",
@@ -2904,6 +2908,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b> — Uninteresting system",
+      "at": 1796311870986
+    },
+    {
       "t": "Planned <b>Apocalypse World</b> (Medium)",
       "at": 1796311806921
     },
@@ -3218,10 +3226,6 @@
     {
       "t": "Added <b>A Familiar Tower</b>",
       "at": 1796273800347
-    },
-    {
-      "t": "Added <b>Voidheart Symphony Revised Edition</b>",
-      "at": 1796273744809
     }
   ]
 }
