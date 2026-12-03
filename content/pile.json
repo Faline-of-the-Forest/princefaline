@@ -2082,10 +2082,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "m5ln635rpzvx",
+      "added": 1796274942189,
+      "title": "Action Flicks Vol. 2",
+      "type": "Supplement",
+      "system": "Outgunned",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/503882/outgunned-action-flicks-vol-2",
+      "desc": "Action Flicks Vol. 2 is a video store of mini-expansions for outgunned, the cinematic role-playing game. It’s a collection of ideas, mechanics, tips, and tools to get straight into the action in ever-changing and surprising contexts.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18374/503882.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Action Flicks Vol. 2</b>",
+      "at": 1796274942189
+    },
     {
       "t": "Added <b>Mystery Flesh Pit National Park: The RPG</b>",
       "at": 1796274916230
@@ -2401,10 +2420,6 @@
     {
       "t": "Edited <b>4D Mixtape</b>",
       "at": 1796271872148
-    },
-    {
-      "t": "Edited <b>Cypher System Rulebook</b>",
-      "at": 1796271860695
     }
   ]
 }
