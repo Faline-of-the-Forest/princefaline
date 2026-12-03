@@ -3443,6 +3443,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "v263gv63n7ze",
+      "added": 1796341997354,
+      "title": "Oni",
+      "type": "Core Rulebook",
+      "system": "Mothership",
+      "engine": "Panic Engine",
+      "edition": "1e",
+      "link": "https://gm-lazarus.itch.io/oni",
+      "desc": "Oni is a social stealth delve into a mob boss’s derelict ship, inspired by Japanese Oni folklore and mythology. The players will have to act the part of honoured guests from 200 years ago to avoid the attention of ONI, the ship’s hallucinating AI, and the 20 brothers. Can the players escape the notice of ONI long enough to steal the 15 million credits and save the princess? play to find out!",
+      "img": "https://img.itch.zone/aW1hZ2UvMzk5NTI1MC8yNDQ0MTMxNy5wbmc=/347x500/MnjGCM.png",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4529,6 +4544,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Oni</b>",
+      "at": 1796341997354
+    },
+    {
       "t": "Added <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b>",
       "at": 1796341946579
     },
@@ -4843,10 +4862,6 @@
     {
       "t": "Planned <b>Spire: The City Must Fall</b> (Long)",
       "at": 1796314711751
-    },
-    {
-      "t": "Planned <b>Slugblaster</b> (Medium)",
-      "at": 1796314690001
     }
   ]
 }
