@@ -2900,6 +2900,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "gfp0z2ey4hgn",
+      "added": 1796312569703,
+      "title": "Nakuko",
+      "type": "Setting",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/296976/nakuko-a-1990-s-scenario-for-call-of-cthulhu-set-in-japan",
+      "desc": "It’s a sit down meal between a girl, her parents and two teenage friends. Eating in the Japanese style, they sit on bended knees around a low dinner table. The daughter Eiko shuffles uncomfortably, her bare legs itchy against the Tatami mats. Moments later, Eiko will be dead, killed by a malevalent entity intent on revenge.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2834/296976.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3043,6 +3058,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Added <b>Nakuko</b>",
+      "at": 1796312569703
+    },
     {
       "t": "Planned <b>The Sutra of Pale Leaves</b> (Short)",
       "at": 1796312517631
@@ -3358,10 +3377,6 @@
     {
       "t": "Added <b>Specters</b>",
       "at": 1796274377931
-    },
-    {
-      "t": "Added <b>Plan 9 from Outer Space the Game</b>",
-      "at": 1796274354126
     }
   ]
 }
