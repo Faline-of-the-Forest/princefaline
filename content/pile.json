@@ -1328,10 +1328,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "2dp87loqg7g6",
+      "added": 1796271126198,
+      "title": "Ronin",
+      "type": "Core Rulebook",
+      "system": "Mörk Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/508596/ronin",
+      "desc": "Welcome to RŌNIN, a rules-lite tabletop RPG set in a mythical, samurai-inspired world. Based on the MÖRK BORG system, RŌNIN is a game of honour, combat, and adventure.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29341/508596.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Ronin</b>",
+      "at": 1796271126198
+    },
     {
       "t": "Added <b>Ronin: Densetsu</b>",
       "at": 1796271087287
@@ -1647,10 +1665,6 @@
     {
       "t": "Added <b>Strange Adventures: Volume Two</b>",
       "at": 1796245871124
-    },
-    {
-      "t": "Added <b>The Longest Night</b>",
-      "at": 1796245788121
     }
   ]
 }
