@@ -1300,10 +1300,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "yeb818mqebvu",
+      "added": 1796271038635,
+      "title": "Witching Hour",
+      "type": "Core Rulebook",
+      "system": "Witching Hour",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/589123/witching-hour-a-halloween-horror-roleplaying-game",
+      "desc": "Witching Hour is a complete, rules-light horror roleplaying game inspired by classic Halloween folklore, vintage horror comics, and the terrible decisions teenagers make in scary movies.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27013/589123.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Witching Hour</b>",
+      "at": 1796271038635
+    },
     {
       "t": "Added <b>Flesh</b>",
       "at": 1796271012894
@@ -1619,10 +1637,6 @@
     {
       "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
       "at": 1796245579405
-    },
-    {
-      "t": "Edited <b>QuarterShots: Woodlands &amp; Waterfalls</b>",
-      "at": 1796245566325
     }
   ]
 }
