@@ -2277,10 +2277,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "tn47k9fj4y74",
+      "added": 1796275639840,
+      "title": "First Responders",
+      "type": "Supplement",
+      "system": "Cypher System",
+      "engine": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/392831/first-responders",
+      "desc": "Floods. Pandemics. Earthquakes and other crises that put lives and communities at risk. These are monsters of a different sort—and they call for a different kind of hero. First Responders puts a new spin on adventure gaming, introducing systems for mega-challenges that let you take on disasters of all sorts.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/4952/392831.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>First Responders</b>",
+      "at": 1796275639840
+    },
     {
       "t": "Added <b>Broken Tales</b>",
       "at": 1796275585802
@@ -2596,10 +2615,6 @@
     {
       "t": "Edited <b>Ronin: The Book of Yo</b>",
       "at": 1796272082860
-    },
-    {
-      "t": "Edited <b>Ronin</b>",
-      "at": 1796272075766
     }
   ]
 }
