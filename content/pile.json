@@ -1202,10 +1202,28 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/528120/askew-1990s-slacker-supernatural-roleplaying-game"
       },
       "read": false
+    },
+    {
+      "id": "au5763e075cp",
+      "added": 1796270703577,
+      "title": "Armatures: Tactical Mech Combat & Pilot Intrigue",
+      "type": "Core Rulebook",
+      "system": "Armatures: Tactical Mech Combat & Pilot Intrigue",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/600348/armatures-tactical-mech-combat-pilot-intrigue",
+      "desc": "Armatures is a tabletop roleplaying game about pilots, customizable war machines, and the people they fight for. Take dangerous jobs, secure salvage, and build a sci-fi world together. Outside the cockpit, negotiate, investigate, infiltrate, and face the past your pilot carries into every mission.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/36546/600348.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Armatures: Tactical Mech Combat &amp; Pilot Intrigue</b>",
+      "at": 1796270703577
+    },
     {
       "t": "Added <b>Askew - 1990s Slacker &amp; Supernatural Roleplaying Game</b>",
       "at": 1796250220694
