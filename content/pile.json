@@ -2067,10 +2067,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "1nj3odx0pfuu",
+      "added": 1796274916230,
+      "title": "Mystery Flesh Pit National Park: The RPG",
+      "type": "Core Rulebook",
+      "system": "Mystery Flesh Pit National Park: The RPG",
+      "engine": "Cypher System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/498633/mystery-flesh-pit-national-park-the-rpg",
+      "desc": "Cosmic Horror Meets Bureaucratic Satire",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/27634/498633.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Mystery Flesh Pit National Park: The RPG</b>",
+      "at": 1796274916230
+    },
     {
       "t": "Added <b>Green Oaks</b>",
       "at": 1796274876488
@@ -2386,10 +2405,6 @@
     {
       "t": "Edited <b>Cypher System Rulebook</b>",
       "at": 1796271860695
-    },
-    {
-      "t": "Edited <b>Avatar Legends: The Roleplaying Game</b>",
-      "at": 1796271848230
     }
   ]
 }
