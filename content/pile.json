@@ -1007,7 +1007,7 @@
       "title": "Cyberpunk RED",
       "type": "Core Rulebook",
       "system": "Cyberpunk",
-      "edition": "4th",
+      "edition": "4e",
       "link": "https://www.drivethrurpg.com/en/product/333585/cyberpunk-red",
       "desc": "Cyberpunk RED is the latest edition of the classic tabletop roleplaying game of the Dark Future and encompasses everything you need to explore the post-War world of the Time of the Red, including:",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/13/333585.webp",
@@ -1017,7 +1017,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/333585/cyberpunk-red"
       },
-      "read": false
+      "read": false,
+      "engine": ""
     },
     {
       "id": "tovfb64hqoup",
@@ -3180,6 +3181,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Cyberpunk RED</b>",
+      "at": 1796312964392
+    },
+    {
       "t": "Planned <b>CY_BORG</b> (One-Shot)",
       "at": 1796312928790
     },
@@ -3494,10 +3499,6 @@
     {
       "t": "Added <b>Mystery Flesh Pit National Park: The RPG</b>",
       "at": 1796274916230
-    },
-    {
-      "t": "Added <b>Green Oaks</b>",
-      "at": 1796274876488
     }
   ]
 }
