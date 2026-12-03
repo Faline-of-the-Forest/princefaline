@@ -1342,10 +1342,28 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mlz3vsy8h0s0",
+      "added": 1796271164208,
+      "title": "Ronin: The Book of Yo",
+      "type": "Bestiary",
+      "system": "Mörk Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/584205/ronin-the-book-of-yo",
+      "desc": "This is no mere bestiary. It is an expansion to Rōnin, a record of 100 yōkai, their stories, abilities, and the lingering curses they leave behind.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/29341/584205.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Ronin: The Book of Yo</b>",
+      "at": 1796271164208
+    },
     {
       "t": "Added <b>Ronin</b>",
       "at": 1796271126198
@@ -1661,10 +1679,6 @@
     {
       "t": "Edited <b>The Longest Night</b>",
       "at": 1796245905061
-    },
-    {
-      "t": "Added <b>Strange Adventures: Volume Two</b>",
-      "at": 1796245871124
     }
   ]
 }
