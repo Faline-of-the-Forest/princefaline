@@ -3634,9 +3634,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "5q03ktbx9hbc",
+      "added": 1796314482408,
+      "name": "PSYCHOMORTIS",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cciq1vei9gma",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>PSYCHOMORTIS</b> (One-Shot)",
+      "at": 1796314482408
+    },
     {
       "t": "Planned <b>Plan 9 from Outer Space</b> (One-Shot)",
       "at": 1796314470543
@@ -3952,10 +3970,6 @@
     {
       "t": "Added <b>Bob, Lord of Evil</b>",
       "at": 1796276405877
-    },
-    {
-      "t": "Added <b>Murphy&#39;s World</b>",
-      "at": 1796276373717
     }
   ]
 }
