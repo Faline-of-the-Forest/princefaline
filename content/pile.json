@@ -3073,9 +3073,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4385lj1z72zj",
+      "added": 1796312690911,
+      "name": "Avatar Legends",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "49bfap3vunpb",
+          "role": "core"
+        },
+        {
+          "id": "f6wi3nbvu5jn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Avatar Legends</b> (Medium)",
+      "at": 1796312690911
+    },
     {
       "t": "Planned <b>Castle Falkenstein</b> (Medium)",
       "at": 1796312626433
@@ -3391,10 +3413,6 @@
     {
       "t": "Edited <b>Scion Second Edition Book One: Origin</b>",
       "at": 1796274475709
-    },
-    {
-      "t": "Added <b>Rock Gods &amp; Road Trips</b>",
-      "at": 1796274458917
     }
   ]
 }
