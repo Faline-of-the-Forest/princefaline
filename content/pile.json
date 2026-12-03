@@ -2187,10 +2187,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "q7h0y1xoyzff",
+      "added": 1796275361499,
+      "title": "Signal to Noise",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/442567/signal-to-noise-a-1980s-analog-horror-scenario",
+      "desc": "Signal to Noise is a Call of Cthulhu 7th edition scenario for 1-5 investigators and a Keeper intended to be run as a 4-hour one-shot or two 3-4 hour sessions.  Inspired by analog horror, creepypastas and liminal spaces, this scenario brings a modern, multimedia twist to the classic horror roleplaying game.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/442567.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Signal to Noise</b>",
+      "at": 1796275361499
+    },
     {
       "t": "Added <b>UVG 2E: Ultraviolet Grasslands and the Black City</b>",
       "at": 1796275336321
@@ -2506,10 +2525,6 @@
     {
       "t": "Edited <b>Legacy: Rhapsody of Blood</b>",
       "at": 1796271992411
-    },
-    {
-      "t": "Edited <b>The Ocean Game</b>",
-      "at": 1796271976811
     }
   ]
 }
