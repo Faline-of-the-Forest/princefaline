@@ -2607,10 +2607,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "i5vpnj9zo60t",
+      "added": 1796276536445,
+      "title": "Noumenon",
+      "type": "Core Rulebook",
+      "system": "Noumenon",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/61391/noumenon",
+      "desc": "Noumenon is a role-playing game of mystery and abstraction. Players assume the roles of the Sarcophagi, strange insect-like creatures trapped within the Silhouette Rouge. During their adventures, players will encounter bizarre entities and explore strange locations. The Silhouette Rouge, Noumenon’s setting, is detailed enough to spark the imagination yet open enough to allow customization. In Noumenon, player cooperation is key. Noumenon uses a domino-based task resolution system that enables players to build upon each other’s successes.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2681/61391.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Noumenon</b>",
+      "at": 1796276536445
+    },
     {
       "t": "Added <b>Annalise Final Edition</b>",
       "at": 1796276515017
@@ -2926,10 +2945,6 @@
     {
       "t": "Added <b>Death City</b>",
       "at": 1796272622612
-    },
-    {
-      "t": "Added <b>Fear Itself Shattered Veil Edition</b>",
-      "at": 1796272546434
     }
   ]
 }
