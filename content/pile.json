@@ -2772,10 +2772,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "lz0e3i05vh0r",
+      "added": 1796276877291,
+      "title": "InSpectres",
+      "type": "Core Rulebook",
+      "system": "InSpectres",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/17891/inspectres",
+      "desc": "InSpectres is the critically-acclaimed game of ironic horror, tragic comedy and mind-blowing property damage. Battle the forces of darkness and try to keep your business afloat in a world of ghosts, demons, vampires and IRS agents.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/548/17891.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>InSpectres</b>",
+      "at": 1796276877291
+    },
     {
       "t": "Added <b>Dead Inside</b>",
       "at": 1796276857799
@@ -3091,10 +3110,6 @@
     {
       "t": "Added <b>The Horror</b>",
       "at": 1796273134587
-    },
-    {
-      "t": "Added <b>Echo of Steel</b>",
-      "at": 1796273090479
     }
   ]
 }
