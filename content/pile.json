@@ -2232,10 +2232,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "mqwlswg019jp",
+      "added": 1796275467925,
+      "title": "CY_BORG Core Rules",
+      "type": "Core Rulebook",
+      "system": "CY_BORG",
+      "engine": "Borg",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/393473/cy-borg-core-rules",
+      "desc": "A Nano-infested doomsday RPG about cybernetic misfits and punks raging against a relentless corporate hell.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/393473.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>CY_BORG Core Rules</b>",
+      "at": 1796275467925
+    },
     {
       "t": "Added <b>The Between: The Nutcracker</b>",
       "at": 1796275442814
@@ -2551,10 +2570,6 @@
     {
       "t": "Edited <b>Punk Is Dead</b>",
       "at": 1796272054623
-    },
-    {
-      "t": "Edited <b>Dishonored: The Roleplaying Game Core Rulebook</b>",
-      "at": 1796272011970
     }
   ]
 }
