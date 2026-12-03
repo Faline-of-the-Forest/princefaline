@@ -2022,10 +2022,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "iuxcmoghmg27",
+      "added": 1796274776527,
+      "title": "The Sutra of Pale Leaves - Twin Suns Rising",
+      "type": "Setting",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/522152/call-of-cthulhu-the-sutra-of-pale-leaves-twin-suns-rising",
+      "desc": "This Call of Cthulhu supplement takes you to the Japan of the 1980s. It is a time when the generations are at odds, yakuza gangs are thriving, and the traditional world is at war with modernity. Ancient creeds, gods, and spirits vie to keep their toe-hold in this new world of capitalist opportunity—and overworked and overwhelmed humans turn in desperation to spiritual organizations that promise release and new meaning.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/522152.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Sutra of Pale Leaves - Twin Suns Rising</b>",
+      "at": 1796274776527
+    },
     {
       "t": "Added <b>Dolmenwood Campaign Book</b>",
       "at": 1796274734310
@@ -2341,10 +2360,6 @@
     {
       "t": "Edited <b>Brindlewood Bay</b>",
       "at": 1796271788829
-    },
-    {
-      "t": "Edited <b>Basic Roleplaying: Universal Game Engine</b>",
-      "at": 1796271777152
     }
   ]
 }
