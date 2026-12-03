@@ -68,7 +68,8 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/380265/the-longest-night-a-jumpstart-for-world-of-darkness-ghost-hunters"
       },
-      "read": false
+      "read": false,
+      "engine": "StoryPath"
     },
     {
       "id": "06sj3kdoewic",
@@ -1425,6 +1426,10 @@
   "campaigns": [],
   "log": [
     {
+      "t": "Edited <b>The Longest Night</b>",
+      "at": 1796272510996
+    },
+    {
       "t": "Edited <b>Under Hollow Hills</b>",
       "at": 1796272476662
     },
@@ -1739,10 +1744,6 @@
     {
       "t": "Added <b>Mazes Fantasy Roleplaying</b>",
       "at": 1796248825586
-    },
-    {
-      "t": "Added <b>Memento Mori</b>",
-      "at": 1796248780668
     }
   ]
 }
