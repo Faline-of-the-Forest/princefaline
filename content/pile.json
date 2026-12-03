@@ -2727,10 +2727,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "gnkyr1p2ts5a",
+      "added": 1796276798398,
+      "title": "Armageddon the End Times",
+      "type": "Core Rulebook",
+      "system": "Armageddon the End Times",
+      "engine": "Unisystem",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/628/armageddon-the-end-times",
+      "desc": "For decades, warning signs have told of a coming Reckoning. Its exact nature was unknown. Some predicted a new dawn for humankind -- a golden age. Others issued dire warnings. In truth, it was worse . . . far worse.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/10/628.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Armageddon the End Times</b>",
+      "at": 1796276798398
+    },
     {
       "t": "Added <b>Buffy RPG Revised Corebook</b>",
       "at": 1796276762046
@@ -3046,10 +3065,6 @@
     {
       "t": "Added <b>Waste of Water</b>",
       "at": 1796273006629
-    },
-    {
-      "t": "Added <b>Fictosocial</b>",
-      "at": 1796272963114
     }
   ]
 }
