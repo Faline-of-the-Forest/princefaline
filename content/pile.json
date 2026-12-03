@@ -3148,9 +3148,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6nhr4272boib",
+      "added": 1796312905427,
+      "name": "Cloud Empress",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "4391vq7mqpj5",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Cloud Empress</b> (Medium)",
+      "at": 1796312905427
+    },
     {
       "t": "Planned <b>Armatures</b> (One-Shot)",
       "at": 1796312778662
@@ -3466,10 +3484,6 @@
     {
       "t": "Added <b>Land of Eem: Core Rulebook</b>",
       "at": 1796274818392
-    },
-    {
-      "t": "Added <b>The Sutra of Pale Leaves - Twin Suns Rising</b>",
-      "at": 1796274776527
     }
   ]
 }
