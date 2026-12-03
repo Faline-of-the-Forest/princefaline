@@ -3400,9 +3400,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "99ij1l63v8os",
+      "added": 1796313818044,
+      "name": "Land of Eem",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ggqpvvgyncd4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Land of Eem</b> (Long)",
+      "at": 1796313818044
+    },
     {
       "t": "Planned <b>Kamigakari: God Hunters</b> (One-Shot)",
       "at": 1796313789011
@@ -3718,10 +3736,6 @@
     {
       "t": "Added <b>They Came From Beyond the Grave!</b>",
       "at": 1796275714713
-    },
-    {
-      "t": "Added <b>Viral</b>",
-      "at": 1796275676718
     }
   ]
 }
