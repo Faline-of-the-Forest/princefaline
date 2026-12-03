@@ -2292,10 +2292,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "wr1kx4oz5qni",
+      "added": 1796275676718,
+      "title": "Viral",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/391974/viral-a-modern-call-of-cthulhu-scenario",
+      "desc": "Viral is a scenario set in the modern era, and is designed to be run in one, two, or more sessions, depending on the Keeper’s preference. The scenario includes the background history of the island, a timeline of events, information to create an immersive ghost-hunting experience, detailed location descriptions, five pre-generated characters, new spell, new Mythos tome, new Sanity rules, thirty-four pages of player handouts, five detailed full-color maps, and much, much more.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/391974.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Viral</b>",
+      "at": 1796275676718
+    },
     {
       "t": "Added <b>First Responders</b>",
       "at": 1796275639840
@@ -2611,10 +2630,6 @@
     {
       "t": "Edited <b>Cloud Empress: Rulebook</b>",
       "at": 1796272175282
-    },
-    {
-      "t": "Edited <b>Ronin: The Book of Yo</b>",
-      "at": 1796272082860
     }
   ]
 }
