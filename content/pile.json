@@ -1706,10 +1706,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "pb88gl2bxj44",
+      "added": 1796273614084,
+      "title": "Replicant Rebellion",
+      "type": "Supplement",
+      "system": "Blade Runner RPG",
+      "engine": "Year Zero Engine",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/516484/blade-runner-rpg-replicant-rebellion",
+      "desc": "Welcome to the REPLICANT REBELLION expansion for the official BLADE RUNNER roleplaying game. An evocative cat & mouse race of provocateurs and powderkegs lit to explode, expose, and oppose the establishment, one way or another.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/516484.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Replicant Rebellion</b>",
+      "at": 1796273614084
+    },
     {
       "t": "Added <b>Carry-On</b>",
       "at": 1796273560737
@@ -2025,10 +2044,6 @@
     {
       "t": "Added <b>Apocalypse World</b>",
       "at": 1796250006712
-    },
-    {
-      "t": "Added <b>Avatar Legends: The Roleplaying Game</b>",
-      "at": 1796249965439
     }
   ]
 }
