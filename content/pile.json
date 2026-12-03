@@ -3083,6 +3083,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "biklsq6w8jej",
+      "added": 1796316118075,
+      "title": "The Enigma of Combination",
+      "type": "Supplement",
+      "system": "Transformers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/479714/transformers-roleplaying-game-the-enigma-of-combination-sourcebook",
+      "desc": "The infamous Gestalt forms of Devastator, Menasor, Superion, and Defensor could sway the tide of any battle to which they’ve been deployed, and now it’s your chance to join those ranks!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/479714.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4057,6 +4072,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Enigma of Combination</b>",
+      "at": 1796316118075
+    },
+    {
       "t": "Added <b>The Decepticon Directive</b>",
       "at": 1796316047545
     },
@@ -4371,10 +4390,6 @@
     {
       "t": "Added <b>Nephews in Peril</b>",
       "at": 1796312241779
-    },
-    {
-      "t": "Planned <b>Brindlewood Bay</b> (Long)",
-      "at": 1796312197777
     }
   ]
 }
