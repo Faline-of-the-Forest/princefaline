@@ -3386,9 +3386,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "c2jkqkp0umab",
+      "added": 1796313789011,
+      "name": "Kamigakari: God Hunters",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "92escert8qyo",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Kamigakari: God Hunters</b> (One-Shot)",
+      "at": 1796313789011
+    },
     {
       "t": "Planned <b>Mekayana</b> (One-Shot)",
       "at": 1796313764119
@@ -3704,10 +3722,6 @@
     {
       "t": "Added <b>Viral</b>",
       "at": 1796275676718
-    },
-    {
-      "t": "Added <b>First Responders</b>",
-      "at": 1796275639840
     }
   ]
 }
