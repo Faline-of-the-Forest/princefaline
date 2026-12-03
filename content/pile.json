@@ -2993,6 +2993,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "iotwd7unmka5",
+      "added": 1796315092781,
+      "title": "Troika!",
+      "type": "Core Rulebook",
+      "system": "Troika!",
+      "engine": "",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/269791/troika-the-science-fantasy-rpg",
+      "desc": "Troika! is a complete yet wildly open role-playing game. Players can expect to fly through mystic space, get lost in infinite cities of the gods, and meet strange & wonderful people all the while using a robust and familiar game system.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/6992/269791.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -3921,6 +3936,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Troika!</b>",
+      "at": 1796315092781
+    },
+    {
       "t": "Planned <b>They Came From...</b> (One-Shot)",
       "at": 1796315003966
     },
@@ -4235,10 +4254,6 @@
     {
       "t": "Added <b>Heart of Darkness</b>",
       "at": 1796311632043
-    },
-    {
-      "t": "Planned <b>Chariot of the Gods</b> (Short)",
-      "at": 1796311558478
     }
   ]
 }
