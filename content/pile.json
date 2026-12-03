@@ -2127,10 +2127,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "0ehwdm3zul9h",
+      "added": 1796275156517,
+      "title": "Candela Obscura Corebook",
+      "type": "Core Rulebook",
+      "system": "Candela Obscura",
+      "engine": "Illuminated Worlds System",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/463574/candela-obscura-corebook",
+      "desc": "The Candela Obscura Core Rulebook is a fully detailed guide on playing and gamemastering the collaborative investigative horror tabletop roleplaying game.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/23533/463574.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Candela Obscura Corebook</b>",
+      "at": 1796275156517
+    },
     {
       "t": "Added <b>Salvage Union</b>",
       "at": 1796275089400
@@ -2446,10 +2465,6 @@
     {
       "t": "Edited <b>G.I. JOE Roleplaying Game Core Rulebook</b>",
       "at": 1796271920943
-    },
-    {
-      "t": "Edited <b>Power Rangers Roleplaying Game Core Rulebook</b>",
-      "at": 1796271909790
     }
   ]
 }
