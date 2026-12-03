@@ -1661,10 +1661,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "7681oq8ytvt8",
+      "added": 1796273443916,
+      "title": "ElfQuest Classic Boxed Set",
+      "type": "Core Rulebook",
+      "system": "ElfQuest",
+      "engine": "Basic Roleplaying",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/574476/elfquest-classic-boxed-set",
+      "desc": "Their story is chronicled in ElfQuest, the popular pictorial series. Now you can visit that world through the ElfQuest roleplaying game.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/574476.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>ElfQuest Classic Boxed Set</b>",
+      "at": 1796273443916
+    },
     {
       "t": "Added <b>France Occulte</b>",
       "at": 1796273372501
@@ -1980,10 +1999,6 @@
     {
       "t": "Added <b>Be Like a Cat</b>",
       "at": 1796249860126
-    },
-    {
-      "t": "Added <b>Call of Cthulhu - Keeper&#39;s Rulebook</b>",
-      "at": 1796249828440
     }
   ]
 }
