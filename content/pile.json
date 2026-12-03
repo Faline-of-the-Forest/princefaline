@@ -2842,7 +2842,7 @@
       "engine": "Year Zero Engine",
       "edition": "",
       "link": "https://www.drivethrurpg.com/en/product/389623/alien-rpg-heart-of-darkness",
-      "desc": "",
+      "desc": "Heart of Darkness is a complete Cinematic Scenario for the ALIEN roleplaying game, written by sci-fi novelist Andrew E.C. Gaska. It is a stand-alone adventure, but also serves as a conclusion to the Draconis Strain Saga begun in the cinematic scenario Chariot of the Gods and continued in Destroyer of Worlds. The scenario is designed for 3–5 players plus the Game Mother, and is a spiraling descent into soul-crushing madness. This boxed set contains:",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11437/389623.webp",
       "own": [],
       "ownLinks": {},
@@ -2881,6 +2881,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Edited <b>Heart of Darkness</b>",
+      "at": 1796311678633
+    },
     {
       "t": "Added <b>Destroyer of Worlds</b>",
       "at": 1796311666078
@@ -3196,10 +3200,6 @@
     {
       "t": "Added <b>Replicant Rebellion</b>",
       "at": 1796273614084
-    },
-    {
-      "t": "Added <b>Carry-On</b>",
-      "at": 1796273560737
     }
   ]
 }
