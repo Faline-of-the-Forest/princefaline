@@ -3428,6 +3428,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "6upvptxlm4sz",
+      "added": 1796341946579,
+      "title": "Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him",
+      "type": "Core Rulebook",
+      "system": "Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him",
+      "engine": "",
+      "edition": "",
+      "link": "https://jeffstormer.itch.io/jonathan-frakes-wants-your-attention-and-you-must-not-give-it-to-him",
+      "desc": "You have become haunted by a vengeful spirit taking the form of Jonathan Frakes, beloved actor of stage and screen.  He wants your attention — a laugh, a glance, a respond to a myriad of strange, seemingly innocuous questions.",
+      "img": "https://img.itch.zone/aW1nLzMxMzkxODQucG5n/347x500/4nivnp.png",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4514,6 +4529,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b>",
+      "at": 1796341946579
+    },
+    {
       "t": "Assigned <b>Through the Shattered Grid</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     },
@@ -4828,10 +4847,6 @@
     {
       "t": "Planned <b>Slugblaster</b> (Medium)",
       "at": 1796314690001
-    },
-    {
-      "t": "Planned <b>Specters</b> (One-Shot)",
-      "at": 1796314675235
     }
   ]
 }
