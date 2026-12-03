@@ -3414,9 +3414,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "nm0olytcvmhv",
+      "added": 1796313835939,
+      "name": "Masks: A New Generation",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "sztqodbu7f8j",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Masks: A New Generation</b> (Long)",
+      "at": 1796313835939
+    },
     {
       "t": "Planned <b>Land of Eem</b> (Long)",
       "at": 1796313818044
@@ -3732,10 +3750,6 @@
     {
       "t": "Added <b>Twilight: 2000 4th Edition Core Set</b>",
       "at": 1796275757200
-    },
-    {
-      "t": "Added <b>They Came From Beyond the Grave!</b>",
-      "at": 1796275714713
     }
   ]
 }
