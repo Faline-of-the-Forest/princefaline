@@ -1751,10 +1751,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "9e5ipptu0bzd",
+      "added": 1796273744809,
+      "title": "Voidheart Symphony Revised Edition",
+      "type": "Core Rulebook",
+      "system": "Voidheart Symphony",
+      "engine": "Powered by the Apocalypse",
+      "edition": "2e",
+      "link": "https://www.drivethrurpg.com/en/product/565872/voidheart-symphony-revised-edition",
+      "desc": "There’s a wound in the world, a rot eating at hope and community and empathy. You’ve seen it in dark alleyways and gleaming boardrooms, gifting terrible power to those who will use it to hurt others.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/11612/565872.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>Voidheart Symphony Revised Edition</b>",
+      "at": 1796273744809
+    },
     {
       "t": "Added <b>They Came From the Danger Zone!</b>",
       "at": 1796273685897
@@ -2070,10 +2089,6 @@
     {
       "t": "Added <b>Liminal Horror Deluxe Edition</b>",
       "at": 1796250100619
-    },
-    {
-      "t": "Added <b>4D Mixtape</b>",
-      "at": 1796250071159
     }
   ]
 }
