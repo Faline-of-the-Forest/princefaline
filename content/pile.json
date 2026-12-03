@@ -3308,6 +3308,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "tv29fxe2r1h4",
+      "added": 1796316981304,
+      "title": "Adventures in Angel Grove",
+      "type": "Module",
+      "system": "Power Rangers Roleplaying Game",
+      "engine": "Essence20",
+      "edition": "",
+      "link": "https://www.drivethrurpg.com/en/product/442377/power-rangers-roleplaying-game-adventures-in-angel-grove",
+      "desc": "Rita Repulsa’s forces are attacking Angel Grove, as always, but this time something’s REALLY gone haywire! People are missing from all over the city, Zords are on the fritz, and it seems like even Rita doesn’t know what’s gone wrong!",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18205/442377.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4282,6 +4297,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Adventures in Angel Grove</b>",
+      "at": 1796316981304
+    },
+    {
       "t": "Added <b>Through the Shattered Grid</b>",
       "at": 1796316931302
     },
@@ -4596,10 +4615,6 @@
     {
       "t": "Added <b>Unnatural Disaster</b>",
       "at": 1796313252056
-    },
-    {
-      "t": "Planned <b>Fight!</b> (One-Shot)",
-      "at": 1796313098794
     }
   ]
 }
