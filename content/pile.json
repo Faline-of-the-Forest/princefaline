@@ -1931,10 +1931,29 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "swaiqg4aeofx",
+      "added": 1796274414141,
+      "title": "The Sutra of Pale Leaves 2 - Carcosa Manifest",
+      "type": "Module",
+      "system": "Call of Cthulhu",
+      "engine": "Basic Roleplaying",
+      "edition": "7e",
+      "link": "https://www.drivethrurpg.com/en/product/538059/call-of-cthulhu-the-sutra-of-pale-leaves-2-carcosa-manifest",
+      "desc": "Call of Cthulhu: The Sutra of Pale Leaves - Carcosa Manifest contains four scenarios for the unique setting of 1980s Japan. These scenarios can be played stand-alone, or strung together and combined with the scenarios from Twin Suns Rising to create a long-form campaign experience.",
+      "img": "https://d1vzi28wh99zvq.cloudfront.net/images/2/538059.webp",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [],
   "log": [
+    {
+      "t": "Added <b>The Sutra of Pale Leaves 2 - Carcosa Manifest</b>",
+      "at": 1796274414141
+    },
     {
       "t": "Added <b>Specters</b>",
       "at": 1796274377931
@@ -2250,10 +2269,6 @@
     {
       "t": "Added <b>Ronin: Densetsu</b>",
       "at": 1796271087287
-    },
-    {
-      "t": "Added <b>Witching Hour</b>",
-      "at": 1796271038635
     }
   ]
 }
