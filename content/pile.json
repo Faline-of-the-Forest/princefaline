@@ -11897,7 +11897,7 @@
       "edition": "",
       "link": "",
       "desc": "An anime- and video-game-inspired fantasy RPG set in Outer World, with character callings and rules for exploration and adventure.",
-      "img": "http://www.battlefieldbangkok.com/cdn/shop/files/break-a-trpg-inspired-by-fantasy-videogames-and-anime-ks-rpg-grey-wizard-625506.jpg?v=1719500785",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTisx4M5_7K6PuEVkbmAfSQbqAno4MKIhVWW2ofeSn--g&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18238,6 +18238,10 @@
   "log": [
     {
       "t": "Edited <b>BREAK!!</b>",
+      "at": 1796403826408
+    },
+    {
+      "t": "Edited <b>BREAK!!</b>",
       "at": 1796403799659
     },
     {
@@ -18551,10 +18555,6 @@
     {
       "t": "Passed on <b>House on Poplar Court</b> — Very poor adventure",
       "at": 1796361958248
-    },
-    {
-      "t": "Planned <b>Warhammer Fantasy</b> (Epic)",
-      "at": 1796361937862
     }
   ]
 }
