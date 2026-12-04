@@ -12545,7 +12545,11 @@
       "img": "https://cdn.ecommercedns.uk/files/9/265199/7/45774777/20240825-125603.jpg",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Will run The Day of the Beast instead",
+        "at": 1796403994797
+      }
     },
     {
       "id": "e0ksnt89ot4c",
@@ -18297,6 +18301,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>The Fungi from Yuggoth</b> — Will run The Day of the Beast instead",
+      "at": 1796403994797
+    },
+    {
       "t": "Planned <b>Masks of Nyarlathotep</b> (Epic)",
       "at": 1796403953301
     },
@@ -18611,10 +18619,6 @@
     {
       "t": "Removed <b>Something Rotten in Kislev</b>",
       "at": 1796400563291
-    },
-    {
-      "t": "Imported <b>712</b> materials from a spreadsheet",
-      "at": 1796395734550
     }
   ]
 }
