@@ -4912,9 +4912,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "aw80vy29i91s",
+      "added": 1796360241232,
+      "name": "Twilight: 2000",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6q0nwkul7gr4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Twilight: 2000</b> (Long)",
+      "at": 1796360241232
+    },
     {
       "t": "Planned <b>The Ghosts of El Paso</b> (Long)",
       "at": 1796360218909
@@ -5230,10 +5248,6 @@
     {
       "t": "Added <b>A Jump Through Time</b>",
       "at": 1796316852922
-    },
-    {
-      "t": "Added <b>Across the Stars</b>",
-      "at": 1796316828836
     }
   ]
 }
