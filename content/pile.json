@@ -4632,6 +4632,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Oni</b> to <b>ONI</b>",
+      "at": 1796359419562
+    },
+    {
       "t": "Planned <b>Asher’s Ridge</b> (One-Shot)",
       "at": 1796359405465
     },
@@ -4946,10 +4950,6 @@
     {
       "t": "Added <b>Cobra/Con Fusion</b>",
       "at": 1796315917539
-    },
-    {
-      "t": "Added <b>World&#39;s Collide: Battle for the Multiverse</b>",
-      "at": 1796315885222
     }
   ]
 }
