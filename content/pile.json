@@ -18937,9 +18937,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "cdhgh3pqcg23",
+      "added": 1796405320011,
+      "name": "HyperMall: Unlimited Violence",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0pxmv2wv8md5",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>HyperMall: Unlimited Violence</b> (One-Shot)",
+      "at": 1796405320011
+    },
     {
       "t": "Planned <b>HOW&#39;S MY DRIVING?</b> (One-Shot)",
       "at": 1796405312886
@@ -19255,10 +19273,6 @@
     {
       "t": "Planned <b>Breakfast Cult</b> (One-Shot)",
       "at": 1796403884187
-    },
-    {
-      "t": "Planned <b>BREAK!!</b> (Long)",
-      "at": 1796403840031
     }
   ]
 }
