@@ -1179,7 +1179,10 @@
       "rt": "04:00",
       "campaignSlug": "",
       "slug": "la-fille-de-lhiver",
-      "ed": "2e"
+      "ed": "2e",
+      "materials": [
+        "Knave 2e"
+      ]
     },
     {
       "n": 118,
