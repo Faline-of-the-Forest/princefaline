@@ -18219,9 +18219,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qs6ir2k3fe0x",
+      "added": 1796403777729,
+      "name": "Bounty Head Bebop",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ubs8jdqo5zbn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Bounty Head Bebop</b> (Long)",
+      "at": 1796403777729
+    },
     {
       "t": "Edited <b>Bounty Head Bebop</b>",
       "at": 1796403752091
@@ -18537,10 +18555,6 @@
     {
       "t": "Planned <b>Trinity Continuum</b> (Long)",
       "at": 1796361918437
-    },
-    {
-      "t": "Planned <b>The Witcher</b> (Long)",
-      "at": 1796361898824
     }
   ]
 }
