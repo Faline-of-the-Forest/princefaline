@@ -4618,6 +4618,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Star Crossed</b> to <b>Alphonse &amp; Aria</b>",
+      "at": 1796359358556
+    },
+    {
       "t": "Planned <b>Blood Borg</b> (One-Shot)",
       "at": 1796359333196
     },
@@ -4932,10 +4936,6 @@
     {
       "t": "Added <b>Essence20 Field Guide to Action and Adventure</b>",
       "at": 1796315845504
-    },
-    {
-      "t": "Planned <b>Vaesen</b> (Long)",
-      "at": 1796315533010
     }
   ]
 }
