@@ -19145,9 +19145,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qzbhyle1eum4",
+      "added": 1796405432188,
+      "name": "Lasers & Feelings",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gfv5b6iotn7l",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Lasers &amp; Feelings</b> (One-Shot)",
+      "at": 1796405432188
+    },
     {
       "t": "Planned <b>Magna Veritas / In Nomine Satanis</b> (Epic)",
       "at": 1796405402420
@@ -19463,10 +19481,6 @@
     {
       "t": "Edited <b>The Day of the Beast</b>",
       "at": 1796404032044
-    },
-    {
-      "t": "Passed on <b>The Fungi from Yuggoth</b> — Will run The Day of the Beast instead",
-      "at": 1796403994797
     }
   ]
 }
