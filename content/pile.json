@@ -18143,9 +18143,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "toi9daut6e76",
+      "added": 1796403358050,
+      "name": "Caligaes' XENO",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "xiowhpm2rqhk",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Caligaes&#39; XENO</b> (One-Shot)",
+      "at": 1796403358050
+    },
     {
       "t": "Edited <b>Caligaes&#39; XENO</b>",
       "at": 1796403354405
@@ -18461,10 +18479,6 @@
     {
       "t": "Planned <b>Pinebox Middle School</b> (Long)",
       "at": 1796361668025
-    },
-    {
-      "t": "Planned <b>Legacy: Rhapsody of Blood</b> (Medium)",
-      "at": 1796361632051
     }
   ]
 }
