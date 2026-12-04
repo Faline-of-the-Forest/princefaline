@@ -5554,9 +5554,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "k325hgwkbmkn",
+      "added": 1796361611783,
+      "name": "Memento Mori",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zpp6bgw759j0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Memento Mori</b> (Short)",
+      "at": 1796361611783
+    },
     {
       "t": "Planned <b>Goblin Quest</b> (One-Shot)",
       "at": 1796361578444
@@ -5872,10 +5890,6 @@
     {
       "t": "Marked <b>Star Crossed</b> read",
       "at": 1796358842094
-    },
-    {
-      "t": "Marked <b>Star Crossed</b> unread",
-      "at": 1796358838227
     }
   ]
 }
