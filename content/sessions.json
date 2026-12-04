@@ -796,7 +796,10 @@
       "h": 4.85,
       "rt": "04:51",
       "campaignSlug": "",
-      "slug": "the-chair"
+      "slug": "the-chair",
+      "materials": [
+        "Liminal Horror Deluxe Edition"
+      ]
     },
     {
       "n": 82,
