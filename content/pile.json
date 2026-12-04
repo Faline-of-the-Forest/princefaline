@@ -6653,7 +6653,11 @@
       "img": "https://img.itch.zone/aW1nLzEyNTgyMTgwLmdpZg==/original/ULgcaN.gif",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404747433
+      }
     },
     {
       "id": "ax6udpd2ozkq",
@@ -18583,6 +18587,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>BASILISK</b> — Enough CBR+PNK",
+      "at": 1796404747433
+    },
+    {
       "t": "Assigned <b>PRDTR</b> to <b>PRDTR</b>",
       "at": 1796404741135
     },
@@ -18897,10 +18905,6 @@
     {
       "t": "Planned <b>Armour Astir: Advent</b> (Medium)",
       "at": 1796402720247
-    },
-    {
-      "t": "Edited <b>Armour Astir: Advent</b>",
-      "at": 1796402701736
     }
   ]
 }
