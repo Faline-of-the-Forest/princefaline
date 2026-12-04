@@ -17999,9 +17999,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "dajlxqhf0eqr",
+      "added": 1796403078819,
+      "name": "BITE THE HAND",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "50b7oepu5cc2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>BITE THE HAND</b> (One-Shot)",
+      "at": 1796403078819
+    },
     {
       "t": "Planned <b>No Soul Left Behind</b> (Long)",
       "at": 1796403056583
@@ -18316,10 +18334,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>One Night at the Shelterwood Inn</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>His Arrival Was Foretold</b>",
       "at": 1796361129607
     }
   ]
