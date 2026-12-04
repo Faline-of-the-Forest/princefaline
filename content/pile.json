@@ -18955,9 +18955,203 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "o38512kpe7n8",
+      "added": 1796405402420,
+      "name": "Magna Veritas / In Nomine Satanis",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "jiuqaypsous7",
+          "role": "core"
+        },
+        {
+          "id": "7agm7d31kro5",
+          "role": "core"
+        },
+        {
+          "id": "jldy3ycz5gxo",
+          "role": "core"
+        },
+        {
+          "id": "si0jgadyc6gr",
+          "role": "core"
+        },
+        {
+          "id": "xbravpd679j9",
+          "role": "core"
+        },
+        {
+          "id": "i83ge0nox9au",
+          "role": "core"
+        },
+        {
+          "id": "7natzrtd42ho",
+          "role": "core"
+        },
+        {
+          "id": "xlshd13z7sdv",
+          "role": "core"
+        },
+        {
+          "id": "anibohr2y4ei",
+          "role": "supp"
+        },
+        {
+          "id": "tm2ejr18sfrg",
+          "role": "supp"
+        },
+        {
+          "id": "2rcr0tqa7ozd",
+          "role": "supp"
+        },
+        {
+          "id": "m43pdorfmn0w",
+          "role": "supp"
+        },
+        {
+          "id": "bwvmuzg38nk5",
+          "role": "supp"
+        },
+        {
+          "id": "9w6kzgoonxqy",
+          "role": "supp"
+        },
+        {
+          "id": "fyvsrf8ox5ir",
+          "role": "supp"
+        },
+        {
+          "id": "8y85istdhlg9",
+          "role": "supp"
+        },
+        {
+          "id": "xme61iycyyfx",
+          "role": "supp"
+        },
+        {
+          "id": "dxdzvh9up0aj",
+          "role": "supp"
+        },
+        {
+          "id": "ineou70iyhsk",
+          "role": "supp"
+        },
+        {
+          "id": "u8sk4hrgzvea",
+          "role": "supp"
+        },
+        {
+          "id": "gnjwj56pvnpx",
+          "role": "supp"
+        },
+        {
+          "id": "8refxoknhdqy",
+          "role": "supp"
+        },
+        {
+          "id": "l7dqyzm9fliz",
+          "role": "supp"
+        },
+        {
+          "id": "d7ih3oh7g1gn",
+          "role": "supp"
+        },
+        {
+          "id": "l0k8htz5aspv",
+          "role": "supp"
+        },
+        {
+          "id": "rvw7wsm1e5j5",
+          "role": "supp"
+        },
+        {
+          "id": "vrbzo98yqwp5",
+          "role": "supp"
+        },
+        {
+          "id": "6twhdld4lhv6",
+          "role": "supp"
+        },
+        {
+          "id": "fw3i2lbznqmw",
+          "role": "supp"
+        },
+        {
+          "id": "9lyy97r7urq0",
+          "role": "supp"
+        },
+        {
+          "id": "g9z05k2kjvbs",
+          "role": "supp"
+        },
+        {
+          "id": "i6d04xqvvmof",
+          "role": "supp"
+        },
+        {
+          "id": "yw493q7xd1vh",
+          "role": "supp"
+        },
+        {
+          "id": "1h2iqj6p109i",
+          "role": "supp"
+        },
+        {
+          "id": "lst066clls75",
+          "role": "supp"
+        },
+        {
+          "id": "vfjv2m7o6r9k",
+          "role": "supp"
+        },
+        {
+          "id": "lkmtbkqowhyj",
+          "role": "supp"
+        },
+        {
+          "id": "42nelnhy9ate",
+          "role": "supp"
+        },
+        {
+          "id": "4wq0kxhycxex",
+          "role": "supp"
+        },
+        {
+          "id": "nngsilbkw8rf",
+          "role": "supp"
+        },
+        {
+          "id": "ucxlpe05oo5s",
+          "role": "supp"
+        },
+        {
+          "id": "gyx3lirmq3cp",
+          "role": "supp"
+        },
+        {
+          "id": "68f3zg4mmm7e",
+          "role": "supp"
+        },
+        {
+          "id": "weanlr5u0o6a",
+          "role": "supp"
+        },
+        {
+          "id": "c6pbd883sogw",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Magna Veritas / In Nomine Satanis</b> (Epic)",
+      "at": 1796405402420
+    },
     {
       "t": "Passed on <b>In Case of an Emergency</b> — Don&#39;t like this type of system",
       "at": 1796405344688
@@ -19273,10 +19467,6 @@
     {
       "t": "Passed on <b>The Fungi from Yuggoth</b> — Will run The Day of the Beast instead",
       "at": 1796403994797
-    },
-    {
-      "t": "Planned <b>Masks of Nyarlathotep</b> (Epic)",
-      "at": 1796403953301
     }
   ]
 }
