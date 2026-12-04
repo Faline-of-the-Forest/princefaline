@@ -4790,9 +4790,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "laxs9alhco6e",
+      "added": 1796359980902,
+      "name": "The Strange",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "38luknqufmsk",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Strange</b> (Long)",
+      "at": 1796359980902
+    },
     {
       "t": "Planned <b>Hollow Earth Expedition</b> (Medium)",
       "at": 1796359965396
@@ -5108,10 +5126,6 @@
     {
       "t": "Added <b>Intercontinental Adventures: Factions in Action Vol. 2</b>",
       "at": 1796316565721
-    },
-    {
-      "t": "Added <b>Ferocious Fighters: Factions in Action Vol. 1</b>",
-      "at": 1796316535616
     }
   ]
 }
