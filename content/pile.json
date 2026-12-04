@@ -10162,7 +10162,7 @@
       "title": "Bunnies & Burrows",
       "type": "Core Rulebook",
       "system": "Bunnies & Burrows",
-      "engine": "Bunnies & Burrows",
+      "engine": "",
       "edition": "2e",
       "link": "https://drive.google.com/file/d/1It2MUSBhYUkSkMqXBsaVVY7x-asxJWA1/view?usp=drive_link",
       "desc": "Play rabbits surviving predators and other hazards through speed, ingenuity, herbal lore, and cooperation. This printing includes Jeff Dee’s 1982 artwork.",
@@ -18129,6 +18129,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Bunnies &amp; Burrows</b>",
+      "at": 1796403270953
+    },
+    {
       "t": "Planned <b>Brave Zenith</b> (One-Shot)",
       "at": 1796403259906
     },
@@ -18443,10 +18447,6 @@
     {
       "t": "Planned <b>Last Sons</b> (Long)",
       "at": 1796361490731
-    },
-    {
-      "t": "Planned <b>The Flood</b> (Long)",
-      "at": 1796361478600
     }
   ]
 }
