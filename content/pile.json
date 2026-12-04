@@ -18895,9 +18895,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "knpqfu8nbz6e",
+      "added": 1796405298134,
+      "name": "Honey Heist",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "212oj6eapf2n",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Honey Heist</b> (One-Shot)",
+      "at": 1796405298134
+    },
     {
       "t": "Planned <b>HOME - Mech x Kaiju Mapmaking RPG</b> (One-Shot)",
       "at": 1796405291399
@@ -19213,10 +19231,6 @@
     {
       "t": "Planned <b>Bounty Head Bebop</b> (Long)",
       "at": 1796403777729
-    },
-    {
-      "t": "Edited <b>Bounty Head Bebop</b>",
-      "at": 1796403752091
     }
   ]
 }
