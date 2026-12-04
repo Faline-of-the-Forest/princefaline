@@ -5074,9 +5074,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "dcus755ypvi1",
+      "added": 1796360596921,
+      "name": "Hood: The Legend of Sherwood",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ioqelnjr4sk8",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Hood: The Legend of Sherwood</b> (Long)",
+      "at": 1796360596921
+    },
     {
       "t": "Planned <b>Planet of the Apes</b> (Medium)",
       "at": 1796360575581
@@ -5391,10 +5409,6 @@
     },
     {
       "t": "Assigned <b>A Time of Knight</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>A Glutton for Punishment</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
