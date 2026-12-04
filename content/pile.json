@@ -4702,9 +4702,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "72n952ap8na8",
+      "added": 1796359793120,
+      "name": "Big Eyes, Small Mouth",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "kobz436iudvd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Big Eyes, Small Mouth</b> (Long)",
+      "at": 1796359793120
+    },
     {
       "t": "Planned <b>Buffy</b> (Long)",
       "at": 1796359768055
@@ -5020,10 +5038,6 @@
     {
       "t": "Added <b>Catch a Falling Starscream</b>",
       "at": 1796316344177
-    },
-    {
-      "t": "Added <b>Danger at Dinobot Island</b>",
-      "at": 1796316317372
     }
   ]
 }
