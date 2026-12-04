@@ -4297,7 +4297,11 @@
       "ownLinks": {
         "itch.io": "https://leonardo-azevedo.itch.io/mona-rise-megalopolis"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404710752
+      }
     },
     {
       "id": "pmoul9nz59ad",
@@ -18571,6 +18575,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Mona Rise Megalopolis</b> — Enough CBR+PNK",
+      "at": 1796404710752
+    },
+    {
       "t": "Passed on <b>Akuma: Labyrinth of the Mind</b> — Enough CBR+PNK",
       "at": 1796404705329
     },
@@ -18885,10 +18893,6 @@
     {
       "t": "Edited <b>Animon Story</b>",
       "at": 1796402600869
-    },
-    {
-      "t": "Planned <b>Alma Mater</b> (One-Shot)",
-      "at": 1796402581519
     }
   ]
 }
