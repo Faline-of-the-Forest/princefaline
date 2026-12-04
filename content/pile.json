@@ -17953,9 +17953,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "p99mgtq2xnis",
+      "added": 1796402950228,
+      "name": "Band of Blades",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9z071sx382np",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Band of Blades</b> (Long)",
+      "at": 1796402950228
+    },
     {
       "t": "Planned <b>Badger + Coyote</b> (One-Shot)",
       "at": 1796402881255
@@ -18270,10 +18288,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Chair</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Parthenogenesis of Hungry Hollow</b>",
       "at": 1796361129607
     }
   ]
