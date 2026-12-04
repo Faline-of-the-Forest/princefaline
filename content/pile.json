@@ -5582,9 +5582,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "b3d8c8lkctyx",
+      "added": 1796361668025,
+      "name": "Pinebox Middle School",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "p5rr464dzez9",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Pinebox Middle School</b> (Long)",
+      "at": 1796361668025
+    },
     {
       "t": "Planned <b>Legacy: Rhapsody of Blood</b> (Medium)",
       "at": 1796361632051
@@ -5900,10 +5918,6 @@
     {
       "t": "Assigned <b>Star Crossed</b> to <b>Alphonse &amp; Aria</b>",
       "at": 1796359358556
-    },
-    {
-      "t": "Planned <b>Blood Borg</b> (One-Shot)",
-      "at": 1796359333196
     }
   ]
 }
