@@ -12819,11 +12819,11 @@
       "title": "The Rose-Bride's Plight",
       "type": "Module",
       "system": "Changeling: The Lost",
-      "engine": "Storytelling System",
+      "engine": "Chronicles of Darkness",
       "edition": "1e",
       "link": "",
       "desc": "A Storytelling Adventure System scenario for Changeling: The Lost centered on the Rose-Bride and the problems a promise creates.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdc5UFnqPwtebQJbXKLc6Hofs0MBbWrsCBtGrKaTfHCg&s",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -19315,6 +19315,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>The Rose-Bride&#39;s Plight</b>",
+      "at": 1796415874699
+    },
+    {
       "t": "Edited <b>Victorian Lost: A Maze of Smoke and Hedge</b>",
       "at": 1796415844624
     },
@@ -19629,10 +19633,6 @@
     {
       "t": "Edited <b>Grace Under Pressure</b>",
       "at": 1796404558046
-    },
-    {
-      "t": "Planned <b>Bumps in the Night</b> (Short)",
-      "at": 1796404522233
     }
   ]
 }
