@@ -6412,7 +6412,7 @@
       "title": "Animon Story",
       "type": "Core Rulebook",
       "system": "Animon Story",
-      "engine": "d6",
+      "engine": "",
       "edition": "",
       "link": "https://leafandlance.itch.io/animon-story",
       "desc": "You'll take on the role of Kids who team up with their very own monster buddies called Animon.",
@@ -17851,6 +17851,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Animon Story</b>",
+      "at": 1796402600869
+    },
+    {
       "t": "Planned <b>Alma Mater</b> (One-Shot)",
       "at": 1796402581519
     },
@@ -18165,10 +18169,6 @@
     {
       "t": "Planned <b>Twilight Sword</b> (Long)",
       "at": 1796360710742
-    },
-    {
-      "t": "Planned <b>Replicant Rebellion</b> (Long)",
-      "at": 1796360677940
     }
   ]
 }
