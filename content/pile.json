@@ -17893,9 +17893,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "5h5hypfau5lt",
+      "added": 1796402787041,
+      "name": "The Justice Trade",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "o5zbp0t1c0y6",
+          "role": "core"
+        },
+        {
+          "id": "uyimeltp0s9a",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Justice Trade</b> (Medium)",
+      "at": 1796402787041
+    },
     {
       "t": "Edited <b>The Justice Trade</b>",
       "at": 1796402761518
@@ -18211,10 +18233,6 @@
     {
       "t": "Planned <b>Return of the Living Dead</b> (Short)",
       "at": 1796361039007
-    },
-    {
-      "t": "Planned <b>The Age of Goblins</b> (Short)",
-      "at": 1796361021994
     }
   ]
 }
