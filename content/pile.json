@@ -4632,9 +4632,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9c3vbu8j5asb",
+      "added": 1796359636955,
+      "name": "Land of OG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ftks7arcxjws",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Land of OG</b> (One-Shot)",
+      "at": 1796359636955
+    },
     {
       "t": "Assigned <b>Strange Adventures: Volume One</b> to <b>Strange Adventures!</b>",
       "at": 1796359485099
@@ -4950,10 +4968,6 @@
     {
       "t": "Added <b>The Enigma of Combination</b>",
       "at": 1796316118075
-    },
-    {
-      "t": "Added <b>The Decepticon Directive</b>",
-      "at": 1796316047545
     }
   ]
 }
