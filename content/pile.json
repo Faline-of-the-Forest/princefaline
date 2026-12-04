@@ -6056,7 +6056,7 @@
       "title": "Badger + Coyote",
       "type": "Core Rulebook",
       "system": "Badger + Coyote",
-      "engine": "Badger + Coyote",
+      "engine": "",
       "edition": "",
       "link": "https://pandiongames.itch.io/badger-and-coyote",
       "desc": "Badger + Coyote is an asymmetrical, GM-less duet game. Badger and Coyote are trying to survive and thrive each day with their own unique skills.",
@@ -17943,6 +17943,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Badger + Coyote</b>",
+      "at": 1796402878165
+    },
+    {
       "t": "Planned <b>Babes in the Wood 2e</b> (One-Shot)",
       "at": 1796402869330
     },
@@ -18256,10 +18260,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Mall</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Blooming of Hungry Hollow</b>",
       "at": 1796361129607
     }
   ]
