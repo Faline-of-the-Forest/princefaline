@@ -18715,9 +18715,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rb9yhegr713s",
+      "added": 1796405067352,
+      "name": "DINOCAR",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5q65pas6lxdg",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>DINOCAR</b> (One-Shot)",
+      "at": 1796405067352
+    },
     {
       "t": "Planned <b>Desperation</b> (One-Shot)",
       "at": 1796405063100
@@ -19033,10 +19051,6 @@
     {
       "t": "Planned <b>Brave Zenith</b> (One-Shot)",
       "at": 1796403259906
-    },
-    {
-      "t": "Edited <b>Brave Zenith</b>",
-      "at": 1796403256261
     }
   ]
 }
