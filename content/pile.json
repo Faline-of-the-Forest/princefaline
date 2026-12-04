@@ -5018,9 +5018,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6i9p3juao01v",
+      "added": 1796360509507,
+      "name": "A Familiar Tower",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "roh66vmb1iu3",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>A Familiar Tower</b> (One-Shot)",
+      "at": 1796360509507
+    },
     {
       "t": "Planned <b>Dolmenwood</b> (Epic)",
       "at": 1796360443818
@@ -5336,10 +5354,6 @@
     {
       "t": "Added <b>Story of the Seasons</b>",
       "at": 1796317187006
-    },
-    {
-      "t": "Added <b>Knights of Canterlot</b>",
-      "at": 1796317155109
     }
   ]
 }
