@@ -5610,9 +5610,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "mjgexpdte4xr",
+      "added": 1796361728895,
+      "name": "RuneQuest",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1k1jq2ort13n",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>RuneQuest</b> (Epic)",
+      "at": 1796361728895
+    },
     {
       "t": "Planned <b>Savage Rifts</b> (Epic)",
       "at": 1796361707199
@@ -5928,10 +5946,6 @@
     {
       "t": "Assigned <b>Oni</b> to <b>ONI</b>",
       "at": 1796359419562
-    },
-    {
-      "t": "Planned <b>Asher’s Ridge</b> (One-Shot)",
-      "at": 1796359405465
     }
   ]
 }
