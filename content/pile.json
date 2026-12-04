@@ -4884,9 +4884,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "c3nki48whe67",
+      "added": 1796360201215,
+      "name": "Broken Tales",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "171fqguu3si2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Broken Tales</b> (Medium)",
+      "at": 1796360201215
+    },
     {
       "t": "Planned <b>Cowboy Bebop RPG</b> (Medium)",
       "at": 1796360172707
@@ -5202,10 +5220,6 @@
     {
       "t": "Removed <b>Danger at Dinobot Island</b>",
       "at": 1796316769751
-    },
-    {
-      "t": "Removed <b>Catch a Falling Starscream</b>",
-      "at": 1796316749277
     }
   ]
 }
