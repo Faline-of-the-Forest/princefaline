@@ -15450,21 +15450,6 @@
       "read": false
     },
     {
-      "id": "oyp85wwap5an",
-      "added": 1796395022550,
-      "title": "Something Rotten in Kislev",
-      "type": "Module",
-      "system": "Warhammer Fantasy Roleplay",
-      "engine": "d100",
-      "edition": "1e",
-      "link": "",
-      "desc": "Three linked adventures from the original Enemy Within campaign, sending characters to Kislev to investigate supernatural trouble and political tensions.",
-      "img": "https://imgv2-2-f.scribdassets.com/img/document/339916552/original/e62d35dee1/1?v=1",
-      "own": [],
-      "ownLinks": {},
-      "read": false
-    },
-    {
       "id": "7rwewat2b2oe",
       "added": 1796395021550,
       "title": "The Thousand Thrones",
@@ -17710,6 +17695,10 @@
   ],
   "log": [
     {
+      "t": "Removed <b>Something Rotten in Kislev</b>",
+      "at": 1796400563291
+    },
+    {
       "t": "Imported <b>712</b> materials from a spreadsheet",
       "at": 1796395734550
     },
@@ -18024,10 +18013,6 @@
     {
       "t": "Planned <b>The Strange</b> (Long)",
       "at": 1796359980902
-    },
-    {
-      "t": "Planned <b>Hollow Earth Expedition</b> (Medium)",
-      "at": 1796359965396
     }
   ]
 }
