@@ -19261,9 +19261,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6g90idz0hxwz",
+      "added": 1796405576435,
+      "name": "Single Unique Power",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "em1csymp1bxt",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Single Unique Power</b> (One-Shot)",
+      "at": 1796405576435
+    },
     {
       "t": "Planned <b>Scene Thieves</b> (One-Shot)",
       "at": 1796405569340
@@ -19579,10 +19597,6 @@
     {
       "t": "Edited <b>Horror on the Orient Express</b>",
       "at": 1796404344813
-    },
-    {
-      "t": "Planned <b>Delta Green: Countdown</b> (Long)",
-      "at": 1796404324811
     }
   ]
 }
