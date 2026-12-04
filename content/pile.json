@@ -4716,9 +4716,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "z5kl6crg8zof",
+      "added": 1796359809183,
+      "name": "Armageddon the End Times",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gnkyr1p2ts5a",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Armageddon the End Times</b> (Long)",
+      "at": 1796359809183
+    },
     {
       "t": "Planned <b>Big Eyes, Small Mouth</b> (Long)",
       "at": 1796359793120
@@ -5034,10 +5052,6 @@
     {
       "t": "Added <b>Winner’s Cup</b>",
       "at": 1796316372753
-    },
-    {
-      "t": "Added <b>Catch a Falling Starscream</b>",
-      "at": 1796316344177
     }
   ]
 }
