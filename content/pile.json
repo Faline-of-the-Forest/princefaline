@@ -5332,7 +5332,7 @@
       "title": "Hellriders",
       "type": "Core Rulebook",
       "system": "Hellriders",
-      "engine": "2d6",
+      "engine": "",
       "edition": "",
       "link": "https://fabudaddy.itch.io/hellriders",
       "desc": "Hellriders is a rules-lite narrative TTRPG for 2-6 players about cheerleaders stuck in a hell dimension, trying to get out.",
@@ -18857,6 +18857,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Hellriders</b>",
+      "at": 1796405269589
+    },
+    {
       "t": "Planned <b>GoGoGolf!</b> (One-Shot)",
       "at": 1796405257207
     },
@@ -19171,10 +19175,6 @@
     {
       "t": "Edited <b>Miskatonic University: The University Guide Book</b>",
       "at": 1796403573990
-    },
-    {
-      "t": "Assigned <b>Who Is the Swampman?</b> to <b>Poisoned Soup</b>",
-      "at": 1796403537175
     }
   ]
 }
