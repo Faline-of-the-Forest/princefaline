@@ -11893,7 +11893,7 @@
       "title": "BREAK!!",
       "type": "Core Rulebook",
       "system": "BREAK!!",
-      "engine": "BREAK!! (d20 roll-under)",
+      "engine": "",
       "edition": "",
       "link": "",
       "desc": "An anime- and video-game-inspired fantasy RPG set in Outer World, with character callings and rules for exploration and adventure.",
@@ -18237,6 +18237,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>BREAK!!</b>",
+      "at": 1796403799659
+    },
+    {
       "t": "Planned <b>Bounty Head Bebop</b> (Long)",
       "at": 1796403777729
     },
@@ -18551,10 +18555,6 @@
     {
       "t": "Planned <b>Warhammer Fantasy</b> (Epic)",
       "at": 1796361937862
-    },
-    {
-      "t": "Planned <b>Trinity Continuum</b> (Long)",
-      "at": 1796361918437
     }
   ]
 }
