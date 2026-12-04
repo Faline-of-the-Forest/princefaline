@@ -12554,14 +12554,14 @@
     {
       "id": "e0ksnt89ot4c",
       "added": 1796395216550,
-      "title": "The Resurrected, Vol. 1: Grace Under Pressure",
+      "title": "Grace Under Pressure",
       "type": "Module",
       "system": "Call of Cthulhu",
       "engine": "Basic Roleplaying",
       "edition": "5e",
       "link": "",
       "desc": "A modern scenario set on a deep-sea expedition, where a submersible’s crew encounters something unnatural.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT10CpJFMcFhQvEStOjIOd0fj1SxZX2GCSMKhUQuOFGzQ&s",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18503,6 +18503,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Grace Under Pressure</b>",
+      "at": 1796404558046
+    },
+    {
       "t": "Planned <b>Bumps in the Night</b> (Short)",
       "at": 1796404522233
     },
@@ -18817,10 +18821,6 @@
     {
       "t": "Planned <b>Adeptus Evangelion</b> (Long)",
       "at": 1796402302851
-    },
-    {
-      "t": "Edited <b>Adeptus Evangelion: Player’s Guide</b>",
-      "at": 1796402197798
     }
   ]
 }
