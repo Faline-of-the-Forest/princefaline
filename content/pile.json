@@ -18297,9 +18297,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "kzhrieqvlyju",
+      "added": 1796404084266,
+      "name": "Day of the Beast",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "t2fnre6fca0u",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Day of the Beast</b> (Epic)",
+      "at": 1796404084266
+    },
     {
       "t": "Edited <b>The Day of the Beast</b>",
       "at": 1796404032044
@@ -18615,10 +18637,6 @@
     {
       "t": "Edited <b>.dungeon//remastered</b>",
       "at": 1796401474284
-    },
-    {
-      "t": "Edited <b>1978: The Night They Came Home</b>",
-      "at": 1796401383462
     }
   ]
 }
