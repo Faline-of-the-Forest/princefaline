@@ -18233,9 +18233,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "e2gu995ggq3j",
+      "added": 1796403840031,
+      "name": "BREAK!!",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "vdb1s6paqzg3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>BREAK!!</b> (Long)",
+      "at": 1796403840031
+    },
     {
       "t": "Edited <b>BREAK!!</b>",
       "at": 1796403826408
@@ -18551,10 +18569,6 @@
     {
       "t": "Passed on <b>Strange Adventures: Volume Two</b> — Not interested in running this material",
       "at": 1796361980904
-    },
-    {
-      "t": "Passed on <b>House on Poplar Court</b> — Very poor adventure",
-      "at": 1796361958248
     }
   ]
 }
