@@ -51,7 +51,11 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/486319/quartershots-woodlands-waterfalls"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "No use for this",
+        "at": 1796405632535
+      }
     },
     {
       "id": "q6bz1a8jd4gp",
@@ -19279,6 +19283,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>QuarterShots: Woodlands &amp; Waterfalls</b> — No use for this",
+      "at": 1796405632535
+    },
+    {
       "t": "Planned <b>Single Unique Power</b> (One-Shot)",
       "at": 1796405576435
     },
@@ -19593,10 +19601,6 @@
     {
       "t": "Planned <b>Horror on the Orient Express</b> (Long)",
       "at": 1796404368529
-    },
-    {
-      "t": "Edited <b>Horror on the Orient Express</b>",
-      "at": 1796404344813
     }
   ]
 }
