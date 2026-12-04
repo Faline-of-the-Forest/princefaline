@@ -5004,9 +5004,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "7wmtnej8mld6",
+      "added": 1796360443818,
+      "name": "Dolmenwood",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wnqe7zlfljhi",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dolmenwood</b> (Epic)",
+      "at": 1796360443818
+    },
     {
       "t": "Planned <b>The Laundry</b> (Long)",
       "at": 1796360427234
@@ -5322,10 +5340,6 @@
     {
       "t": "Added <b>Knights of Canterlot</b>",
       "at": 1796317155109
-    },
-    {
-      "t": "Added <b>The Phantom Gambit</b>",
-      "at": 1796317107236
     }
   ]
 }
