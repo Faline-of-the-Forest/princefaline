@@ -12354,7 +12354,7 @@
       "edition": "1e",
       "link": "",
       "desc": "A fantasy RPG that combines d20 tactical combat with backgrounds, character-defining traits, and relationships with powerful Icons.",
-      "img": "https://pelgranepress.com/wp-content/uploads/2020/04/Hardcover-PEL13A01.jpg",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvJIgBA4mdsR_UFPdujqoQWgqhsOQh3-2B0hhuvBamag&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -17784,6 +17784,10 @@
   "log": [
     {
       "t": "Edited <b>13th Age</b>",
+      "at": 1796401964834
+    },
+    {
+      "t": "Edited <b>13th Age</b>",
       "at": 1796401951087
     },
     {
@@ -18097,10 +18101,6 @@
     {
       "t": "Assigned <b>Rock Gods &amp; Road Trips</b> to <b>Scion</b>",
       "at": 1796360330522
-    },
-    {
-      "t": "Planned <b>Ultraviolet Grasslands</b> (Long)",
-      "at": 1796360256677
     }
   ]
 }
