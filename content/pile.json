@@ -7084,7 +7084,7 @@
       "title": "Archipelago: A Guide to the Islands of Blue Planet",
       "type": "Supplement",
       "system": "Blue Planet",
-      "engine": "Blue Planet (percentile)",
+      "engine": "",
       "edition": "1e",
       "link": "https://drive.google.com/file/d/1JOIrsDsRHkVqPBrFD37W5TWM6lWoOyKR/view?usp=drive_link",
       "desc": "Archipelago is the first Blue Planet supplement, and brings to life the islands of the Pacifica Archipelago.",
@@ -18045,6 +18045,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Archipelago: A Guide to the Islands of Blue Planet</b>",
+      "at": 1796403172501
+    },
+    {
       "t": "Planned <b>BLOODSPRINT X</b> (One-Shot)",
       "at": 1796403145471
     },
@@ -18359,10 +18363,6 @@
     {
       "t": "Planned <b>Flesh</b> (Medium)",
       "at": 1796361254594
-    },
-    {
-      "t": "Planned <b>Cryo Drakus</b> (Short)",
-      "at": 1796361229583
     }
   ]
 }
