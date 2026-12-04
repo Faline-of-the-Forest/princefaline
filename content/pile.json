@@ -19367,9 +19367,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "w51yne9islim",
+      "added": 1796416151278,
+      "name": "Champions",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "owwmis4ivr6a",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Champions</b> (Long)",
+      "at": 1796416151278
+    },
     {
       "t": "Edited <b>Champions</b>",
       "at": 1796416129390
@@ -19685,10 +19703,6 @@
     {
       "t": "Passed on <b>Mona Rise Megalopolis</b> — Enough CBR+PNK",
       "at": 1796404710752
-    },
-    {
-      "t": "Passed on <b>Akuma: Labyrinth of the Mind</b> — Enough CBR+PNK",
-      "at": 1796404705329
     }
   ]
 }
