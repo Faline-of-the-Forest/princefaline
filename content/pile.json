@@ -5120,9 +5120,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "0sp2v9c7rm0k",
+      "added": 1796360677940,
+      "name": "Replicant Rebellion",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pb88gl2bxj44",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Replicant Rebellion</b> (Long)",
+      "at": 1796360677940
+    },
     {
       "t": "Planned <b>Carry-On</b> (Short)",
       "at": 1796360654240
@@ -5437,10 +5455,6 @@
     },
     {
       "t": "Assigned <b>Essence20 Field Guide to Action and Adventure</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Cobra Codex</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
