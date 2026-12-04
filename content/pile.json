@@ -5533,7 +5533,7 @@
       "title": "Chorogaiden: All Hallow Eve",
       "type": "Supplement",
       "system": "Chorogaiden",
-      "engine": "NeonRot Pool",
+      "engine": "",
       "edition": "",
       "link": "https://neon-rot.itch.io/chorogaiden-all-hallow-eve",
       "desc": "From the pumpkin patch to the costume shop to the very candy you eat, three horrifying mysteries to splice into your Chorogaiden games at Halloween…",
@@ -18609,6 +18609,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chorogaiden: All Hallow Eve</b>",
+      "at": 1796404868581
+    },
+    {
       "t": "Edited <b>Chorogaiden</b>",
       "at": 1796404854024
     },
@@ -18923,10 +18927,6 @@
     {
       "t": "Planned <b>Babes in the Wood 2e</b> (One-Shot)",
       "at": 1796402869330
-    },
-    {
-      "t": "Planned <b>Atomic Robo</b> (Medium)",
-      "at": 1796402829051
     }
   ]
 }
