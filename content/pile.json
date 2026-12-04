@@ -18315,9 +18315,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "fv1m5lcfmv3a",
+      "added": 1796404126438,
+      "name": "Shadows of Yog-Sothoth",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "8z4d9xt5o8i6",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Shadows of Yog-Sothoth</b> (Long)",
+      "at": 1796404126438
+    },
     {
       "t": "Planned <b>Day of the Beast</b> (Epic)",
       "at": 1796404084266
@@ -18633,10 +18655,6 @@
     {
       "t": "Planned <b>.dungeon</b> (Short)",
       "at": 1796401500350
-    },
-    {
-      "t": "Edited <b>.dungeon//remastered</b>",
-      "at": 1796401474284
     }
   ]
 }
