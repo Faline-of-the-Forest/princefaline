@@ -18729,9 +18729,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lleaj5z87h8n",
+      "added": 1796405088263,
+      "name": "Don't Rest Your Head",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "728axuj3scrj",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Don&#39;t Rest Your Head</b> (Short)",
+      "at": 1796405088263
+    },
     {
       "t": "Edited <b>Don’t Rest Your Head</b>",
       "at": 1796405074170
@@ -19047,10 +19065,6 @@
     {
       "t": "Planned <b>Bunnies &amp; Burrows</b> (One-Shot)",
       "at": 1796403273758
-    },
-    {
-      "t": "Edited <b>Bunnies &amp; Burrows</b>",
-      "at": 1796403270953
     }
   ]
 }
