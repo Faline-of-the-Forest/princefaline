@@ -19353,9 +19353,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "qt6p39r0r92w",
+      "added": 1796416088504,
+      "name": "Chains of Gaelia",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ax6udpd2ozkq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Chains of Gaelia</b> (Medium)",
+      "at": 1796416088504
+    },
     {
       "t": "Edited <b>Chains of Gaelia</b>",
       "at": 1796416077303
@@ -19671,10 +19689,6 @@
     {
       "t": "Passed on <b>CBR+PNK: WONDERLAND</b> — Enough CBR+PNK",
       "at": 1796404690809
-    },
-    {
-      "t": "Planned <b>Castlevanilla</b> (One-Shot)",
-      "at": 1796404657637
     }
   ]
 }
