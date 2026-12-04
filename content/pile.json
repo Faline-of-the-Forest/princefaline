@@ -18333,9 +18333,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "tbqokx36nut4",
+      "added": 1796404172728,
+      "name": "Walker in the Wastes",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "efx60hes1s8h",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Walker in the Wastes</b> (Epic)",
+      "at": 1796404172728
+    },
     {
       "t": "Planned <b>Shadows of Yog-Sothoth</b> (Long)",
       "at": 1796404126438
@@ -18651,10 +18673,6 @@
     {
       "t": "Planned <b>1978: The Night They Came Home</b> (One-Shot)",
       "at": 1796401714456
-    },
-    {
-      "t": "Planned <b>.dungeon</b> (Short)",
-      "at": 1796401500350
     }
   ]
 }
