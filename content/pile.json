@@ -11874,7 +11874,7 @@
       "title": "Angel Roleplaying Game",
       "type": "Core Rulebook",
       "system": "Angel Roleplaying Game",
-      "engine": "Cinematic Unisystem",
+      "engine": "Unisystem",
       "edition": "",
       "link": "",
       "desc": "Play investigators, demons, and heroes in the Angel television setting. Includes cinematic rules, character creation, and supernatural foes.",
@@ -17869,6 +17869,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Angel Roleplaying Game</b>",
+      "at": 1796402667296
+    },
+    {
       "t": "Passed on <b>Apothecaria</b> — Journaling game",
       "at": 1796402648569
     },
@@ -18183,10 +18187,6 @@
     {
       "t": "Planned <b>Fossilized Violence</b> (Medium)",
       "at": 1796360849786
-    },
-    {
-      "t": "Planned <b>Adventures in Ank-Morpork</b> (Short)",
-      "at": 1796360813915
     }
   ]
 }
