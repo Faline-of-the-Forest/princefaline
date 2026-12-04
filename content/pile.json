@@ -18631,9 +18631,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "dcg1nuva4d6p",
+      "added": 1796404943041,
+      "name": "Clean Spirit",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l0mixlfrta6p",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Clean Spirit</b> (One-Shot)",
+      "at": 1796404943041
+    },
     {
       "t": "Edited <b>Clean Spirit</b>",
       "at": 1796404938923
@@ -18949,10 +18967,6 @@
     {
       "t": "Edited <b>Blades in the Dark</b>",
       "at": 1796403093354
-    },
-    {
-      "t": "Planned <b>BITE THE HAND</b> (One-Shot)",
-      "at": 1796403078819
     }
   ]
 }
