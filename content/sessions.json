@@ -1279,7 +1279,10 @@
       "rt": "04:45",
       "campaignSlug": "",
       "slug": "oni",
-      "ed": "1e"
+      "ed": "1e",
+      "materials": [
+        "Oni"
+      ]
     },
     {
       "n": 131,
