@@ -4730,9 +4730,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8mklxokdavq0",
+      "added": 1796359897368,
+      "name": "Murphy's World",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gaatz8b3ld9x",
+          "role": "core"
+        },
+        {
+          "id": "2dks2uatkogl",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Murphy&#39;s World</b> (Long)",
+      "at": 1796359897368
+    },
     {
       "t": "Planned <b>Armageddon the End Times</b> (Long)",
       "at": 1796359809183
@@ -5048,10 +5070,6 @@
     {
       "t": "Added <b>Yesterday to Today</b>",
       "at": 1796316419050
-    },
-    {
-      "t": "Added <b>Winner’s Cup</b>",
-      "at": 1796316372753
     }
   ]
 }
