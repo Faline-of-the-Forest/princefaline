@@ -4600,9 +4600,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "quc3tfw6ysek",
+      "added": 1796359333196,
+      "name": "Blood Borg",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fl22hqfbyby3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Blood Borg</b> (One-Shot)",
+      "at": 1796359333196
+    },
     {
       "t": "Marked <b>Star Crossed</b> read",
       "at": 1796358842094
@@ -4918,10 +4936,6 @@
     {
       "t": "Planned <b>Vaesen</b> (Long)",
       "at": 1796315533010
-    },
-    {
-      "t": "Planned <b>XII: Inner Demons</b> (One-Shot)",
-      "at": 1796315510442
     }
   ]
 }
