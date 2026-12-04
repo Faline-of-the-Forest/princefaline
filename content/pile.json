@@ -18097,9 +18097,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "u1nm7g0c42sp",
+      "added": 1796403249961,
+      "name": "Born To Die",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "knoun4rh2ta0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Born To Die</b> (One-Shot)",
+      "at": 1796403249961
+    },
     {
       "t": "Edited <b>Born To Die</b>",
       "at": 1796403240901
@@ -18415,10 +18433,6 @@
     {
       "t": "Planned <b>Doctor Who</b> (Long)",
       "at": 1796361408947
-    },
-    {
-      "t": "Planned <b>Dragonbane</b> (Long)",
-      "at": 1796361385662
     }
   ]
 }
