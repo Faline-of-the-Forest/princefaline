@@ -126,7 +126,10 @@
       "h": 3.5,
       "rt": "03:30",
       "campaignSlug": "",
-      "slug": "one-night-at-the-shelterwood-inn"
+      "slug": "one-night-at-the-shelterwood-inn",
+      "materials": [
+        "Liminal Horror Deluxe Edition"
+      ]
     },
     {
       "n": 14,
