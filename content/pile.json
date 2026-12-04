@@ -4898,9 +4898,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "601oiqjahrtp",
+      "added": 1796360218909,
+      "name": "The Ghosts of El Paso",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q23ur7e834nb",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Ghosts of El Paso</b> (Long)",
+      "at": 1796360218909
+    },
     {
       "t": "Planned <b>Broken Tales</b> (Medium)",
       "at": 1796360201215
@@ -5216,10 +5234,6 @@
     {
       "t": "Added <b>Across the Stars</b>",
       "at": 1796316828836
-    },
-    {
-      "t": "Removed <b>Danger at Dinobot Island</b>",
-      "at": 1796316769751
     }
   ]
 }
