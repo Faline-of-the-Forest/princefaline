@@ -18817,9 +18817,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "twl9s0nkaw6a",
+      "added": 1796405247586,
+      "name": "Ghostbusters",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9pldrsdkddxl",
+          "role": "core"
+        },
+        {
+          "id": "zyeoi2dc3obr",
+          "role": "supp"
+        },
+        {
+          "id": "p9ah2jrj24l1",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Ghostbusters</b> (One-Shot)",
+      "at": 1796405247586
+    },
     {
       "t": "Planned <b>Rules to the Game of Dungeon</b> (One-Shot)",
       "at": 1796405230612
@@ -19135,10 +19161,6 @@
     {
       "t": "Planned <b>Poisoned Soup</b> (One-Shot)",
       "at": 1796403521498
-    },
-    {
-      "t": "Planned <b>Mountains of Madness by Madara Usi</b> (One-Shot)",
-      "at": 1796403493434
     }
   ]
 }
