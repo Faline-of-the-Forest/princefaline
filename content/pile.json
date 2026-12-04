@@ -3502,7 +3502,7 @@
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6gfnsuVR9lygCgfWPMuFS9t5jozl_-99Y2paAwEkJg&s=10",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": true
     },
     {
       "id": "fl22hqfbyby3",
@@ -4604,6 +4604,10 @@
   ],
   "log": [
     {
+      "t": "Marked <b>Star Crossed</b> read",
+      "at": 1796358836313
+    },
+    {
       "t": "Edited <b>Blood Borg</b>",
       "at": 1796343035347
     },
@@ -4918,10 +4922,6 @@
     {
       "t": "Planned <b>Troika!</b> (One-Shot)",
       "at": 1796315127445
-    },
-    {
-      "t": "Added <b>Troika!</b>",
-      "at": 1796315092781
     }
   ]
 }
