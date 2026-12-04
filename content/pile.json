@@ -5134,9 +5134,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "rk9gt9v3sbbq",
+      "added": 1796360710742,
+      "name": "Twilight Sword",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "w0voe5k5ufw5",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Twilight Sword</b> (Long)",
+      "at": 1796360710742
+    },
     {
       "t": "Planned <b>Replicant Rebellion</b> (Long)",
       "at": 1796360677940
@@ -5451,10 +5469,6 @@
     },
     {
       "t": "Assigned <b>Intercontinental Adventures: Factions in Action Vol. 2</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Essence20 Field Guide to Action and Adventure</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
