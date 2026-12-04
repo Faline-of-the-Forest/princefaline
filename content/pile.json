@@ -19297,9 +19297,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "o7dp5pryjixh",
+      "added": 1796405650325,
+      "name": "Wetrunner",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yi97evi70r01",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Wetrunner</b> (One-Shot)",
+      "at": 1796405650325
+    },
     {
       "t": "Planned <b>VIGILANTE [Demo Edition]</b> (One-Shot)",
       "at": 1796405644385
@@ -19615,10 +19633,6 @@
     {
       "t": "Planned <b>The Things We Leave Behind</b> (Medium)",
       "at": 1796404493703
-    },
-    {
-      "t": "Edited <b>The Things We Leave Behind</b>",
-      "at": 1796404461858
     }
   ]
 }
