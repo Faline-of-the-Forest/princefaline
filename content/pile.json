@@ -4636,6 +4636,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Strange Adventures: Volume One</b> to <b>Strange Adventures!</b>",
+      "at": 1796359485099
+    },
+    {
       "t": "Passed on <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> — I like the concept, but I won&#39;t have the opportunity to play this",
       "at": 1796359470916
     },
@@ -4950,10 +4954,6 @@
     {
       "t": "Added <b>The Decepticon Directive</b>",
       "at": 1796316047545
-    },
-    {
-      "t": "Added <b>Shock &amp; Mayhem</b>",
-      "at": 1796315993814
     }
   ]
 }
