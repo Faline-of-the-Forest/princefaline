@@ -4804,9 +4804,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "f69t37n8dag9",
+      "added": 1796360009769,
+      "name": "Blue Rose",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3m9ghkgwetbx",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Blue Rose</b> (Long)",
+      "at": 1796360009769
+    },
     {
       "t": "Planned <b>The Strange</b> (Long)",
       "at": 1796359980902
@@ -5122,10 +5140,6 @@
     {
       "t": "Added <b>Hawk’s Personnel Files</b>",
       "at": 1796316615881
-    },
-    {
-      "t": "Added <b>Intercontinental Adventures: Factions in Action Vol. 2</b>",
-      "at": 1796316565721
     }
   ]
 }
