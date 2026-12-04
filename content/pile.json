@@ -17939,9 +17939,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lwak0s6rw6av",
+      "added": 1796402881255,
+      "name": "Badger + Coyote",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "hfzhjr2y7yf4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Badger + Coyote</b> (One-Shot)",
+      "at": 1796402881255
+    },
     {
       "t": "Edited <b>Badger + Coyote</b>",
       "at": 1796402878165
@@ -18256,10 +18274,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Parthenogenesis of Hungry Hollow</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Mall</b>",
       "at": 1796361129607
     }
   ]
