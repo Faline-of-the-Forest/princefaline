@@ -5466,9 +5466,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ye8tyqmy7a2b",
+      "added": 1796361408947,
+      "name": "Doctor Who",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bbelhfjth25h",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Doctor Who</b> (Long)",
+      "at": 1796361408947
+    },
     {
       "t": "Planned <b>Dragonbane</b> (Long)",
       "at": 1796361385662
@@ -5784,10 +5802,6 @@
     {
       "t": "Marked <b>Oni</b> read",
       "at": 1796342293960
-    },
-    {
-      "t": "Marked <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> read",
-      "at": 1796342289118
     }
   ]
 }
