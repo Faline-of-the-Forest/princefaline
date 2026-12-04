@@ -18955,6 +18955,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>i&#39;m sorry did you say street magic</b> to <b>Vasca Villa</b>",
+      "at": 1796405329920
+    },
+    {
       "t": "Planned <b>HyperMall: Unlimited Violence</b> (One-Shot)",
       "at": 1796405320011
     },
@@ -19269,10 +19273,6 @@
     {
       "t": "Planned <b>CAIN</b> (Short)",
       "at": 1796403912668
-    },
-    {
-      "t": "Planned <b>Breakfast Cult</b> (One-Shot)",
-      "at": 1796403884187
     }
   ]
 }
