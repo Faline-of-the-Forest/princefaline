@@ -7061,11 +7061,11 @@
       "title": "Adeptus Evangelion: Player’s Guide",
       "type": "Core Rulebook",
       "system": "Adeptus Evangelion",
-      "engine": "AdEva v3 (d100)",
+      "engine": "",
       "edition": "3e Beta 05",
       "link": "https://drive.google.com/file/d/1rtIlSZ6yFCY3a1eSaUEgjfKgEFEsk9fA/view?usp=drive_link",
       "desc": "The player rules for creating Eva pilots and playing campaigns inspired by Neon Genesis Evangelion.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVk8S-tnRoBFwpFpWAHXuChp-995bFNI3vfx_H1dZueQ&s",
       "own": [
         "Google Drive"
       ],
@@ -17801,6 +17801,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Adeptus Evangelion: Player’s Guide</b>",
+      "at": 1796402197798
+    },
+    {
       "t": "Edited <b>Adeptus Evangelion: GM Book</b>",
       "at": 1796402163636
     },
@@ -18115,10 +18119,6 @@
     {
       "t": "Planned <b>The Laundry</b> (Long)",
       "at": 1796360427234
-    },
-    {
-      "t": "Planned <b>Outgunned Adventure</b> (Short)",
-      "at": 1796360405949
     }
   ]
 }
