@@ -5162,9 +5162,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "xd020svpttkl",
+      "added": 1796360781045,
+      "name": "The Horror",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "6p6pe2gnn94r",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Horror</b> (One-Shot)",
+      "at": 1796360781045
+    },
     {
       "t": "Planned <b>ElfQuest</b> (Long)",
       "at": 1796360737886
@@ -5479,10 +5501,6 @@
     },
     {
       "t": "Assigned <b>Shock &amp; Mayhem</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Operation Cold Iron</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
