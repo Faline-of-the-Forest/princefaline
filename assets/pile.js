@@ -429,9 +429,14 @@
     var cs = camps();
     open('<button type="button" class="x" data-close>×</button><h2>Add “' + esc(m.title) + "” to…</h2>" +
       (cs.length ? '<input type="search" id="pl-cf2" placeholder="Filter campaigns and one-shots…" style="margin-bottom:8px"><div class="pl-pick two">' + cs.map(function (c) { return pickRow(c, c.items.find(function (i) { return i.id === m.id; })); }).join("") + "</div>" : '<div class="pl-empty">No campaigns yet.</div>') +
-      '<div class="pl-foot-row"><button type="button" class="pl-btn dash l" id="newc">+ New planned campaign with this</button><button type="button" class="pl-btn ghost" data-close>Cancel</button>' + (cs.length ? '<button type="button" class="pl-btn" id="aok">Save</button>' : "") + "</div>");
+      '<div class="pl-foot-row"><button type="button" class="pl-btn dash l" id="newc">+ New planned campaign with this</button><button type="button" class="pl-btn dash" id="newo">Make a one-shot</button><button type="button" class="pl-btn ghost" data-close>Cancel</button>' + (cs.length ? '<button type="button" class="pl-btn" id="aok">Save</button>' : "") + "</div>");
     var f = $("#pl-cf2"); if (f) f.oninput = function (e) { var q = e.target.value.toLowerCase(); $$("#pl-sheet .pl-pick label").forEach(function (l) { l.style.display = l.dataset.t.indexOf(q) >= 0 ? "" : "none"; }); };
     bind("#newc", function () { editCampaign(null, [{ id: m.id, role: m.type === "Core Rulebook" ? "core" : "supp" }]); });
+    bind("#newo", function () {
+      var o = { id: uid(), added: Date.now(), name: m.title, length: "One-Shot", status: "planned", pitch: "", items: [{ id: m.id, role: m.type === "Core Rulebook" ? "core" : "supp" }] };
+      db.campaigns.push(o); addLog("Planned <b>" + esc(o.name) + "</b> (One-Shot)");
+      saveSoon(); close(); render(); toast("One-shot created: " + o.name);
+    });
     bind("#aok", async function () {
       var changed = [];
       cs.forEach(function (c) {
@@ -564,7 +569,7 @@
         if (c.status !== st) addLog("Now " + st + ": <b>" + esc(name) + "</b>");
         Object.assign(c, o);
       } else { db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")"); }
-      saveSoon(); close(); ui.view = "campaigns"; render(); toast("Campaign saved");
+      saveSoon(); close(); if (!preset) ui.view = "campaigns"; render(); toast("Campaign saved");
     };
   }
 
