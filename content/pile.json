@@ -19283,9 +19283,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "yt974cpdjech",
+      "added": 1796405644385,
+      "name": "VIGILANTE [Demo Edition]",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l2sqtk4ji4gw",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>VIGILANTE [Demo Edition]</b> (One-Shot)",
+      "at": 1796405644385
+    },
     {
       "t": "Passed on <b>The Yokai Compendium</b> — No use for this",
       "at": 1796405635715
@@ -19601,10 +19619,6 @@
     {
       "t": "Edited <b>The Things We Leave Behind</b>",
       "at": 1796404461858
-    },
-    {
-      "t": "Planned <b>Tales of the Sleepless City</b> (Medium)",
-      "at": 1796404427645
     }
   ]
 }
