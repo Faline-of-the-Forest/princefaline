@@ -5298,9 +5298,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "49dkxsfbzcm7",
+      "added": 1796361039007,
+      "name": "Return of the Living Dead",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6xwc5lxbguab",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Return of the Living Dead</b> (Short)",
+      "at": 1796361039007
+    },
     {
       "t": "Planned <b>The Age of Goblins</b> (Short)",
       "at": 1796361021994
@@ -5615,10 +5633,6 @@
     },
     {
       "t": "Assigned <b>Dark Skies Over Equestria</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Cobra/Con Fusion</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
