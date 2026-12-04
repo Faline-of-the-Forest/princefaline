@@ -5925,7 +5925,7 @@
       "edition": "",
       "link": "https://mundosinfinitos.itch.io/bloodsprint-x",
       "desc": "CYBERPUNK+VAMPIRES+BIKERS\n>> FORGED/IN/THE/DARK\n>> PAMPHLET MODE [ON]",
-      "img": "https://img.itch.zone/aW1nLzEwMjA1Nzc5LmdpZg==/original/sv6az5.gif",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_w3l_pXBxLbZo5XDgLrw8YuAYmL16hY-zPSMiic5Bkg&s",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18031,6 +18031,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>BLOODSPRINT X</b>",
+      "at": 1796403136742
+    },
+    {
       "t": "Planned <b>Blades in the Dark</b> (Long)",
       "at": 1796403111095
     },
@@ -18345,10 +18349,6 @@
     {
       "t": "Planned <b>Level One Realms</b> (Short)",
       "at": 1796361200410
-    },
-    {
-      "t": "Planned <b>Witching Hour</b> (One-Shot)",
-      "at": 1796361169367
     }
   ]
 }
