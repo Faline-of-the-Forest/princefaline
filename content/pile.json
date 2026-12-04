@@ -19311,9 +19311,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "7lyvhgjon3dr",
+      "added": 1796415894495,
+      "name": "Treasure",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "o8i5kh1otvz5",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Treasure</b> (Long)",
+      "at": 1796415894495
+    },
     {
       "t": "Edited <b>The Rose-Bride&#39;s Plight</b>",
       "at": 1796415874699
@@ -19629,10 +19647,6 @@
     {
       "t": "Planned <b>Grace Under Pressure</b> (One-Shot)",
       "at": 1796404561974
-    },
-    {
-      "t": "Edited <b>Grace Under Pressure</b>",
-      "at": 1796404558046
     }
   ]
 }
