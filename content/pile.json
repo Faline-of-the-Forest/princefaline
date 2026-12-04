@@ -10892,7 +10892,7 @@
       "edition": "5e",
       "link": "",
       "desc": "The fifth-edition rules for creating investigators, researching the Mythos, and facing cosmic horror and mounting loss of sanity.",
-      "img": "https://vintageandmodernbooks.com/cdn/shop/files/DSC_0504.jpg?v=1682551795&width=1920",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0EfI7rs8IYEvnggn0TMuMKwJUIOuI8VbFAene7eTQug&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18201,6 +18201,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Call of Cthulhu: 5th Edition</b>",
+      "at": 1796403599609
+    },
+    {
       "t": "Edited <b>Miskatonic University: The University Guide Book</b>",
       "at": 1796403573990
     },
@@ -18515,10 +18519,6 @@
     {
       "t": "Planned <b>The Misty Isles</b> (Medium)",
       "at": 1796361863138
-    },
-    {
-      "t": "Planned <b>Under Hollow Hills</b> (Medium)",
-      "at": 1796361845913
     }
   ]
 }
