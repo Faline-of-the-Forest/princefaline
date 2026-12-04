@@ -5,5 +5,8 @@
   "status": "concluded",
   "banner": "",
   "covers": [],
-  "ed": "1e"
+  "ed": "1e",
+  "materials": [
+    "Gradient Descent"
+  ]
 }
