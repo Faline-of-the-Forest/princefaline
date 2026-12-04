@@ -5680,9 +5680,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "728560huhg71",
+      "added": 1796361883453,
+      "name": "Tidal Blades",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "p8qvgo345cmy",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Tidal Blades</b> (Long)",
+      "at": 1796361883453
+    },
     {
       "t": "Planned <b>The Misty Isles</b> (Medium)",
       "at": 1796361863138
@@ -5998,10 +6016,6 @@
     {
       "t": "Planned <b>Chill</b> (Short)",
       "at": 1796359705608
-    },
-    {
-      "t": "Planned <b>Ninja Burger</b> (One-Shot)",
-      "at": 1796359665220
     }
   ]
 }
