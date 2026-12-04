@@ -70,7 +70,10 @@
       "h": 3.5,
       "rt": "03:30",
       "campaignSlug": "",
-      "slug": "graves-left-wanting"
+      "slug": "graves-left-wanting",
+      "materials": [
+        "Graves Left Wanting"
+      ]
     },
     {
       "n": 8,
