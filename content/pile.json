@@ -17925,9 +17925,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "2d30z4gxvx3m",
+      "added": 1796402869330,
+      "name": "Babes in the Wood 2e",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "4rvw3n0rz9h0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Babes in the Wood 2e</b> (One-Shot)",
+      "at": 1796402869330
+    },
     {
       "t": "Planned <b>Atomic Robo</b> (Medium)",
       "at": 1796402829051
@@ -18243,10 +18261,6 @@
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Blooming of Hungry Hollow</b>",
       "at": 1796361129607
-    },
-    {
-      "t": "Planned <b>At the Gates</b> (Long)",
-      "at": 1796361080372
     }
   ]
 }
