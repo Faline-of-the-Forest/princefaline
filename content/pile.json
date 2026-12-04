@@ -17779,9 +17779,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "bodnue89dz4c",
+      "added": 1796402032140,
+      "name": "Eyes of the Stone Thief",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "rqp77q7h2jxt",
+          "role": "core"
+        },
+        {
+          "id": "am88lvc10ryz",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Eyes of the Stone Thief</b> (Epic)",
+      "at": 1796402032140
+    },
     {
       "t": "Edited <b>Eyes of the Stone Thief</b>",
       "at": 1796402006234
@@ -18097,10 +18119,6 @@
     {
       "t": "Planned <b>Candela Obscura</b> (Short)",
       "at": 1796360371880
-    },
-    {
-      "t": "Planned <b>The Bride of Pendle</b> (Short)",
-      "at": 1796360352959
     }
   ]
 }
