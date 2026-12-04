@@ -5708,9 +5708,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "j020qhaoi76t",
+      "added": 1796361918437,
+      "name": "Trinity Continuum",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pncvc32u13lu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Trinity Continuum</b> (Long)",
+      "at": 1796361918437
+    },
     {
       "t": "Planned <b>The Witcher</b> (Long)",
       "at": 1796361898824
@@ -6026,10 +6044,6 @@
     {
       "t": "Planned <b>Buffy</b> (Long)",
       "at": 1796359768055
-    },
-    {
-      "t": "Planned <b>Dead Inside</b> (Short)",
-      "at": 1796359750485
     }
   ]
 }
