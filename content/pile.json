@@ -4926,9 +4926,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "hnuw5jvoikyt",
+      "added": 1796360256677,
+      "name": "Ultraviolet Grasslands",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qaytwcloyg01",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Ultraviolet Grasslands</b> (Long)",
+      "at": 1796360256677
+    },
     {
       "t": "Planned <b>Twilight: 2000</b> (Long)",
       "at": 1796360241232
@@ -5244,10 +5262,6 @@
     {
       "t": "Added <b>Beneath the Helmet</b>",
       "at": 1796316875809
-    },
-    {
-      "t": "Added <b>A Jump Through Time</b>",
-      "at": 1796316852922
     }
   ]
 }
