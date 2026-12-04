@@ -749,7 +749,10 @@
       "rt": "04:14",
       "campaignSlug": "",
       "slug": "uncle-timothys-will",
-      "ed": "5e"
+      "ed": "5e",
+      "materials": [
+        "Blood Brothers"
+      ]
     },
     {
       "n": 76,
