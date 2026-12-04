@@ -235,7 +235,10 @@
       "h": 5,
       "rt": "05:00",
       "campaignSlug": "",
-      "slug": "rotblack-sludge"
+      "slug": "rotblack-sludge",
+      "materials": [
+        "MÖRK BORG"
+      ]
     },
     {
       "n": 24,
