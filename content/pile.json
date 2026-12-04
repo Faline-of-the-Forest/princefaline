@@ -4822,9 +4822,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "tghpibxndwjv",
+      "added": 1796360038411,
+      "name": "The Dare",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "mnvrl1iw89ed",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Dare</b> (One-Shot)",
+      "at": 1796360038411
+    },
     {
       "t": "Assigned <b>BESM Fourth Edition</b> to <b>Big Eyes, Small Mouth</b>",
       "at": 1796360020188
@@ -5140,10 +5162,6 @@
     {
       "t": "Added <b>The Emerald Oubliette</b>",
       "at": 1796316701396
-    },
-    {
-      "t": "Added <b>Operation Cold Iron</b>",
-      "at": 1796316674096
     }
   ]
 }
