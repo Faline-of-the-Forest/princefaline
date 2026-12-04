@@ -3442,7 +3442,11 @@
       "img": "https://img.itch.zone/aW1nLzMxMzkxODQucG5n/347x500/4nivnp.png",
       "own": [],
       "ownLinks": {},
-      "read": true
+      "read": true,
+      "pass": {
+        "why": "I like the concept, but I won't have the opportunity to play this",
+        "at": 1796359470916
+      }
     },
     {
       "id": "v263gv63n7ze",
@@ -4632,6 +4636,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> — I like the concept, but I won&#39;t have the opportunity to play this",
+      "at": 1796359470916
+    },
+    {
       "t": "Assigned <b>Oni</b> to <b>ONI</b>",
       "at": 1796359419562
     },
@@ -4946,10 +4954,6 @@
     {
       "t": "Added <b>Shock &amp; Mayhem</b>",
       "at": 1796315993814
-    },
-    {
-      "t": "Added <b>Cobra/Con Fusion</b>",
-      "at": 1796315917539
     }
   ]
 }
