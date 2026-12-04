@@ -5666,9 +5666,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "nynpkw2ih0iq",
+      "added": 1796361863138,
+      "name": "The Misty Isles",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l4vpt0cxk90j",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Misty Isles</b> (Medium)",
+      "at": 1796361863138
+    },
     {
       "t": "Planned <b>Under Hollow Hills</b> (Medium)",
       "at": 1796361845913
@@ -5984,10 +6002,6 @@
     {
       "t": "Planned <b>Ninja Burger</b> (One-Shot)",
       "at": 1796359665220
-    },
-    {
-      "t": "Planned <b>Land of OG</b> (One-Shot)",
-      "at": 1796359636955
     }
   ]
 }
