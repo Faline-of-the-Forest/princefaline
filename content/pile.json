@@ -19215,9 +19215,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6g3vr1tih20v",
+      "added": 1796405535103,
+      "name": "Perfect Draw!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0ty4ikuiqgyq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Perfect Draw!</b> (One-Shot)",
+      "at": 1796405535103
+    },
     {
       "t": "Planned <b>Perils &amp; Princesses</b> (One-Shot)",
       "at": 1796405517912
@@ -19533,10 +19551,6 @@
     {
       "t": "Planned <b>Berlin: The Wicked City</b> (Long)",
       "at": 1796404247682
-    },
-    {
-      "t": "Planned <b>The Realm of Shadows</b> (Long)",
-      "at": 1796404205706
     }
   ]
 }
