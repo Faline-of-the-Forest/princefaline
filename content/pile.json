@@ -18499,9 +18499,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "a4lm5nyqw75i",
+      "added": 1796404561974,
+      "name": "Grace Under Pressure",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e0ksnt89ot4c",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Grace Under Pressure</b> (One-Shot)",
+      "at": 1796404561974
+    },
     {
       "t": "Edited <b>Grace Under Pressure</b>",
       "at": 1796404558046
@@ -18817,10 +18835,6 @@
     {
       "t": "Edited <b>Castle of the Silver Prince</b>",
       "at": 1796402327450
-    },
-    {
-      "t": "Planned <b>Adeptus Evangelion</b> (Long)",
-      "at": 1796402302851
     }
   ]
 }
