@@ -4844,9 +4844,39 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7fkqtzkwfyzv",
+      "added": 1796360134891,
+      "name": "Action Flicks",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e39husf4zxhb",
+          "role": "core"
+        },
+        {
+          "id": "6hc8ilw2v768",
+          "role": "supp"
+        },
+        {
+          "id": "m5ln635rpzvx",
+          "role": "supp"
+        },
+        {
+          "id": "g7g7q9cg5q2w",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Action Flicks</b> (One-Shot)",
+      "at": 1796360134891
+    },
     {
       "t": "Assigned <b>The Between: The Nutcracker</b> to <b>The Between</b>",
       "at": 1796360103979
@@ -5162,10 +5192,6 @@
     {
       "t": "Removed <b>Winner’s Cup</b>",
       "at": 1796316747132
-    },
-    {
-      "t": "Removed <b>Yesterday to Today</b>",
-      "at": 1796316744808
     }
   ]
 }
