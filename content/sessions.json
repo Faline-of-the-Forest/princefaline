@@ -1418,7 +1418,10 @@
       "s": "CBR+PNK",
       "h": 4.45,
       "rt": "4:27",
-      "slug": "prdtr"
+      "slug": "prdtr",
+      "materials": [
+        "CBR+PNK Core"
+      ]
     },
     {
       "n": 142,
