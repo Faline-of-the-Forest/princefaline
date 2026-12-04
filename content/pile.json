@@ -17733,9 +17733,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "sph5bgjb9jor",
+      "added": 1796401825515,
+      "name": "Alice Is Missing",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ycm90yuprdam",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Alice Is Missing</b> (One-Shot)",
+      "at": 1796401825515
+    },
     {
       "t": "Edited <b>Alice Is Missing</b>",
       "at": 1796401815811
@@ -18051,10 +18069,6 @@
     {
       "t": "Planned <b>Broken Tales</b> (Medium)",
       "at": 1796360201215
-    },
-    {
-      "t": "Planned <b>Cowboy Bebop RPG</b> (Medium)",
-      "at": 1796360172707
     }
   ]
 }
