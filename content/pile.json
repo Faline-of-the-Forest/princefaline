@@ -5540,9 +5540,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rkizhf5lawuk",
+      "added": 1796361578444,
+      "name": "Goblin Quest",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "s6vw5iyuc9ex",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Goblin Quest</b> (One-Shot)",
+      "at": 1796361578444
+    },
     {
       "t": "Planned <b>Threefold</b> (Long)",
       "at": 1796361551510
@@ -5858,10 +5876,6 @@
     {
       "t": "Marked <b>Star Crossed</b> unread",
       "at": 1796358838227
-    },
-    {
-      "t": "Marked <b>Star Crossed</b> read",
-      "at": 1796358836313
     }
   ]
 }
