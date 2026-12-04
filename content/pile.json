@@ -5652,9 +5652,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ngbny892gn89",
+      "added": 1796361845913,
+      "name": "Under Hollow Hills",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gjutd2u3wjnq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Under Hollow Hills</b> (Medium)",
+      "at": 1796361845913
+    },
     {
       "t": "Planned <b>The Devil&#39;s Dandy Dogs</b> (One-Shot)",
       "at": 1796361819942
@@ -5970,10 +5988,6 @@
     {
       "t": "Planned <b>Land of OG</b> (One-Shot)",
       "at": 1796359636955
-    },
-    {
-      "t": "Assigned <b>Strange Adventures: Volume One</b> to <b>Strange Adventures!</b>",
-      "at": 1796359485099
     }
   ]
 }
