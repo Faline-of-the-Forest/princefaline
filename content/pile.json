@@ -5194,9 +5194,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "uaktgsp1vam2",
+      "added": 1796360849786,
+      "name": "Fossilized Violence",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "khygxouiod4r",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Fossilized Violence</b> (Medium)",
+      "at": 1796360849786
+    },
     {
       "t": "Planned <b>Adventures in Ank-Morpork</b> (Short)",
       "at": 1796360813915
@@ -5511,10 +5529,6 @@
     },
     {
       "t": "Assigned <b>World&#39;s Collide: Battle for the Multiverse</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>The Time is Now</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
