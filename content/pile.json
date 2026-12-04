@@ -5382,9 +5382,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "hjgi16g13fnz",
+      "added": 1796361229583,
+      "name": "Cryo Drakus",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "r07joxro8f1l",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Cryo Drakus</b> (Short)",
+      "at": 1796361229583
+    },
     {
       "t": "Planned <b>Level One Realms</b> (Short)",
       "at": 1796361200410
@@ -5700,10 +5718,6 @@
     {
       "t": "Added <b>Oni</b>",
       "at": 1796341997354
-    },
-    {
-      "t": "Added <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b>",
-      "at": 1796341946579
     }
   ]
 }
