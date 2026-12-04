@@ -17865,9 +17865,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pc2gvw9krval",
+      "added": 1796402680365,
+      "name": "Angel",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "u8vc6viob3fo",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Angel</b> (Long)",
+      "at": 1796402680365
+    },
     {
       "t": "Edited <b>Angel Roleplaying Game</b>",
       "at": 1796402667296
@@ -18183,10 +18201,6 @@
     {
       "t": "Planned <b>Torque Borg</b> (One-Shot)",
       "at": 1796360877989
-    },
-    {
-      "t": "Planned <b>Fossilized Violence</b> (Medium)",
-      "at": 1796360849786
     }
   ]
 }
