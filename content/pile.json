@@ -6180,7 +6180,7 @@
       "edition": "",
       "link": "https://worldchampgameco.itch.io/borntodie",
       "desc": "allows players to embody shiny happy anthropomorphic animals in a post-human wasteworld, collecting trash and using it to fight their oppressors",
-      "img": "https://img.itch.zone/aW1hZ2UvMjUwMzU4NS8xNDg3NDU0MC5wbmc=/original/tEasKk.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRf7Uu145pPysV8BZ-UUuwEqzRG2nChlf0TDJWJ9HQ5g&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18101,6 +18101,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Born To Die</b>",
+      "at": 1796403240901
+    },
+    {
       "t": "Planned <b>Bone Bout: A Game of Boxing Skeletons</b> (One-Shot)",
       "at": 1796403217294
     },
@@ -18415,10 +18419,6 @@
     {
       "t": "Planned <b>Dragonbane</b> (Long)",
       "at": 1796361385662
-    },
-    {
-      "t": "Planned <b>Dishonored</b> (Medium)",
-      "at": 1796361362794
     }
   ]
 }
