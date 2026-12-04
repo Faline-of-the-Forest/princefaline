@@ -5424,9 +5424,45 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "t7hy1hiv5vd8",
+      "added": 1796361343244,
+      "name": "Be Like a Cat",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "jqh9t5oosef5",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "x3zd63rc6aga",
+      "added": 1796361362794,
+      "name": "Dishonored",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "i67sxyg4hx53",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dishonored</b> (Medium)",
+      "at": 1796361362794
+    },
+    {
+      "t": "Planned <b>Be Like a Cat</b> (One-Shot)",
+      "at": 1796361343244
+    },
     {
       "t": "Planned <b>Last Arc: Tactics Analogue</b> (Epic)",
       "at": 1796361285908
@@ -5738,14 +5774,6 @@
     {
       "t": "Added <b>Walks of Life</b>",
       "at": 1796342277056
-    },
-    {
-      "t": "Edited <b>Oni</b>",
-      "at": 1796342188855
-    },
-    {
-      "t": "Added <b>Asher’s Ridge</b>",
-      "at": 1796342175282
     }
   ]
 }
