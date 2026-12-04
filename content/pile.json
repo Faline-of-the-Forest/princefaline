@@ -5340,9 +5340,95 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "qtft3rzr1sp0",
+      "added": 1796361153156,
+      "name": "4D Mixtape",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ai0nwrnzwx9z",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "5p6f99oj257b",
+      "added": 1796361169367,
+      "name": "Witching Hour",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yeb818mqebvu",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "top4qo0e2t5m",
+      "added": 1796361200410,
+      "name": "Level One Realms",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mmv3yr137qdg",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Level One Realms</b> (Short)",
+      "at": 1796361200410
+    },
+    {
+      "t": "Planned <b>Witching Hour</b> (One-Shot)",
+      "at": 1796361169367
+    },
+    {
+      "t": "Planned <b>4D Mixtape</b> (One-Shot)",
+      "at": 1796361153156
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>One Night at the Shelterwood Inn</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>His Arrival Was Foretold</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>His Arrival Was Foretold</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>Bound by the Raven</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Chair</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Parthenogenesis of Hungry Hollow</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Mall</b>",
+      "at": 1796361129607
+    },
+    {
+      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Blooming of Hungry Hollow</b>",
+      "at": 1796361129607
+    },
     {
       "t": "Planned <b>At the Gates</b> (Long)",
       "at": 1796361080372
@@ -5618,50 +5704,6 @@
     {
       "t": "Added <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b>",
       "at": 1796341946579
-    },
-    {
-      "t": "Assigned <b>Through the Shattered Grid</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>The Phantom Gambit</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>The Enigma of Combination</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>The Emerald Oubliette</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>The Decepticon Directive</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Technorganic Secrets</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Story of the Seasons</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Quartermaster’s Guide to Gear</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Knights of Canterlot</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>In A Jam</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Hawk’s Personnel Files</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
     }
   ]
 }
