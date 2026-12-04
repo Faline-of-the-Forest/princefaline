@@ -491,7 +491,10 @@
       "h": 2.5,
       "rt": "02:30",
       "campaignSlug": "",
-      "slug": "honey-in-the-rafters"
+      "slug": "honey-in-the-rafters",
+      "materials": [
+        "Honey in the Rafters"
+      ]
     },
     {
       "n": 49,
