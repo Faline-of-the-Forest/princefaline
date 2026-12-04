@@ -18867,9 +18867,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "o1aqn49mbrol",
+      "added": 1796405288421,
+      "name": "Hieronymus: Garden of Earthly Delights Edition",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "kow7yaonh2da",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Hieronymus: Garden of Earthly Delights Edition</b> (One-Shot)",
+      "at": 1796405288421
+    },
     {
       "t": "Planned <b>Hellriders</b> (One-Shot)",
       "at": 1796405273714
@@ -19185,10 +19203,6 @@
     {
       "t": "Planned <b>Beyond the Mountains of Madness</b> (Long)",
       "at": 1796403644738
-    },
-    {
-      "t": "Edited <b>Call of Cthulhu: 5th Edition</b>",
-      "at": 1796403599609
     }
   ]
 }
