@@ -157,7 +157,10 @@
       "h": 2.5,
       "rt": "02:30",
       "campaignSlug": "",
-      "slug": "all-bets-off"
+      "slug": "all-bets-off",
+      "materials": [
+        "Everyone Is John"
+      ]
     },
     {
       "n": 17,
