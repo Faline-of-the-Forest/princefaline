@@ -4660,9 +4660,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "jinrg5ll6rrc",
+      "added": 1796359705608,
+      "name": "Chill",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "y1b2l1k3s734",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Chill</b> (Short)",
+      "at": 1796359705608
+    },
     {
       "t": "Planned <b>Ninja Burger</b> (One-Shot)",
       "at": 1796359665220
@@ -4978,10 +4996,6 @@
     {
       "t": "Added <b>The Time is Now</b>",
       "at": 1796316215500
-    },
-    {
-      "t": "Added <b>Technorganic Secrets</b>",
-      "at": 1796316159752
     }
   ]
 }
