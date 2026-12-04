@@ -4948,7 +4948,7 @@
       "title": "DAISY CHAINSAW",
       "type": "Core Rulebook",
       "system": "Daisy Chainsaw",
-      "engine": "d6",
+      "engine": "",
       "edition": "",
       "link": "https://selkie.itch.io/daisy-chainsaw",
       "desc": "DAISY CHAINSAW is a game of magical girls, cosmic threats, and saving the world one episode at a time.",
@@ -18664,6 +18664,10 @@
   "log": [
     {
       "t": "Edited <b>DAISY CHAINSAW</b>",
+      "at": 1796405001300
+    },
+    {
+      "t": "Edited <b>DAISY CHAINSAW</b>",
       "at": 1796404995766
     },
     {
@@ -18977,10 +18981,6 @@
     {
       "t": "Planned <b>BLOODSPRINT X</b> (One-Shot)",
       "at": 1796403145471
-    },
-    {
-      "t": "Edited <b>BLOODSPRINT X</b>",
-      "at": 1796403136742
     }
   ]
 }
