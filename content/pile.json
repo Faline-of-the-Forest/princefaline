@@ -19233,9 +19233,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8atg8p2yhhxr",
+      "added": 1796405555727,
+      "name": "RAD",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5loxnyi3uumi",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>RAD</b> (One-Shot)",
+      "at": 1796405555727
+    },
     {
       "t": "Passed on <b>Primetime Adventures</b> — Good, but have no use for it",
       "at": 1796405550170
@@ -19551,10 +19569,6 @@
     {
       "t": "Edited <b>Delta Green</b>",
       "at": 1796404296741
-    },
-    {
-      "t": "Planned <b>Harlem Unbound</b> (Long)",
-      "at": 1796404273197
     }
   ]
 }
