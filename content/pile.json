@@ -18673,9 +18673,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "2gt32g7q5y92",
+      "added": 1796405016998,
+      "name": "Dating.sim",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "stpgywd656y2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dating.sim</b> (One-Shot)",
+      "at": 1796405016998
+    },
     {
       "t": "Planned <b>DAISY CHAINSAW</b> (One-Shot)",
       "at": 1796405007097
@@ -18991,10 +19009,6 @@
     {
       "t": "Edited <b>Blue Planet</b>",
       "at": 1796403179461
-    },
-    {
-      "t": "Edited <b>Archipelago: A Guide to the Islands of Blue Planet</b>",
-      "at": 1796403172501
     }
   ]
 }
