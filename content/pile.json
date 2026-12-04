@@ -12065,7 +12065,7 @@
       "title": "Alice Is Missing",
       "type": "Core Rulebook",
       "system": "Alice Is Missing",
-      "engine": "Text messaging and timed cards",
+      "engine": "",
       "edition": "",
       "link": "",
       "desc": "A silent role-playing game in which friends investigate a disappearance by exchanging text messages during a timed session.",
@@ -17737,6 +17737,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Alice Is Missing</b>",
+      "at": 1796401815811
+    },
+    {
       "t": "Planned <b>a loud noise in a quiet place</b> (One-Shot)",
       "at": 1796401731675
     },
@@ -18051,10 +18055,6 @@
     {
       "t": "Planned <b>Cowboy Bebop RPG</b> (Medium)",
       "at": 1796360172707
-    },
-    {
-      "t": "Planned <b>Action Flicks</b> (One-Shot)",
-      "at": 1796360134891
     }
   ]
 }
