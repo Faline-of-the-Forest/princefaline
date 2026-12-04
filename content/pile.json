@@ -19325,9 +19325,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ywq6g6xfop7e",
+      "added": 1796415969434,
+      "name": "Castle Noth",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ajc7jvxwkg9w",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Castle Noth</b> (Short)",
+      "at": 1796415969434
+    },
     {
       "t": "Edited <b>Castle Noth</b>",
       "at": 1796415954251
@@ -19643,10 +19661,6 @@
     {
       "t": "Planned <b>Mortal Coils</b> (Short)",
       "at": 1796404599558
-    },
-    {
-      "t": "Edited <b>Mortal Coils</b>",
-      "at": 1796404582075
     }
   ]
 }
