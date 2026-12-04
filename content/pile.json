@@ -17967,9 +17967,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "y11tj5t7yxx7",
+      "added": 1796403010363,
+      "name": "Battle School",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0wqigjjx8upr",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Battle School</b> (Medium)",
+      "at": 1796403010363
+    },
     {
       "t": "Edited <b>Battle School</b>",
       "at": 1796402991550
@@ -18284,10 +18302,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>His Arrival Was Foretold</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>Bound by the Raven</b>",
       "at": 1796361129607
     }
   ]
