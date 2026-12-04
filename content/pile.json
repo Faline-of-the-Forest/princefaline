@@ -18427,9 +18427,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "2ttm6ctls1w1",
+      "added": 1796404368529,
+      "name": "Horror on the Orient Express",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "xltxq20ucsdb",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Horror on the Orient Express</b> (Long)",
+      "at": 1796404368529
+    },
     {
       "t": "Edited <b>Horror on the Orient Express</b>",
       "at": 1796404344813
@@ -18745,10 +18767,6 @@
     {
       "t": "Edited <b>13th Age</b>",
       "at": 1796401964834
-    },
-    {
-      "t": "Edited <b>13th Age</b>",
-      "at": 1796401951087
     }
   ]
 }
