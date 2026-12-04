@@ -5046,9 +5046,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "h0svi5mcp1eu",
+      "added": 1796360557926,
+      "name": "Voidheart Symphony",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9e5ipptu0bzd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Voidheart Symphony</b> (Medium)",
+      "at": 1796360557926
+    },
     {
       "t": "Planned <b>Cats! The Conspurracy</b> (One-Shot)",
       "at": 1796360534194
@@ -5364,10 +5382,6 @@
     {
       "t": "Added <b>In A Jam</b>",
       "at": 1796317277074
-    },
-    {
-      "t": "Added <b>Dark Skies Over Equestria</b>",
-      "at": 1796317240024
     }
   ]
 }
