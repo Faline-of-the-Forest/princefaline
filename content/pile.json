@@ -17719,9 +17719,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "cwfwyppi7ja3",
+      "added": 1796401731675,
+      "name": "a loud noise in a quiet place",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e8bqt3g8ymzo",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>a loud noise in a quiet place</b> (One-Shot)",
+      "at": 1796401731675
+    },
     {
       "t": "Planned <b>1978: The Night They Came Home</b> (One-Shot)",
       "at": 1796401714456
@@ -18037,10 +18055,6 @@
     {
       "t": "Planned <b>Action Flicks</b> (One-Shot)",
       "at": 1796360134891
-    },
-    {
-      "t": "Assigned <b>The Between: The Nutcracker</b> to <b>The Between</b>",
-      "at": 1796360103979
     }
   ]
 }
