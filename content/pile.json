@@ -18743,9 +18743,59 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "dnq2f8739ezw",
+      "added": 1796405178668,
+      "name": "ECO MOFOS!!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "eprbi78holg4",
+          "role": "core"
+        },
+        {
+          "id": "lwlog721wtgh",
+          "role": "supp"
+        },
+        {
+          "id": "gugilb2r1z9h",
+          "role": "supp"
+        },
+        {
+          "id": "o7t2jw20c7t8",
+          "role": "supp"
+        },
+        {
+          "id": "xcoj2gdzlfdq",
+          "role": "supp"
+        },
+        {
+          "id": "ab8eu2khxu0k",
+          "role": "supp"
+        },
+        {
+          "id": "pjmnx9fngujl",
+          "role": "supp"
+        },
+        {
+          "id": "8t2us4dhrvdr",
+          "role": "supp"
+        },
+        {
+          "id": "0y82vnotsc49",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>ECO MOFOS!!</b> (One-Shot)",
+      "at": 1796405178668
+    },
     {
       "t": "Edited <b>Dungeons &amp; Dragons</b>",
       "at": 1796405124645
@@ -19061,10 +19111,6 @@
     {
       "t": "Passed on <b>Blood Brothers 2</b> — Uncle Timothy&#39;s Will (from #1) was  disappointing",
       "at": 1796403316793
-    },
-    {
-      "t": "Assigned <b>Blood Brothers</b> to <b>Uncle Timothy&#39;s Will</b>",
-      "at": 1796403288047
     }
   ]
 }
