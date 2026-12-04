@@ -5396,9 +5396,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ohv3oyil3yyq",
+      "added": 1796361254594,
+      "name": "Flesh",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "g2omymb7ds0u",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Flesh</b> (Medium)",
+      "at": 1796361254594
+    },
     {
       "t": "Planned <b>Cryo Drakus</b> (Short)",
       "at": 1796361229583
@@ -5714,10 +5732,6 @@
     {
       "t": "Edited <b>Oni</b>",
       "at": 1796342014331
-    },
-    {
-      "t": "Added <b>Oni</b>",
-      "at": 1796341997354
     }
   ]
 }
