@@ -5106,9 +5106,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "oejqpa89r3q8",
+      "added": 1796360654240,
+      "name": "Carry-On",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "m2bp43dfwdy9",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Carry-On</b> (Short)",
+      "at": 1796360654240
+    },
     {
       "t": "Planned <b>The Year of the Goat</b> (Long)",
       "at": 1796360632076
@@ -5423,10 +5441,6 @@
     },
     {
       "t": "Assigned <b>Cobra Codex</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Across the Stars</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
