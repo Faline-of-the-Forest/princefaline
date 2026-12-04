@@ -5494,9 +5494,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "f7puww7p8rt4",
+      "added": 1796361478600,
+      "name": "The Flood",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cbl7jrrhmm42",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Flood</b> (Long)",
+      "at": 1796361478600
+    },
     {
       "t": "Planned <b>Cyberpunk RED</b> (Epic)",
       "at": 1796361432326
@@ -5812,10 +5830,6 @@
     {
       "t": "Added <b>Blood Borg</b>",
       "at": 1796342515707
-    },
-    {
-      "t": "Added <b>Star Crossed</b>",
-      "at": 1796342376302
     }
   ]
 }
