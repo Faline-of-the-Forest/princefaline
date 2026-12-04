@@ -18481,9 +18481,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "a0oqnxi1vchl",
+      "added": 1796404522233,
+      "name": "Bumps in the Night",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "fkjvbawhho3c",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Bumps in the Night</b> (Short)",
+      "at": 1796404522233
+    },
     {
       "t": "Planned <b>The Things We Leave Behind</b> (Medium)",
       "at": 1796404493703
@@ -18799,10 +18821,6 @@
     {
       "t": "Edited <b>Adeptus Evangelion: Player’s Guide</b>",
       "at": 1796402197798
-    },
-    {
-      "t": "Edited <b>Adeptus Evangelion: GM Book</b>",
-      "at": 1796402163636
     }
   ]
 }
