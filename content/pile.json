@@ -7103,7 +7103,7 @@
       "title": "Blue Planet",
       "type": "Core Rulebook",
       "system": "Blue Planet",
-      "engine": "Blue Planet (percentile)",
+      "engine": "",
       "edition": "1e",
       "link": "https://drive.google.com/file/d/1J6Y7jeHrCRpcc0tIGxsqj_GjTJtMowOJ/view?usp=drive_link",
       "desc": "Science fiction roleplaying on the new frontier of Poseidon, a distant ocean world where colonists and corporations vie for a foothold.",
@@ -18045,6 +18045,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Blue Planet</b>",
+      "at": 1796403179461
+    },
+    {
       "t": "Edited <b>Archipelago: A Guide to the Islands of Blue Planet</b>",
       "at": 1796403172501
     },
@@ -18359,10 +18363,6 @@
     {
       "t": "Planned <b>Last Arc: Tactics Analogue</b> (Epic)",
       "at": 1796361285908
-    },
-    {
-      "t": "Planned <b>Flesh</b> (Medium)",
-      "at": 1796361254594
     }
   ]
 }
