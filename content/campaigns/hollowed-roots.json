@@ -4,5 +4,8 @@
   "sys": "DC20",
   "status": "concluded",
   "banner": "",
-  "covers": []
+  "covers": [],
+  "materials": [
+    "DC20 Core Rules"
+  ]
 }
