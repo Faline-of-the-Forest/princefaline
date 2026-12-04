@@ -5060,9 +5060,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4a38x4ytpf19",
+      "added": 1796360575581,
+      "name": "Planet of the Apes",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wffdben27fau",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Planet of the Apes</b> (Medium)",
+      "at": 1796360575581
+    },
     {
       "t": "Planned <b>Voidheart Symphony</b> (Medium)",
       "at": 1796360557926
@@ -5378,10 +5396,6 @@
     {
       "t": "Assigned <b>A Glutton for Punishment</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
-    },
-    {
-      "t": "Added <b>In A Jam</b>",
-      "at": 1796317277074
     }
   ]
 }
