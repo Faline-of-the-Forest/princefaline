@@ -18545,9 +18545,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "cqdo9y2py8yt",
+      "added": 1796404657637,
+      "name": "Castlevanilla",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6xnu3bls7dq2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Castlevanilla</b> (One-Shot)",
+      "at": 1796404657637
+    },
     {
       "t": "Edited <b>Castlevanilla</b>",
       "at": 1796404653662
@@ -18863,10 +18881,6 @@
     {
       "t": "Assigned <b>Coffee Break of the Living Dead</b> to <b>All Flesh Must Be Eaten</b>",
       "at": 1796402547769
-    },
-    {
-      "t": "Planned <b>All Flesh Must Be Eaten</b> (One-Shot)",
-      "at": 1796402537757
     }
   ]
 }
