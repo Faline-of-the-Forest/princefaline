@@ -3830,11 +3830,11 @@
       "title": "Clean Spirit",
       "type": "Core Rulebook",
       "system": "Clean Spirit",
-      "engine": "Token-based",
+      "engine": "",
       "edition": "",
       "link": "https://cassi-mothwin.itch.io/clean-spirit",
       "desc": "Clean Spirit is a token-based, rules-lite TTRPG designed to inspire an emotionally meaningful cleaning session with your new or old characters.",
-      "img": "https://img.itch.zone/aW1hZ2UvMTU4OTI5MS8xNDc1NTIwOS5wbmc=/original/FSnAm7.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFAVzshFMY63P7gHXm3MoJ6NWz1P2Q4iHft-FHb_U8Vg&s=10",
       "own": [
         "itch.io"
       ],
@@ -18635,6 +18635,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Clean Spirit</b>",
+      "at": 1796404938923
+    },
+    {
       "t": "Planned <b>KAIROGAIDEN</b> (Short)",
       "at": 1796404916539
     },
@@ -18949,10 +18953,6 @@
     {
       "t": "Planned <b>BITE THE HAND</b> (One-Shot)",
       "at": 1796403078819
-    },
-    {
-      "t": "Planned <b>No Soul Left Behind</b> (Long)",
-      "at": 1796403056583
     }
   ]
 }
