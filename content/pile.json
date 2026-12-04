@@ -18839,9 +18839,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ysu42ikeb3lj",
+      "added": 1796405257207,
+      "name": "GoGoGolf!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7dwhtxpnbsp0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>GoGoGolf!</b> (One-Shot)",
+      "at": 1796405257207
+    },
     {
       "t": "Planned <b>Ghostbusters</b> (One-Shot)",
       "at": 1796405247586
@@ -19157,10 +19175,6 @@
     {
       "t": "Assigned <b>Who Is the Swampman?</b> to <b>Poisoned Soup</b>",
       "at": 1796403537175
-    },
-    {
-      "t": "Planned <b>Poisoned Soup</b> (One-Shot)",
-      "at": 1796403521498
     }
   ]
 }
