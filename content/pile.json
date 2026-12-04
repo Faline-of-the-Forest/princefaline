@@ -19187,9 +19187,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "1io155tdg9up",
+      "added": 1796405498593,
+      "name": "OBSCURE",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "dpo5uutqqdk0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>OBSCURE</b> (One-Shot)",
+      "at": 1796405498593
+    },
     {
       "t": "Planned <b>NIGHTHAWKS</b> (One-Shot)",
       "at": 1796405492915
@@ -19505,10 +19523,6 @@
     {
       "t": "Planned <b>Walker in the Wastes</b> (Epic)",
       "at": 1796404172728
-    },
-    {
-      "t": "Planned <b>Shadows of Yog-Sothoth</b> (Long)",
-      "at": 1796404126438
     }
   ]
 }
