@@ -18191,11 +18191,19 @@
         {
           "id": "1rrlgvt722lu",
           "role": "supp"
+        },
+        {
+          "id": "dp2wtxr6ma4j",
+          "role": "supp"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Who Is the Swampman?</b> to <b>Poisoned Soup</b>",
+      "at": 1796403537175
+    },
     {
       "t": "Planned <b>Poisoned Soup</b> (One-Shot)",
       "at": 1796403521498
@@ -18511,10 +18519,6 @@
     {
       "t": "Planned <b>The Devil&#39;s Dandy Dogs</b> (One-Shot)",
       "at": 1796361819942
-    },
-    {
-      "t": "Planned <b>Symbaroum</b> (Epic)",
-      "at": 1796361745568
     }
   ]
 }
