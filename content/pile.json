@@ -472,7 +472,11 @@
       "ownLinks": {
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/331560/the-yokai-compendium"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "No use for this",
+        "at": 1796405635714
+      }
     },
     {
       "id": "loby5m0lipjo",
@@ -19283,6 +19287,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>The Yokai Compendium</b> — No use for this",
+      "at": 1796405635715
+    },
+    {
       "t": "Passed on <b>QuarterShots: Woodlands &amp; Waterfalls</b> — No use for this",
       "at": 1796405632535
     },
@@ -19597,10 +19605,6 @@
     {
       "t": "Planned <b>Tales of the Sleepless City</b> (Medium)",
       "at": 1796404427645
-    },
-    {
-      "t": "Planned <b>Horror on the Orient Express</b> (Long)",
-      "at": 1796404368529
     }
   ]
 }
