@@ -4614,9 +4614,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "hl6pdd0x0c61",
+      "added": 1796359405465,
+      "name": "Asher’s Ridge",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "66nznmrir19t",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Asher’s Ridge</b> (One-Shot)",
+      "at": 1796359405465
+    },
     {
       "t": "Assigned <b>Star Crossed</b> to <b>Alphonse &amp; Aria</b>",
       "at": 1796359358556
@@ -4932,10 +4950,6 @@
     {
       "t": "Added <b>World&#39;s Collide: Battle for the Multiverse</b>",
       "at": 1796315885222
-    },
-    {
-      "t": "Added <b>Essence20 Field Guide to Action and Adventure</b>",
-      "at": 1796315845504
     }
   ]
 }
