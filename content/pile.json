@@ -18583,9 +18583,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "knaykakw1zwb",
+      "added": 1796404832507,
+      "name": "Chill: Adventures Into the Unknown",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "46tmmhj3oy37",
+          "role": "core"
+        },
+        {
+          "id": "wqfgiigpiwvf",
+          "role": "supp"
+        },
+        {
+          "id": "k4s9kwja6spu",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Chill: Adventures Into the Unknown</b> (One-Shot)",
+      "at": 1796404832507
+    },
     {
       "t": "Edited <b>Thutmose’s Night</b>",
       "at": 1796404801007
@@ -18901,10 +18927,6 @@
     {
       "t": "Edited <b>Atomic Robo: The Roleplaying Game</b>",
       "at": 1796402811716
-    },
-    {
-      "t": "Planned <b>The Justice Trade</b> (Medium)",
-      "at": 1796402787041
     }
   ]
 }
