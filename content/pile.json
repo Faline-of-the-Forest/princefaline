@@ -7320,7 +7320,7 @@
       "edition": "7e",
       "link": "https://drive.google.com/file/d/191URrsBazhqN7xm189RygtlInOm3QQ3k/view?usp=drive_link",
       "desc": "Four mountain-climbing scenarios by Madara Usi, translated by Jodasgreat, with a rules update for Call of Cthulhu 7th Edition.",
-      "img": "",
+      "img": "/uploads/1796403457002-pile-mountains-of-madness-the-madara-usi-collection.jpg",
       "own": [
         "Google Drive"
       ],
@@ -18161,6 +18161,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Mountains of Madness: The Madara Usi Collection</b>",
+      "at": 1796403458236
+    },
+    {
       "t": "Planned <b>Caligaes&#39; XENO</b> (One-Shot)",
       "at": 1796403358050
     },
@@ -18475,10 +18479,6 @@
     {
       "t": "Planned <b>Savage Rifts</b> (Epic)",
       "at": 1796361707199
-    },
-    {
-      "t": "Planned <b>Pinebox Middle School</b> (Long)",
-      "at": 1796361668025
     }
   ]
 }
