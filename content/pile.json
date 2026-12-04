@@ -4339,7 +4339,11 @@
       "ownLinks": {
         "itch.io": "https://catscratcher.itch.io/cyberpunk-hunters"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404713931
+      }
     },
     {
       "id": "9drz9wa4sdev",
@@ -18575,6 +18579,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>CYBERPUNK HUNTERS</b> — Enough CBR+PNK",
+      "at": 1796404713931
+    },
+    {
       "t": "Passed on <b>Mona Rise Megalopolis</b> — Enough CBR+PNK",
       "at": 1796404710752
     },
@@ -18889,10 +18897,6 @@
     {
       "t": "Planned <b>Animon Story</b> (One-Shot)",
       "at": 1796402605054
-    },
-    {
-      "t": "Edited <b>Animon Story</b>",
-      "at": 1796402600869
     }
   ]
 }
