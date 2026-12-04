@@ -5549,10 +5549,10 @@
     {
       "id": "vglakzdjiq5f",
       "added": 1796395629550,
-      "title": "Chorogaiden - Japanese horror rpg",
+      "title": "Chorogaiden",
       "type": "Core Rulebook",
       "system": "Chorogaiden",
-      "engine": "NeonRot Pool",
+      "engine": "",
       "edition": "",
       "link": "https://neon-rot.itch.io/chorogaiden-japanese-horror-rpg",
       "desc": "CHOROGAIDEN or Eldritch Story (チョロ外伝) is a tabletop rpg involving classic Japanese horror combined with eldritch mysteries.",
@@ -18609,6 +18609,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chorogaiden</b>",
+      "at": 1796404854024
+    },
+    {
       "t": "Planned <b>Chill: Adventures Into the Unknown</b> (One-Shot)",
       "at": 1796404832507
     },
@@ -18923,10 +18927,6 @@
     {
       "t": "Planned <b>Atomic Robo</b> (Medium)",
       "at": 1796402829051
-    },
-    {
-      "t": "Edited <b>Atomic Robo: The Roleplaying Game</b>",
-      "at": 1796402811716
     }
   ]
 }
