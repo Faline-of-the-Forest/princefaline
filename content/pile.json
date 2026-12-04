@@ -5452,9 +5452,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "tvi27bgd6s3i",
+      "added": 1796361385662,
+      "name": "Dragonbane",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ngf08lmhfxyd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dragonbane</b> (Long)",
+      "at": 1796361385662
+    },
     {
       "t": "Planned <b>Dishonored</b> (Medium)",
       "at": 1796361362794
@@ -5770,10 +5788,6 @@
     {
       "t": "Marked <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> read",
       "at": 1796342289118
-    },
-    {
-      "t": "Added <b>Walks of Life</b>",
-      "at": 1796342277056
     }
   ]
 }
