@@ -6043,7 +6043,7 @@
       "title": "The Birth of Inauro",
       "type": "Module",
       "system": "Death in Space",
-      "engine": "Death in Space",
+      "engine": "",
       "edition": "",
       "link": "https://leonardo-azevedo.itch.io/the-birth-of-inauro",
       "desc": "A massive sandstorm hits a runaway mining vehicle and a dark ritual begins.",
@@ -18691,6 +18691,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>The Birth of Inauro</b>",
+      "at": 1796405038980
+    },
+    {
       "t": "Edited <b>DAWN: The RPG</b>",
       "at": 1796405024228
     },
@@ -19005,10 +19009,6 @@
     {
       "t": "Planned <b>Bone Bout: A Game of Boxing Skeletons</b> (One-Shot)",
       "at": 1796403217294
-    },
-    {
-      "t": "Planned <b>Blue Planet</b> (Long)",
-      "at": 1796403209103
     }
   ]
 }
