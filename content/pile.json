@@ -4646,9 +4646,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "n5goychd5wlg",
+      "added": 1796359665220,
+      "name": "Ninja Burger",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tbdtygtfrlea",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Ninja Burger</b> (One-Shot)",
+      "at": 1796359665220
+    },
     {
       "t": "Planned <b>Land of OG</b> (One-Shot)",
       "at": 1796359636955
@@ -4964,10 +4982,6 @@
     {
       "t": "Added <b>Technorganic Secrets</b>",
       "at": 1796316159752
-    },
-    {
-      "t": "Added <b>The Enigma of Combination</b>",
-      "at": 1796316118075
     }
   ]
 }
