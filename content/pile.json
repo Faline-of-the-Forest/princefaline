@@ -18789,9 +18789,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "zlrzqibmae6j",
+      "added": 1796405224267,
+      "name": "Foul Play",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mtwvlu9rv0iy",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Foul Play</b> (One-Shot)",
+      "at": 1796405224267
+    },
     {
       "t": "Edited <b>Foul Play</b>",
       "at": 1796405216362
@@ -19107,10 +19125,6 @@
     {
       "t": "Edited <b>Mountains of Madness: The Madara Usi Collection</b>",
       "at": 1796403458236
-    },
-    {
-      "t": "Planned <b>Caligaes&#39; XENO</b> (One-Shot)",
-      "at": 1796403358050
     }
   ]
 }
