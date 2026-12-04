@@ -5596,9 +5596,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "tcbepo34do73",
+      "added": 1796361707199,
+      "name": "Savage Rifts",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2k5ska5oq701",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Savage Rifts</b> (Epic)",
+      "at": 1796361707199
+    },
     {
       "t": "Planned <b>Pinebox Middle School</b> (Long)",
       "at": 1796361668025
@@ -5914,10 +5932,6 @@
     {
       "t": "Planned <b>Asher’s Ridge</b> (One-Shot)",
       "at": 1796359405465
-    },
-    {
-      "t": "Assigned <b>Star Crossed</b> to <b>Alphonse &amp; Aria</b>",
-      "at": 1796359358556
     }
   ]
 }
