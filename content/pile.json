@@ -18645,9 +18645,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9stuk61g4p5p",
+      "added": 1796404958557,
+      "name": "CORP BORG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "y81md8s9ubiz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>CORP BORG</b> (One-Shot)",
+      "at": 1796404958557
+    },
     {
       "t": "Planned <b>Clean Spirit</b> (One-Shot)",
       "at": 1796404943041
@@ -18963,10 +18981,6 @@
     {
       "t": "Planned <b>Blades in the Dark</b> (Long)",
       "at": 1796403111095
-    },
-    {
-      "t": "Edited <b>Blades in the Dark</b>",
-      "at": 1796403093354
     }
   ]
 }
