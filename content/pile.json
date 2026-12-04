@@ -5208,9 +5208,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "2gf3jjqgvwdh",
+      "added": 1796360877989,
+      "name": "Torque Borg",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pitjmfhrmb3j",
+          "role": "core"
+        },
+        {
+          "id": "ajyu5mlxlrib",
+          "role": "supp"
+        },
+        {
+          "id": "ffyposs8kied",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Torque Borg</b> (One-Shot)",
+      "at": 1796360877989
+    },
     {
       "t": "Planned <b>Fossilized Violence</b> (Medium)",
       "at": 1796360849786
@@ -5525,10 +5551,6 @@
     },
     {
       "t": "Assigned <b>A Beacon of Hope</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>World&#39;s Collide: Battle for the Multiverse</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
