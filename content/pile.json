@@ -17797,9 +17797,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ag91fma4js03",
+      "added": 1796402302851,
+      "name": "Adeptus Evangelion",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "uxgn3tjao6r0",
+          "role": "core"
+        },
+        {
+          "id": "9qulhzmeamfo",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Adeptus Evangelion</b> (Long)",
+      "at": 1796402302851
+    },
     {
       "t": "Edited <b>Adeptus Evangelion: Player’s Guide</b>",
       "at": 1796402197798
@@ -18115,10 +18137,6 @@
     {
       "t": "Planned <b>Dolmenwood</b> (Epic)",
       "at": 1796360443818
-    },
-    {
-      "t": "Planned <b>The Laundry</b> (Long)",
-      "at": 1796360427234
     }
   ]
 }
