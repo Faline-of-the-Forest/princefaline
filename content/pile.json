@@ -5508,9 +5508,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qvk1187c9163",
+      "added": 1796361490731,
+      "name": "Last Sons",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cbl7jrrhmm42",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Last Sons</b> (Long)",
+      "at": 1796361490731
+    },
     {
       "t": "Planned <b>The Flood</b> (Long)",
       "at": 1796361478600
@@ -5826,10 +5844,6 @@
     {
       "t": "Edited <b>Blood Borg</b>",
       "at": 1796343035347
-    },
-    {
-      "t": "Added <b>Blood Borg</b>",
-      "at": 1796342515707
     }
   ]
 }
