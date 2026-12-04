@@ -5744,9 +5744,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "j87nl9j1jxxx",
+      "added": 1796361999765,
+      "name": "The Longest Night",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q6bz1a8jd4gp",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Longest Night</b> (One-Shot)",
+      "at": 1796361999765
+    },
     {
       "t": "Passed on <b>Strange Adventures: Volume Two</b> — Not interested in running this material",
       "at": 1796361980904
@@ -6062,10 +6080,6 @@
     {
       "t": "Planned <b>Witch: The Road to Lindisfarne</b> (One-Shot)",
       "at": 1796359919456
-    },
-    {
-      "t": "Planned <b>Murphy&#39;s World</b> (Long)",
-      "at": 1796359897368
     }
   ]
 }
