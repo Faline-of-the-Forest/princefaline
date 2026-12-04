@@ -718,7 +718,10 @@
       "h": 5.417,
       "rt": "05:25",
       "campaignSlug": "",
-      "slug": "a-thousand-moons"
+      "slug": "a-thousand-moons",
+      "materials": [
+        "Dread"
+      ]
     },
     {
       "n": 73,
