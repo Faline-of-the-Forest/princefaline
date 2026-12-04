@@ -7034,11 +7034,11 @@
       "title": "Chain×Link",
       "type": "Core Rulebook",
       "system": "Chain×Link",
-      "engine": "d10 dice pool",
+      "engine": "",
       "edition": "",
       "link": "https://glyphtide.itch.io/chainxlink",
       "desc": "You are Breakers, disparate rebel leaders condemned to mine a magic-enhancing mineral which feeds imperial pursuits.",
-      "img": "https://img.itch.zone/aW1nLzIyNzExNTMwLmpwZw==/original/QcCbQc.jpg",
+      "img": "https://img.itch.zone/aW1nLzIyMTYwMDMzLnBuZw==/original/Df5rP0.png",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -19343,6 +19343,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chain×Link</b>",
+      "at": 1796416030850
+    },
+    {
       "t": "Planned <b>Castle Noth</b> (Short)",
       "at": 1796415969434
     },
@@ -19657,10 +19661,6 @@
     {
       "t": "Planned <b>The Haunting</b> (One-Shot)",
       "at": 1796404606472
-    },
-    {
-      "t": "Planned <b>Mortal Coils</b> (Short)",
-      "at": 1796404599558
     }
   ]
 }
