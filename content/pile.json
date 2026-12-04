@@ -18583,6 +18583,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>PRDTR</b> to <b>PRDTR</b>",
+      "at": 1796404741135
+    },
+    {
       "t": "Passed on <b>+Weird</b> — Enough CBR+PNK",
       "at": 1796404733746
     },
@@ -18897,10 +18901,6 @@
     {
       "t": "Edited <b>Armour Astir: Advent</b>",
       "at": 1796402701736
-    },
-    {
-      "t": "Planned <b>Angel</b> (Long)",
-      "at": 1796402680365
     }
   ]
 }
