@@ -4540,7 +4540,7 @@
       "title": ".dungeon//remastered",
       "type": "Core Rulebook",
       "system": ".dungeon",
-      "engine": "Polyhedral dice",
+      "engine": "",
       "edition": "2e",
       "link": "https://snowttrpg.itch.io/dotdungeon",
       "desc": ".dungeon is the award-winning, fantasy roleplaying game where you explore the depths of a dying, massively multiplayer online game.",
@@ -17695,6 +17695,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>.dungeon//remastered</b>",
+      "at": 1796401474284
+    },
+    {
       "t": "Edited <b>1978: The Night They Came Home</b>",
       "at": 1796401383462
     },
@@ -18009,10 +18013,6 @@
     {
       "t": "Assigned <b>BESM Fourth Edition</b> to <b>Big Eyes, Small Mouth</b>",
       "at": 1796360020188
-    },
-    {
-      "t": "Planned <b>Blue Rose</b> (Long)",
-      "at": 1796360009769
     }
   ]
 }
