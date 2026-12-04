@@ -4748,9 +4748,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "hqhlup55bcrk",
+      "added": 1796359919456,
+      "name": "Witch: The Road to Lindisfarne",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2t8o9pvpix1g",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Witch: The Road to Lindisfarne</b> (One-Shot)",
+      "at": 1796359919456
+    },
     {
       "t": "Planned <b>Murphy&#39;s World</b> (Long)",
       "at": 1796359897368
@@ -5066,10 +5084,6 @@
     {
       "t": "Added <b>Cobra Codex</b>",
       "at": 1796316442067
-    },
-    {
-      "t": "Added <b>Yesterday to Today</b>",
-      "at": 1796316419050
     }
   ]
 }
