@@ -5312,9 +5312,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ildg5wsfztln",
+      "added": 1796361061019,
+      "name": "Death City",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3q4blvruca38",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Death City</b> (Long)",
+      "at": 1796361061019
+    },
     {
       "t": "Planned <b>Return of the Living Dead</b> (Short)",
       "at": 1796361039007
@@ -5629,10 +5647,6 @@
     },
     {
       "t": "Assigned <b>Ferocious Fighters: Factions in Action Vol. 1</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Dark Skies Over Equestria</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
