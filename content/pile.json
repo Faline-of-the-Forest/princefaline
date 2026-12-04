@@ -13939,7 +13939,7 @@
       "added": 1796395123550,
       "title": "Castle of the Silver Prince",
       "type": "Module",
-      "system": "Advanced Dungeons & Dragons",
+      "system": "Dungeons & Dragons",
       "engine": "",
       "edition": "1e",
       "link": "",
@@ -17820,6 +17820,10 @@
   "log": [
     {
       "t": "Edited <b>Castle of the Silver Prince</b>",
+      "at": 1796402351975
+    },
+    {
+      "t": "Edited <b>Castle of the Silver Prince</b>",
       "at": 1796402327450
     },
     {
@@ -18133,10 +18137,6 @@
     {
       "t": "Planned <b>Cats! The Conspurracy</b> (One-Shot)",
       "at": 1796360534194
-    },
-    {
-      "t": "Planned <b>A Familiar Tower</b> (One-Shot)",
-      "at": 1796360509507
     }
   ]
 }
