@@ -18687,9 +18687,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9g2d61tv6hss",
+      "added": 1796405042332,
+      "name": "The Birth of Inauro",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lqtqk8ahx4uh",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Birth of Inauro</b> (One-Shot)",
+      "at": 1796405042332
+    },
     {
       "t": "Edited <b>The Birth of Inauro</b>",
       "at": 1796405038980
@@ -19005,10 +19023,6 @@
     {
       "t": "Edited <b>Born To Die</b>",
       "at": 1796403240901
-    },
-    {
-      "t": "Planned <b>Bone Bout: A Game of Boxing Skeletons</b> (One-Shot)",
-      "at": 1796403217294
     }
   ]
 }
