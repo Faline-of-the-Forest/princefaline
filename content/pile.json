@@ -3628,7 +3628,11 @@
       "ownLinks": {
         "itch.io": "https://jota-pe-corvuja.itch.io/akuma-labyrinth-of-the-mind"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404705329
+      }
     },
     {
       "id": "ydsbsp0476cs",
@@ -18567,6 +18571,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Akuma: Labyrinth of the Mind</b> — Enough CBR+PNK",
+      "at": 1796404705329
+    },
+    {
       "t": "Passed on <b>CBR+PNK: WONDERLAND</b> — Enough CBR+PNK",
       "at": 1796404690809
     },
@@ -18881,10 +18889,6 @@
     {
       "t": "Planned <b>Alma Mater</b> (One-Shot)",
       "at": 1796402581519
-    },
-    {
-      "t": "Edited <b>Alma Mater</b>",
-      "at": 1796402571822
     }
   ]
 }
