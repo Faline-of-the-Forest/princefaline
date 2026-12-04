@@ -5284,9 +5284,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "556z6peiyzhm",
+      "added": 1796361021994,
+      "name": "The Age of Goblins",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q7ce6b4uhr23",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Age of Goblins</b> (Short)",
+      "at": 1796361021994
+    },
     {
       "t": "Planned <b>Gothic by Gaslight</b> (Short)",
       "at": 1796360999153
@@ -5601,10 +5619,6 @@
     },
     {
       "t": "Assigned <b>Cobra/Con Fusion</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Beneath the Helmet</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
