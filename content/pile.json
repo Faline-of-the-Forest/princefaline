@@ -18351,9 +18351,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "5wsmzyklok96",
+      "added": 1796404205706,
+      "name": "The Realm of Shadows",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "8ggy6ou3k8mz",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Realm of Shadows</b> (Long)",
+      "at": 1796404205706
+    },
     {
       "t": "Planned <b>Walker in the Wastes</b> (Epic)",
       "at": 1796404172728
@@ -18669,10 +18691,6 @@
     {
       "t": "Planned <b>a loud noise in a quiet place</b> (One-Shot)",
       "at": 1796401731675
-    },
-    {
-      "t": "Planned <b>1978: The Night They Came Home</b> (One-Shot)",
-      "at": 1796401714456
     }
   ]
 }
