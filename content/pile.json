@@ -17847,9 +17847,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8z6gasblq96m",
+      "added": 1796402605054,
+      "name": "Animon Story",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "hh5agx7tc6le",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Animon Story</b> (One-Shot)",
+      "at": 1796402605054
+    },
     {
       "t": "Edited <b>Animon Story</b>",
       "at": 1796402600869
@@ -18165,10 +18183,6 @@
     {
       "t": "Planned <b>ElfQuest</b> (Long)",
       "at": 1796360737886
-    },
-    {
-      "t": "Planned <b>Twilight Sword</b> (Long)",
-      "at": 1796360710742
     }
   ]
 }
