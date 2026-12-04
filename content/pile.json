@@ -5180,9 +5180,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "fv3ux35auixn",
+      "added": 1796360813915,
+      "name": "Adventures in Ank-Morpork",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5lvd8v7rr7of",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Adventures in Ank-Morpork</b> (Short)",
+      "at": 1796360813915
+    },
     {
       "t": "Planned <b>The Horror</b> (One-Shot)",
       "at": 1796360781045
@@ -5497,10 +5515,6 @@
     },
     {
       "t": "Assigned <b>The Time is Now</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Shock &amp; Mayhem</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
