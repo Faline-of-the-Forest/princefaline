@@ -1207,7 +1207,10 @@
       "h": 3.833,
       "rt": "03:50",
       "campaignSlug": "",
-      "slug": "mind-the-gap"
+      "slug": "mind-the-gap",
+      "materials": [
+        "Mind the Gap"
+      ]
     },
     {
       "n": 122,
