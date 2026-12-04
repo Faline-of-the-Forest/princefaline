@@ -18617,9 +18617,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "xpmi76pz3sqj",
+      "added": 1796404916539,
+      "name": "KAIROGAIDEN",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "vglakzdjiq5f",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>KAIROGAIDEN</b> (Short)",
+      "at": 1796404916539
+    },
     {
       "t": "Passed on <b>Chorogaiden: All Hallow Eve</b> — I prefer base CHOROGAIDEN",
       "at": 1796404896233
@@ -18935,10 +18953,6 @@
     {
       "t": "Planned <b>No Soul Left Behind</b> (Long)",
       "at": 1796403056583
-    },
-    {
-      "t": "Planned <b>Battle School</b> (Medium)",
-      "at": 1796403010363
     }
   ]
 }
