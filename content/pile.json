@@ -10922,7 +10922,7 @@
       "edition": "5e",
       "link": "",
       "desc": "A guide to Miskatonic University in Arkham, with departments, faculty, campus locations, and hooks for academic investigations.",
-      "img": "https://pictures.abebooks.com/isbn/9781568820330-us.jpg",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbVJDBt42WDxgJ-iquNE2sMvjp-T_EqvQXp_kdfyVNLA&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18201,6 +18201,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Miskatonic University: The University Guide Book</b>",
+      "at": 1796403573990
+    },
+    {
       "t": "Assigned <b>Who Is the Swampman?</b> to <b>Poisoned Soup</b>",
       "at": 1796403537175
     },
@@ -18515,10 +18519,6 @@
     {
       "t": "Planned <b>Under Hollow Hills</b> (Medium)",
       "at": 1796361845913
-    },
-    {
-      "t": "Planned <b>The Devil&#39;s Dandy Dogs</b> (One-Shot)",
-      "at": 1796361819942
     }
   ]
 }
