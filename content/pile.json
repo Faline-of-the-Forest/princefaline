@@ -19201,9 +19201,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "m0ahzhw6gorc",
+      "added": 1796405517912,
+      "name": "Perils & Princesses",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mou3u8b7j6l9",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Perils &amp; Princesses</b> (One-Shot)",
+      "at": 1796405517912
+    },
     {
       "t": "Planned <b>OBSCURE</b> (One-Shot)",
       "at": 1796405498593
@@ -19519,10 +19537,6 @@
     {
       "t": "Planned <b>The Realm of Shadows</b> (Long)",
       "at": 1796404205706
-    },
-    {
-      "t": "Planned <b>Walker in the Wastes</b> (Epic)",
-      "at": 1796404172728
     }
   ]
 }
