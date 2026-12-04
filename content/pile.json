@@ -13940,7 +13940,7 @@
       "title": "Castle of the Silver Prince",
       "type": "Module",
       "system": "Advanced Dungeons & Dragons",
-      "engine": "Old-school d20",
+      "engine": "",
       "edition": "1e",
       "link": "",
       "desc": "Anthony Huso’s adventure in the world of Adummim, with a large castle dungeon that serves as the centerpiece of a campaign.",
@@ -17819,6 +17819,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Castle of the Silver Prince</b>",
+      "at": 1796402327450
+    },
+    {
       "t": "Planned <b>Adeptus Evangelion</b> (Long)",
       "at": 1796402302851
     },
@@ -18133,10 +18137,6 @@
     {
       "t": "Planned <b>A Familiar Tower</b> (One-Shot)",
       "at": 1796360509507
-    },
-    {
-      "t": "Planned <b>Dolmenwood</b> (Epic)",
-      "at": 1796360443818
     }
   ]
 }
