@@ -18909,9 +18909,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "mskuh6flc1kn",
+      "added": 1796405301239,
+      "name": "HOUNDs",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ro4yj6dqc9xj",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>HOUNDs</b> (One-Shot)",
+      "at": 1796405301239
+    },
     {
       "t": "Planned <b>Honey Heist</b> (One-Shot)",
       "at": 1796405298134
@@ -19227,10 +19245,6 @@
     {
       "t": "Edited <b>BREAK!!</b>",
       "at": 1796403799659
-    },
-    {
-      "t": "Planned <b>Bounty Head Bebop</b> (Long)",
-      "at": 1796403777729
     }
   ]
 }
