@@ -18853,9 +18853,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "fznfoihbbgc2",
+      "added": 1796405273714,
+      "name": "Hellriders",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1fxxhcuz3zsf",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Hellriders</b> (One-Shot)",
+      "at": 1796405273714
+    },
     {
       "t": "Edited <b>Hellriders</b>",
       "at": 1796405269589
@@ -19171,10 +19189,6 @@
     {
       "t": "Edited <b>Call of Cthulhu: 5th Edition</b>",
       "at": 1796403599609
-    },
-    {
-      "t": "Edited <b>Miskatonic University: The University Guide Book</b>",
-      "at": 1796403573990
     }
   ]
 }
