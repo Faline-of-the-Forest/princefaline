@@ -19247,9 +19247,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "nwh6oaothsfw",
+      "added": 1796405569340,
+      "name": "Scene Thieves",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3q7hi0hzkgw0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Scene Thieves</b> (One-Shot)",
+      "at": 1796405569340
+    },
     {
       "t": "Planned <b>RAD</b> (One-Shot)",
       "at": 1796405555727
@@ -19565,10 +19583,6 @@
     {
       "t": "Planned <b>Delta Green: Countdown</b> (Long)",
       "at": 1796404324811
-    },
-    {
-      "t": "Edited <b>Delta Green</b>",
-      "at": 1796404296741
     }
   ]
 }
