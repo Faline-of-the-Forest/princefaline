@@ -6330,7 +6330,7 @@
       "edition": "v1",
       "link": "https://tartetatinmj.itch.io/castlevanilla",
       "desc": "Dans Castlevanilla, les joueuses incarnent des servantes monstrueuses, s’occupant de maintenir en état le manoir hanté de leur Maître.",
-      "img": "https://img.itch.zone/aW1hZ2UvMzkyNzQ2NC8yMzQ2MzA1OS5qcGc=/original/hidpPx.jpg",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCG26rWR1gPdRXTp1tnWsl5gA95unwMP9UTc_bo3VoiQ&s",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -18549,6 +18549,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Castlevanilla</b>",
+      "at": 1796404653662
+    },
+    {
       "t": "Planned <b>The Haunting</b> (One-Shot)",
       "at": 1796404606472
     },
@@ -18863,10 +18867,6 @@
     {
       "t": "Planned <b>All Flesh Must Be Eaten</b> (One-Shot)",
       "at": 1796402537757
-    },
-    {
-      "t": "Edited <b>Coffee Break of the Living Dead</b>",
-      "at": 1796402529545
     }
   ]
 }
