@@ -4990,9 +4990,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "wd0lpsdfm8ki",
+      "added": 1796360427234,
+      "name": "The Laundry",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l792tan1jz06",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Laundry</b> (Long)",
+      "at": 1796360427234
+    },
     {
       "t": "Planned <b>Outgunned Adventure</b> (Short)",
       "at": 1796360405949
@@ -5308,10 +5326,6 @@
     {
       "t": "Added <b>The Phantom Gambit</b>",
       "at": 1796317107236
-    },
-    {
-      "t": "Added <b>A Time of Knight</b>",
-      "at": 1796317034847
     }
   ]
 }
