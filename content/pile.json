@@ -18513,9 +18513,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "dljnwz17x05i",
+      "added": 1796404599558,
+      "name": "Mortal Coils",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "yuivl4lukdsj",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mortal Coils</b> (Short)",
+      "at": 1796404599558
+    },
     {
       "t": "Edited <b>Mortal Coils</b>",
       "at": 1796404582075
@@ -18831,10 +18853,6 @@
     {
       "t": "Edited <b>All Flesh Must Be Eaten</b>",
       "at": 1796402494490
-    },
-    {
-      "t": "Edited <b>Castle of the Silver Prince</b>",
-      "at": 1796402351975
     }
   ]
 }
