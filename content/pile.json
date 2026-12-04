@@ -5088,9 +5088,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "kxj93lekqmmk",
+      "added": 1796360632076,
+      "name": "The Year of the Goat",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "8k8wny9jy7zj",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Year of the Goat</b> (Long)",
+      "at": 1796360632076
+    },
     {
       "t": "Planned <b>Hood: The Legend of Sherwood</b> (Long)",
       "at": 1796360596921
@@ -5405,10 +5427,6 @@
     },
     {
       "t": "Assigned <b>Across the Stars</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>A Time of Knight</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
