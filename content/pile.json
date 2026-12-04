@@ -17981,9 +17981,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "1jgkure8zxl3",
+      "added": 1796403056583,
+      "name": "No Soul Left Behind",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "korzy4yqnjqf",
+          "role": "core"
+        },
+        {
+          "id": "efok9y9rt9nq",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>No Soul Left Behind</b> (Long)",
+      "at": 1796403056583
+    },
     {
       "t": "Planned <b>Battle School</b> (Medium)",
       "at": 1796403010363
@@ -18294,10 +18316,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>One Night at the Shelterwood Inn</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>His Arrival Was Foretold</b>",
       "at": 1796361129607
     },
     {
