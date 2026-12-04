@@ -18793,6 +18793,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Everyone Is John</b> to <b>All Bets Off</b>",
+      "at": 1796405197600
+    },
+    {
       "t": "Planned <b>ECO MOFOS!!</b> (One-Shot)",
       "at": 1796405178668
     },
@@ -19107,10 +19111,6 @@
     {
       "t": "Edited <b>Caligaes&#39; XENO</b>",
       "at": 1796403354405
-    },
-    {
-      "t": "Passed on <b>Blood Brothers 2</b> — Uncle Timothy&#39;s Will (from #1) was  disappointing",
-      "at": 1796403316793
     }
   ]
 }
