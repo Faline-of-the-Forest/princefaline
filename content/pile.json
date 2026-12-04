@@ -17879,9 +17879,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "611pwh1rsq2f",
+      "added": 1796402720247,
+      "name": "Armour Astir: Advent",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ymeo4ucsetht",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Armour Astir: Advent</b> (Medium)",
+      "at": 1796402720247
+    },
     {
       "t": "Edited <b>Armour Astir: Advent</b>",
       "at": 1796402701736
@@ -18197,10 +18215,6 @@
     {
       "t": "Planned <b>The Ocean Game</b> (Medium)",
       "at": 1796360975181
-    },
-    {
-      "t": "Planned <b>France Occulte</b> (Long)",
-      "at": 1796360901863
     }
   ]
 }
