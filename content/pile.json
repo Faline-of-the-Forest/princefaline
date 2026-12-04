@@ -3963,7 +3963,7 @@
       "title": "Chorogaiden: Sunflower",
       "type": "Supplement",
       "system": "Chorogaiden",
-      "engine": "NeonRot Pool",
+      "engine": "",
       "edition": "",
       "link": "https://neon-rot.itch.io/chorogaiden-sunflower",
       "desc": "CHOROGAIDEN: Sunflower (ひまわり) is the first large-scale expansion to Chorogaiden, adding several already pre-made investigations inspired by harvest horror.",
@@ -18609,6 +18609,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chorogaiden: Sunflower</b>",
+      "at": 1796404878136
+    },
+    {
       "t": "Edited <b>Chorogaiden: Omens</b>",
       "at": 1796404873044
     },
@@ -18923,10 +18927,6 @@
     {
       "t": "Planned <b>Badger + Coyote</b> (One-Shot)",
       "at": 1796402881255
-    },
-    {
-      "t": "Edited <b>Badger + Coyote</b>",
-      "at": 1796402878165
     }
   ]
 }
