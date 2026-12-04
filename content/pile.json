@@ -5148,9 +5148,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lr37p764sw9q",
+      "added": 1796360737886,
+      "name": "ElfQuest",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7681oq8ytvt8",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>ElfQuest</b> (Long)",
+      "at": 1796360737886
+    },
     {
       "t": "Planned <b>Twilight Sword</b> (Long)",
       "at": 1796360710742
@@ -5465,10 +5483,6 @@
     },
     {
       "t": "Assigned <b>Operation Cold Iron</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Intercontinental Adventures: Factions in Action Vol. 2</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
