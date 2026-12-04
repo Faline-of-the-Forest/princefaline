@@ -18175,9 +18175,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "3mmzkl4v9wbe",
+      "added": 1796403521498,
+      "name": "Poisoned Soup",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "1rrlgvt722lu",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Poisoned Soup</b> (One-Shot)",
+      "at": 1796403521498
+    },
     {
       "t": "Planned <b>Mountains of Madness by Madara Usi</b> (One-Shot)",
       "at": 1796403493434
@@ -18493,10 +18515,6 @@
     {
       "t": "Planned <b>Symbaroum</b> (Epic)",
       "at": 1796361745568
-    },
-    {
-      "t": "Planned <b>RuneQuest</b> (Epic)",
-      "at": 1796361728895
     }
   ]
 }
