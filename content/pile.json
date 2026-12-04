@@ -5248,9 +5248,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "yeo6614nxzd9",
+      "added": 1796360975181,
+      "name": "The Ocean Game",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "nj2i0t1panb6",
+          "role": "core"
+        },
+        {
+          "id": "o0srie2uiutp",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Ocean Game</b> (Medium)",
+      "at": 1796360975181
+    },
     {
       "t": "Planned <b>France Occulte</b> (Long)",
       "at": 1796360901863
@@ -5565,10 +5587,6 @@
     },
     {
       "t": "Assigned <b>Adventures in Angel Grove</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>A Jump Through Time</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
