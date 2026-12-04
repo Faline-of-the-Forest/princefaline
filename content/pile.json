@@ -4714,6 +4714,10 @@
         {
           "id": "kobz436iudvd",
           "role": "core"
+        },
+        {
+          "id": "sxoa7elid5p9",
+          "role": "supp"
         }
       ]
     },
@@ -4821,6 +4825,10 @@
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>BESM Fourth Edition</b> to <b>Big Eyes, Small Mouth</b>",
+      "at": 1796360020188
+    },
     {
       "t": "Planned <b>Blue Rose</b> (Long)",
       "at": 1796360009769
@@ -5136,10 +5144,6 @@
     {
       "t": "Added <b>Operation Cold Iron</b>",
       "at": 1796316674096
-    },
-    {
-      "t": "Added <b>Hawk’s Personnel Files</b>",
-      "at": 1796316615881
     }
   ]
 }
