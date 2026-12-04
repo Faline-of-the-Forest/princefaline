@@ -9,7 +9,10 @@
       "rt": "04:00",
       "campaignSlug": "",
       "slug": "the-haunting-of-castle-ravenloft",
-      "ed": "1e"
+      "ed": "1e",
+      "materials": [
+        "Knave"
+      ]
     },
     {
       "n": 2,
