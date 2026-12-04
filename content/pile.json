@@ -18881,9 +18881,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "f58wi7e4btzb",
+      "added": 1796405291399,
+      "name": "HOME - Mech x Kaiju Mapmaking RPG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "rhf4kz4htege",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>HOME - Mech x Kaiju Mapmaking RPG</b> (One-Shot)",
+      "at": 1796405291399
+    },
     {
       "t": "Planned <b>Hieronymus: Garden of Earthly Delights Edition</b> (One-Shot)",
       "at": 1796405288421
@@ -19199,10 +19217,6 @@
     {
       "t": "Edited <b>Bounty Head Bebop</b>",
       "at": 1796403752091
-    },
-    {
-      "t": "Planned <b>Beyond the Mountains of Madness</b> (Long)",
-      "at": 1796403644738
     }
   ]
 }
