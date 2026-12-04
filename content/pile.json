@@ -18369,9 +18369,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "893uy47rpgn6",
+      "added": 1796404247682,
+      "name": "Berlin: The Wicked City",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "p3g17y1ov89r",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Berlin: The Wicked City</b> (Long)",
+      "at": 1796404247682
+    },
     {
       "t": "Planned <b>The Realm of Shadows</b> (Long)",
       "at": 1796404205706
@@ -18687,10 +18709,6 @@
     {
       "t": "Edited <b>Alice Is Missing</b>",
       "at": 1796401815811
-    },
-    {
-      "t": "Planned <b>a loud noise in a quiet place</b> (One-Shot)",
-      "at": 1796401731675
     }
   ]
 }
