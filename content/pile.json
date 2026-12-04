@@ -4762,9 +4762,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "fy1bj7o1bpmu",
+      "added": 1796359936134,
+      "name": "Dead of Night",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gv1kpa0wn2p7",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dead of Night</b> (One-Shot)",
+      "at": 1796359936134
+    },
     {
       "t": "Planned <b>Witch: The Road to Lindisfarne</b> (One-Shot)",
       "at": 1796359919456
@@ -5080,10 +5098,6 @@
     {
       "t": "Added <b>Quartermaster’s Guide to Gear</b>",
       "at": 1796316486483
-    },
-    {
-      "t": "Added <b>Cobra Codex</b>",
-      "at": 1796316442067
     }
   ]
 }
