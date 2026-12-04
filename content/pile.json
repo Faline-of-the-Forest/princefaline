@@ -3974,7 +3974,11 @@
       "ownLinks": {
         "itch.io": "https://neon-rot.itch.io/chorogaiden-sunflower"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "I prefer base CHOROGAIDEN",
+        "at": 1796404888726
+      }
     },
     {
       "id": "0a3rvwlsf4wb",
@@ -18609,6 +18613,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Chorogaiden: Sunflower</b> — I prefer base CHOROGAIDEN",
+      "at": 1796404888726
+    },
+    {
       "t": "Edited <b>Chorogaiden: Sunflower</b>",
       "at": 1796404878136
     },
@@ -18923,10 +18931,6 @@
     {
       "t": "Planned <b>Band of Blades</b> (Long)",
       "at": 1796402950228
-    },
-    {
-      "t": "Planned <b>Badger + Coyote</b> (One-Shot)",
-      "at": 1796402881255
     }
   ]
 }
