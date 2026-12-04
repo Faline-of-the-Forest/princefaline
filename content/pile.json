@@ -5568,9 +5568,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9z3x279dc27n",
+      "added": 1796361632051,
+      "name": "Legacy: Rhapsody of Blood",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "425ns7dt8dh8",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Legacy: Rhapsody of Blood</b> (Medium)",
+      "at": 1796361632051
+    },
     {
       "t": "Planned <b>Memento Mori</b> (Short)",
       "at": 1796361611783
@@ -5886,10 +5904,6 @@
     {
       "t": "Planned <b>Blood Borg</b> (One-Shot)",
       "at": 1796359333196
-    },
-    {
-      "t": "Marked <b>Star Crossed</b> read",
-      "at": 1796358842094
     }
   ]
 }
