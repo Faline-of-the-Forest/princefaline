@@ -446,7 +446,10 @@
       "rt": "05:52",
       "campaignSlug": "",
       "slug": "mutantpocalypse-are-we-not-men",
-      "ed": "2e"
+      "ed": "2e",
+      "materials": [
+        "Monster of the Week"
+      ]
     },
     {
       "n": 45,
