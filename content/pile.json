@@ -7580,11 +7580,11 @@
       "title": "Dungeons & Dragons",
       "type": "Core Rulebook",
       "system": "Dungeons & Dragons",
-      "engine": "Chainmail (optional)",
-      "edition": "OD&D",
+      "engine": "",
+      "edition": "0e",
       "link": "https://drive.google.com/file/d/1EF8vv_l5-OkVJnTSR3gP4JIBwV5J8YBu/view?usp=drive_link",
       "desc": "The original fantasy roleplaying rules in three booklets covering characters and magic, monsters and treasure, and dungeon and wilderness adventures.",
-      "img": "https://www.acaeum.com/indexes/rulebooks/scans/book1v1.jpg",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT03gL4rz0UBpEaIHwABZYb8JUh1cxFRZpbw1LPmMn3_w&s=10",
       "own": [
         "Google Drive"
       ],
@@ -18747,6 +18747,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Dungeons &amp; Dragons</b>",
+      "at": 1796405124645
+    },
+    {
       "t": "Planned <b>Don&#39;t Rest Your Head</b> (Short)",
       "at": 1796405088263
     },
@@ -19061,10 +19065,6 @@
     {
       "t": "Assigned <b>Blood Brothers</b> to <b>Uncle Timothy&#39;s Will</b>",
       "at": 1796403288047
-    },
-    {
-      "t": "Planned <b>Bunnies &amp; Burrows</b> (One-Shot)",
-      "at": 1796403273758
     }
   ]
 }
