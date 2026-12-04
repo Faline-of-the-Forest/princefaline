@@ -12763,7 +12763,7 @@
       "edition": "",
       "link": "",
       "desc": "A superhero role-playing game with point-built characters, customizable powers, and comic-book combat.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ5qPNoEPYfjR_vihqav4IhHtxxe2XC0_ncdE9VKfkcQ&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -19371,6 +19371,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Champions</b>",
+      "at": 1796416129390
+    },
+    {
       "t": "Planned <b>Chains of Gaelia</b> (Medium)",
       "at": 1796416088504
     },
@@ -19685,10 +19689,6 @@
     {
       "t": "Passed on <b>Akuma: Labyrinth of the Mind</b> — Enough CBR+PNK",
       "at": 1796404705329
-    },
-    {
-      "t": "Passed on <b>CBR+PNK: WONDERLAND</b> — Enough CBR+PNK",
-      "at": 1796404690809
     }
   ]
 }
