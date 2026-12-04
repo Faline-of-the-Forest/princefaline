@@ -4400,7 +4400,11 @@
       "ownLinks": {
         "itch.io": "https://emanoelmelo.itch.io/weird"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404733746
+      }
     },
     {
       "id": "udtapdw9nfia",
@@ -18579,6 +18583,18 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>+Weird</b> — Enough CBR+PNK",
+      "at": 1796404733746
+    },
+    {
+      "t": "Assigned <b>CBR+PNK Core</b> to <b>Mind the Gap</b>",
+      "at": 1796404730155
+    },
+    {
+      "t": "Assigned <b>CBR+PNK Core</b> to <b>PRDTR</b>",
+      "at": 1796404730155
+    },
+    {
       "t": "Assigned <b>Mind the Gap</b> to <b>Mind the Gap</b>",
       "at": 1796404722070
     },
@@ -18885,18 +18901,6 @@
     {
       "t": "Planned <b>Angel</b> (Long)",
       "at": 1796402680365
-    },
-    {
-      "t": "Edited <b>Angel Roleplaying Game</b>",
-      "at": 1796402667296
-    },
-    {
-      "t": "Passed on <b>Apothecaria</b> — Journaling game",
-      "at": 1796402648569
-    },
-    {
-      "t": "Edited <b>Apothecaria</b>",
-      "at": 1796402631034
     }
   ]
 }
