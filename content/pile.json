@@ -5266,9 +5266,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "azxdozwayhv5",
+      "added": 1796360999153,
+      "name": "Gothic by Gaslight",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "wlfrjxusj25b",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Gothic by Gaslight</b> (Short)",
+      "at": 1796360999153
+    },
     {
       "t": "Planned <b>The Ocean Game</b> (Medium)",
       "at": 1796360975181
@@ -5583,10 +5605,6 @@
     },
     {
       "t": "Assigned <b>Beneath the Helmet</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Adventures in Angel Grove</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
