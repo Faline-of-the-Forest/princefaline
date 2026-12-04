@@ -3503,6 +3503,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "fl22hqfbyby3",
+      "added": 1796342515707,
+      "title": "Blood Borg",
+      "type": "Core Rulebook",
+      "system": "Blood Borg",
+      "engine": "Borg",
+      "edition": "",
+      "link": "http://worldchampgameco.itch.io/bloodborg/download/WDT8VUuYlHM1jIKfPfje_oe4S_Q2_bSasKrNF_F1",
+      "desc": "Blood Borg is a gutter punk vampiric tabletop rpg for 2+ players including a gamemaster. Run through the sewers, copy your magic zines, and drain all the human sheep around you in the decrepit city of Scab.",
+      "img": "https://img.itch.zone/aW1hZ2UvMzAwOTI1NS8xNzk5NTgwOC5wbmc=/347x500/%2F9NG45.png",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -4589,6 +4604,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>Blood Borg</b>",
+      "at": 1796342515707
+    },
+    {
       "t": "Added <b>Star Crossed</b>",
       "at": 1796342376302
     },
@@ -4903,10 +4922,6 @@
     {
       "t": "Planned <b>They Came From...</b> (One-Shot)",
       "at": 1796315003966
-    },
-    {
-      "t": "Planned <b>The Zorcerer of Zo</b> (One-Shot)",
-      "at": 1796314961884
     }
   ]
 }
