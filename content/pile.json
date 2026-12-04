@@ -5129,7 +5129,7 @@
       "title": "Caligaes' XENO",
       "type": "Core Rulebook",
       "system": "Caligaes' XENO",
-      "engine": "3d4",
+      "engine": "",
       "edition": "1e",
       "link": "https://caligaes.itch.io/caligaesxeno",
       "desc": "a Mexican minimalist TTRPG in which players take on the role of a terrifying alien creature sent to Earth to atone for their sins.",
@@ -18147,6 +18147,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Caligaes&#39; XENO</b>",
+      "at": 1796403354405
+    },
+    {
       "t": "Passed on <b>Blood Brothers 2</b> — Uncle Timothy&#39;s Will (from #1) was  disappointing",
       "at": 1796403316793
     },
@@ -18461,10 +18465,6 @@
     {
       "t": "Planned <b>Legacy: Rhapsody of Blood</b> (Medium)",
       "at": 1796361632051
-    },
-    {
-      "t": "Planned <b>Memento Mori</b> (Short)",
-      "at": 1796361611783
     }
   ]
 }
