@@ -4776,9 +4776,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "s2tm2qp0cc7o",
+      "added": 1796359965396,
+      "name": "Hollow Earth Expedition",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "k784bwcqq0u1",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Hollow Earth Expedition</b> (Medium)",
+      "at": 1796359965396
+    },
     {
       "t": "Planned <b>Dead of Night</b> (One-Shot)",
       "at": 1796359936134
@@ -5094,10 +5112,6 @@
     {
       "t": "Added <b>Ferocious Fighters: Factions in Action Vol. 1</b>",
       "at": 1796316535616
-    },
-    {
-      "t": "Added <b>Quartermaster’s Guide to Gear</b>",
-      "at": 1796316486483
     }
   ]
 }
