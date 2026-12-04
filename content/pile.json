@@ -4663,7 +4663,7 @@
       "title": "Foul Play",
       "type": "Core Rulebook",
       "system": "Foul Play",
-      "engine": "Custom card deck",
+      "engine": "",
       "edition": "1e",
       "link": "https://napel.itch.io/foul-play",
       "desc": "In this pick-up-and-play roleplaying game, 2-4 mischievous geese are out to ruin someone’s day. Scratch that: everyone’s day.",
@@ -18793,6 +18793,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Foul Play</b>",
+      "at": 1796405216362
+    },
+    {
       "t": "Assigned <b>Everyone Is John</b> to <b>All Bets Off</b>",
       "at": 1796405197600
     },
@@ -19107,10 +19111,6 @@
     {
       "t": "Planned <b>Caligaes&#39; XENO</b> (One-Shot)",
       "at": 1796403358050
-    },
-    {
-      "t": "Edited <b>Caligaes&#39; XENO</b>",
-      "at": 1796403354405
     }
   ]
 }
