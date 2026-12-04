@@ -4688,9 +4688,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "e8epsqxf83xz",
+      "added": 1796359768055,
+      "name": "Buffy",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "05bxrtj0t03i",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Buffy</b> (Long)",
+      "at": 1796359768055
+    },
     {
       "t": "Planned <b>Dead Inside</b> (Short)",
       "at": 1796359750485
@@ -5006,10 +5024,6 @@
     {
       "t": "Added <b>Danger at Dinobot Island</b>",
       "at": 1796316317372
-    },
-    {
-      "t": "Added <b>A Beacon of Hope</b>",
-      "at": 1796316248972
     }
   ]
 }
