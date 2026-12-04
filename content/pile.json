@@ -3567,7 +3567,11 @@
       "ownLinks": {
         "itch.io": "https://mythworks.itch.io/cbrpnk-wonderland"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Enough CBR+PNK",
+        "at": 1796404690809
+      }
     },
     {
       "id": "k6akkb7wyw0m",
@@ -18563,6 +18567,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>CBR+PNK: WONDERLAND</b> — Enough CBR+PNK",
+      "at": 1796404690809
+    },
+    {
       "t": "Planned <b>Castlevanilla</b> (One-Shot)",
       "at": 1796404657637
     },
@@ -18877,10 +18885,6 @@
     {
       "t": "Edited <b>Alma Mater</b>",
       "at": 1796402571822
-    },
-    {
-      "t": "Assigned <b>Coffee Break of the Living Dead</b> to <b>All Flesh Must Be Eaten</b>",
-      "at": 1796402547769
     }
   ]
 }
