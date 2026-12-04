@@ -18083,9 +18083,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "70283xcm3dla",
+      "added": 1796403217294,
+      "name": "Bone Bout: A Game of Boxing Skeletons",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "h7qhx7hoabx4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Bone Bout: A Game of Boxing Skeletons</b> (One-Shot)",
+      "at": 1796403217294
+    },
     {
       "t": "Planned <b>Blue Planet</b> (Long)",
       "at": 1796403209103
@@ -18401,10 +18419,6 @@
     {
       "t": "Planned <b>Dishonored</b> (Medium)",
       "at": 1796361362794
-    },
-    {
-      "t": "Planned <b>Be Like a Cat</b> (One-Shot)",
-      "at": 1796361343244
     }
   ]
 }
