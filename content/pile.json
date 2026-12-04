@@ -6607,11 +6607,11 @@
       "title": "1978: The Night They Came Home",
       "type": "Core Rulebook",
       "system": "1978: The Night They Came Home",
-      "engine": "Playing cards",
+      "engine": "",
       "edition": "",
       "link": "https://worldchampgameco.itch.io/1978",
       "desc": "a fateful showdown between Survivor (a clever and resilient person caught up in horrifying circumstances) and Slasher (a legendary force of evil).",
-      "img": "https://img.itch.zone/aW1hZ2UvMjI3NDYxMC8xMzQ3NTg4My5qcGc=/original/aNNtYI.jpg",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2utMviNxy9LwyN8cvCI1LvI2sg12rFWbeQmQliJ23LQ&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -17695,6 +17695,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>1978: The Night They Came Home</b>",
+      "at": 1796401383462
+    },
+    {
       "t": "Removed <b>Something Rotten in Kislev</b>",
       "at": 1796400563291
     },
@@ -18009,10 +18013,6 @@
     {
       "t": "Planned <b>Blue Rose</b> (Long)",
       "at": 1796360009769
-    },
-    {
-      "t": "Planned <b>The Strange</b> (Long)",
-      "at": 1796359980902
     }
   ]
 }
