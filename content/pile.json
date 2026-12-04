@@ -18041,9 +18041,55 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "1fbl9n9j379r",
+      "added": 1796403209103,
+      "name": "Blue Planet",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "t83u2bk90zhe",
+          "role": "core"
+        },
+        {
+          "id": "zfa1pvjfw2nr",
+          "role": "core"
+        },
+        {
+          "id": "h7ivajgov54u",
+          "role": "core"
+        },
+        {
+          "id": "hv7rsbrugwz1",
+          "role": "supp"
+        },
+        {
+          "id": "13k1f5o4qh11",
+          "role": "supp"
+        },
+        {
+          "id": "yo4pt0gjw017",
+          "role": "supp"
+        },
+        {
+          "id": "l6npkqp0jy45",
+          "role": "supp"
+        },
+        {
+          "id": "27dxp4cds376",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Blue Planet</b> (Long)",
+      "at": 1796403209103
+    },
     {
       "t": "Edited <b>Blue Planet</b>",
       "at": 1796403179461
@@ -18359,10 +18405,6 @@
     {
       "t": "Planned <b>Be Like a Cat</b> (One-Shot)",
       "at": 1796361343244
-    },
-    {
-      "t": "Planned <b>Last Arc: Tactics Analogue</b> (Epic)",
-      "at": 1796361285908
     }
   ]
 }
