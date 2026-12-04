@@ -6689,11 +6689,11 @@
       "title": "Chains of Gaelia",
       "type": "Core Rulebook",
       "system": "Chains of Gaelia",
-      "engine": "Custom rules / Tarot karma",
+      "engine": "",
       "edition": "Quickstart",
       "link": "https://chains-of-gaelia.itch.io/chains-of-gaelia",
       "desc": "Chains of Gaelia is an independent dark fantasy TTRPG, set in a macabre baroque setting inspired by gothic and lovecraftian horror",
-      "img": "https://img.itch.zone/aW1hZ2UvMjk4MDg1Mi8yMTM1MTU0MC5wbmc=/original/AG%2BIcQ.png",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKrXWWuTajqBHhxRLSO7L43Qp21ADjDDzmvHgXcNOCoA&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -19357,6 +19357,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chains of Gaelia</b>",
+      "at": 1796416077303
+    },
+    {
       "t": "Planned <b>Chain×Link</b> (One-Shot)",
       "at": 1796416035400
     },
@@ -19671,10 +19675,6 @@
     {
       "t": "Planned <b>Castlevanilla</b> (One-Shot)",
       "at": 1796404657637
-    },
-    {
-      "t": "Edited <b>Castlevanilla</b>",
-      "at": 1796404653662
     }
   ]
 }
