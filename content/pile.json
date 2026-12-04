@@ -12384,7 +12384,7 @@
       "edition": "",
       "link": "",
       "desc": "An All Flesh Must Be Eaten scenario from Eden Studios for a short zombie-horror session.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvhTNGA_pOFOmKDCE0z0SuazYoEVEsM0Wn2LYjTHXMjQ&s=10",
       "own": [],
       "ownLinks": {},
       "read": false
@@ -17819,6 +17819,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Coffee Break of the Living Dead</b>",
+      "at": 1796402529545
+    },
+    {
       "t": "Edited <b>All Flesh Must Be Eaten</b>",
       "at": 1796402494490
     },
@@ -18133,10 +18137,6 @@
     {
       "t": "Planned <b>Planet of the Apes</b> (Medium)",
       "at": 1796360575581
-    },
-    {
-      "t": "Planned <b>Voidheart Symphony</b> (Medium)",
-      "at": 1796360557926
     }
   ]
 }
