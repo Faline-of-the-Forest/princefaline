@@ -17827,11 +17827,19 @@
         {
           "id": "585ly0pwra9t",
           "role": "core"
+        },
+        {
+          "id": "phr3ay28c2of",
+          "role": "supp"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Coffee Break of the Living Dead</b> to <b>All Flesh Must Be Eaten</b>",
+      "at": 1796402547769
+    },
     {
       "t": "Planned <b>All Flesh Must Be Eaten</b> (One-Shot)",
       "at": 1796402537757
@@ -18147,10 +18155,6 @@
     {
       "t": "Planned <b>The Year of the Goat</b> (Long)",
       "at": 1796360632076
-    },
-    {
-      "t": "Planned <b>Hood: The Legend of Sherwood</b> (Long)",
-      "at": 1796360596921
     }
   ]
 }
