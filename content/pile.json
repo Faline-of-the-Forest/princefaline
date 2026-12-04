@@ -17705,9 +17705,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pipa7vgg75zs",
+      "added": 1796401714456,
+      "name": "1978: The Night They Came Home",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lbkrc95s79jm",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>1978: The Night They Came Home</b> (One-Shot)",
+      "at": 1796401714456
+    },
     {
       "t": "Planned <b>.dungeon</b> (Short)",
       "at": 1796401500350
@@ -18023,10 +18041,6 @@
     {
       "t": "Assigned <b>The Between: The Nutcracker</b> to <b>The Between</b>",
       "at": 1796360103979
-    },
-    {
-      "t": "Planned <b>The Dare</b> (One-Shot)",
-      "at": 1796360038411
     }
   ]
 }
