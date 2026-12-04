@@ -5722,9 +5722,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "wlj0uk71im6e",
+      "added": 1796361937862,
+      "name": "Warhammer Fantasy",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "htk1h6w7uazd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Warhammer Fantasy</b> (Epic)",
+      "at": 1796361937862
+    },
     {
       "t": "Planned <b>Trinity Continuum</b> (Long)",
       "at": 1796361918437
@@ -6040,10 +6058,6 @@
     {
       "t": "Planned <b>Big Eyes, Small Mouth</b> (Long)",
       "at": 1796359793120
-    },
-    {
-      "t": "Planned <b>Buffy</b> (Long)",
-      "at": 1796359768055
     }
   ]
 }
