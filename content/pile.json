@@ -18387,9 +18387,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "t9l9zqddq0bx",
+      "added": 1796404273197,
+      "name": "Harlem Unbound",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "zf0bp3v5v3vw",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Harlem Unbound</b> (Long)",
+      "at": 1796404273197
+    },
     {
       "t": "Planned <b>Berlin: The Wicked City</b> (Long)",
       "at": 1796404247682
@@ -18705,10 +18727,6 @@
     {
       "t": "Planned <b>Alice Is Missing</b> (One-Shot)",
       "at": 1796401825515
-    },
-    {
-      "t": "Edited <b>Alice Is Missing</b>",
-      "at": 1796401815811
     }
   ]
 }
