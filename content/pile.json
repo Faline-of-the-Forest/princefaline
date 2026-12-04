@@ -10635,7 +10635,11 @@
       "ownLinks": {
         "Google Drive": "https://drive.google.com/file/d/1ZWGVcJskwugKck2XDJ7qtsVox4GITCjd/view?usp=drive_link"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Good, but have no use for it",
+        "at": 1796405550170
+      }
     },
     {
       "id": "z37gi1e8x00v",
@@ -19233,6 +19237,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Primetime Adventures</b> — Good, but have no use for it",
+      "at": 1796405550170
+    },
+    {
       "t": "Planned <b>Perfect Draw!</b> (One-Shot)",
       "at": 1796405535103
     },
@@ -19547,10 +19555,6 @@
     {
       "t": "Planned <b>Harlem Unbound</b> (Long)",
       "at": 1796404273197
-    },
-    {
-      "t": "Planned <b>Berlin: The Wicked City</b> (Long)",
-      "at": 1796404247682
     }
   ]
 }
