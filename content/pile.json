@@ -18111,9 +18111,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "kstrhu8b4agy",
+      "added": 1796403259906,
+      "name": "Brave Zenith",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zokwxwsnwrn9",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Brave Zenith</b> (One-Shot)",
+      "at": 1796403259906
+    },
     {
       "t": "Edited <b>Brave Zenith</b>",
       "at": 1796403256261
@@ -18429,10 +18447,6 @@
     {
       "t": "Planned <b>The Flood</b> (Long)",
       "at": 1796361478600
-    },
-    {
-      "t": "Planned <b>Cyberpunk RED</b> (Epic)",
-      "at": 1796361432326
     }
   ]
 }
