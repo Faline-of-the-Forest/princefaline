@@ -18027,9 +18027,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "wmgwevl61u67",
+      "added": 1796403145471,
+      "name": "BLOODSPRINT X",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "81unfhjjn251",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>BLOODSPRINT X</b> (One-Shot)",
+      "at": 1796403145471
+    },
     {
       "t": "Edited <b>BLOODSPRINT X</b>",
       "at": 1796403136742
@@ -18345,10 +18363,6 @@
     {
       "t": "Planned <b>Cryo Drakus</b> (Short)",
       "at": 1796361229583
-    },
-    {
-      "t": "Planned <b>Level One Realms</b> (Short)",
-      "at": 1796361200410
     }
   ]
 }
