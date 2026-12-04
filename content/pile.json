@@ -18445,9 +18445,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "5d3ntwawtbi5",
+      "added": 1796404427645,
+      "name": "Tales of the Sleepless City",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "s86kkkun290z",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Tales of the Sleepless City</b> (Medium)",
+      "at": 1796404427645
+    },
     {
       "t": "Planned <b>Horror on the Orient Express</b> (Long)",
       "at": 1796404368529
@@ -18763,10 +18785,6 @@
     {
       "t": "Edited <b>Eyes of the Stone Thief</b>",
       "at": 1796402006234
-    },
-    {
-      "t": "Edited <b>13th Age</b>",
-      "at": 1796401964834
     }
   ]
 }
