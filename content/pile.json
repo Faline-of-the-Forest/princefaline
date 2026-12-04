@@ -12603,7 +12603,7 @@
       "type": "Module",
       "system": "Call of Cthulhu",
       "engine": "Basic Roleplaying",
-      "edition": "5.5e",
+      "edition": "5e",
       "link": "",
       "desc": "A Pagan Publishing anthology of Call of Cthulhu investigations from several authors.",
       "img": "https://imgv2-1-f.scribdassets.com/img/document/569666880/original/b74134d10e/1?v=1",
@@ -18517,6 +18517,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Mortal Coils</b>",
+      "at": 1796404582075
+    },
+    {
       "t": "Planned <b>Grace Under Pressure</b> (One-Shot)",
       "at": 1796404561974
     },
@@ -18831,10 +18835,6 @@
     {
       "t": "Edited <b>Castle of the Silver Prince</b>",
       "at": 1796402351975
-    },
-    {
-      "t": "Edited <b>Castle of the Silver Prince</b>",
-      "at": 1796402327450
     }
   ]
 }
