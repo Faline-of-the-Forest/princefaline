@@ -18463,9 +18463,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "fr7wxf89uqh3",
+      "added": 1796404493703,
+      "name": "The Things We Leave Behind",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "lfau1204u5uv",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Things We Leave Behind</b> (Medium)",
+      "at": 1796404493703
+    },
     {
       "t": "Edited <b>The Things We Leave Behind</b>",
       "at": 1796404461858
@@ -18781,10 +18803,6 @@
     {
       "t": "Edited <b>Adeptus Evangelion: GM Book</b>",
       "at": 1796402163636
-    },
-    {
-      "t": "Planned <b>Eyes of the Stone Thief</b> (Epic)",
-      "at": 1796402032140
     }
   ]
 }
