@@ -5762,6 +5762,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>DC20 Core Rules</b> to <b>Hollowed Roots</b>",
+      "at": 1796362012868
+    },
+    {
       "t": "Planned <b>The Longest Night</b> (One-Shot)",
       "at": 1796361999765
     },
@@ -6076,10 +6080,6 @@
     {
       "t": "Planned <b>Dead of Night</b> (One-Shot)",
       "at": 1796359936134
-    },
-    {
-      "t": "Planned <b>Witch: The Road to Lindisfarne</b> (One-Shot)",
-      "at": 1796359919456
     }
   ]
 }
