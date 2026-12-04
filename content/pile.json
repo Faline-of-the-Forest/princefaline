@@ -17911,9 +17911,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7n5wg2kov20r",
+      "added": 1796402829051,
+      "name": "Atomic Robo",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tnuepu05o9fn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Atomic Robo</b> (Medium)",
+      "at": 1796402829051
+    },
     {
       "t": "Edited <b>Atomic Robo: The Roleplaying Game</b>",
       "at": 1796402811716
@@ -18229,10 +18247,6 @@
     {
       "t": "Planned <b>At the Gates</b> (Long)",
       "at": 1796361080372
-    },
-    {
-      "t": "Planned <b>Death City</b> (Long)",
-      "at": 1796361061019
     }
   ]
 }
