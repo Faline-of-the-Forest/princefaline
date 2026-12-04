@@ -18247,9 +18247,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9sjn7vuyho63",
+      "added": 1796403884187,
+      "name": "Breakfast Cult",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mfd3icnabrty",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Breakfast Cult</b> (One-Shot)",
+      "at": 1796403884187
+    },
     {
       "t": "Planned <b>BREAK!!</b> (Long)",
       "at": 1796403840031
@@ -18565,10 +18583,6 @@
     {
       "t": "Planned <b>The Longest Night</b> (One-Shot)",
       "at": 1796361999765
-    },
-    {
-      "t": "Passed on <b>Strange Adventures: Volume Two</b> — Not interested in running this material",
-      "at": 1796361980904
     }
   ]
 }
