@@ -7042,11 +7042,11 @@
       "title": "Adeptus Evangelion: GM Book",
       "type": "Core Rulebook",
       "system": "Adeptus Evangelion",
-      "engine": "AdEva v3 (d100)",
-      "edition": "3e Beta 05",
+      "engine": "",
+      "edition": "3e",
       "link": "https://drive.google.com/file/d/1Qjcq8nNXpg4OYzPFz0S2BQCKJIJ878XJ/view?usp=drive_link",
       "desc": "Game Master guidance for running an Evangelion campaign, with tools for creating Angels, developing plots, and planning scenarios.",
-      "img": "",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmvDKva9qRQ1eKJhFrDAlM52hwoHgAMdRHu8UedM58nA&s",
       "own": [
         "Google Drive"
       ],
@@ -17801,6 +17801,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Adeptus Evangelion: GM Book</b>",
+      "at": 1796402163636
+    },
+    {
       "t": "Planned <b>Eyes of the Stone Thief</b> (Epic)",
       "at": 1796402032140
     },
@@ -18115,10 +18119,6 @@
     {
       "t": "Planned <b>Outgunned Adventure</b> (Short)",
       "at": 1796360405949
-    },
-    {
-      "t": "Planned <b>Candela Obscura</b> (Short)",
-      "at": 1796360371880
     }
   ]
 }
