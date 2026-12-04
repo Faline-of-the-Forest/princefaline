@@ -5638,9 +5638,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "3l6mjyz8g36u",
+      "added": 1796361819942,
+      "name": "The Devil's Dandy Dogs",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "niiwe5aiat39",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Devil&#39;s Dandy Dogs</b> (One-Shot)",
+      "at": 1796361819942
+    },
     {
       "t": "Planned <b>Symbaroum</b> (Epic)",
       "at": 1796361745568
@@ -5956,10 +5974,6 @@
     {
       "t": "Assigned <b>Strange Adventures: Volume One</b> to <b>Strange Adventures!</b>",
       "at": 1796359485099
-    },
-    {
-      "t": "Passed on <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> — I like the concept, but I won&#39;t have the opportunity to play this",
-      "at": 1796359470916
     }
   ]
 }
