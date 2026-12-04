@@ -4962,9 +4962,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "e9xm6b5xl1uw",
+      "added": 1796360371880,
+      "name": "Candela Obscura",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0ehwdm3zul9h",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Candela Obscura</b> (Short)",
+      "at": 1796360371880
+    },
     {
       "t": "Planned <b>The Bride of Pendle</b> (Short)",
       "at": 1796360352959
@@ -5280,10 +5298,6 @@
     {
       "t": "Added <b>A Glutton for Punishment</b>",
       "at": 1796317007832
-    },
-    {
-      "t": "Added <b>Adventures in Angel Grove</b>",
-      "at": 1796316981304
     }
   ]
 }
