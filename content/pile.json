@@ -6536,7 +6536,7 @@
       "title": "Battle School",
       "type": "Core Rulebook",
       "system": "Battle School",
-      "engine": "Entwine",
+      "engine": "",
       "edition": "",
       "link": "https://andrewbeauman.itch.io/battle-school",
       "desc": "You are a child, raised to be the perfect soldier, and everything they tell you is a lie.",
@@ -17971,6 +17971,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Battle School</b>",
+      "at": 1796402991550
+    },
+    {
       "t": "Planned <b>Band of Blades</b> (Long)",
       "at": 1796402950228
     },
@@ -18284,10 +18288,6 @@
     },
     {
       "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>Bound by the Raven</b>",
-      "at": 1796361129607
-    },
-    {
-      "t": "Assigned <b>Liminal Horror Deluxe Edition</b> to <b>The Chair</b>",
       "at": 1796361129607
     }
   ]
