@@ -3502,7 +3502,7 @@
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr6gfnsuVR9lygCgfWPMuFS9t5jozl_-99Y2paAwEkJg&s=10",
       "own": [],
       "ownLinks": {},
-      "read": false
+      "read": true
     },
     {
       "id": "fl22hqfbyby3",
@@ -4604,6 +4604,10 @@
   ],
   "log": [
     {
+      "t": "Marked <b>Star Crossed</b> read",
+      "at": 1796358842094
+    },
+    {
       "t": "Marked <b>Star Crossed</b> unread",
       "at": 1796358838227
     },
@@ -4918,10 +4922,6 @@
     {
       "t": "Planned <b>XII: Inner Demons</b> (One-Shot)",
       "at": 1796315510442
-    },
-    {
-      "t": "Edited <b>Kamigakari: God Hunters</b>",
-      "at": 1796315372547
     }
   ]
 }
