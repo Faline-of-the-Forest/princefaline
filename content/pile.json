@@ -7247,7 +7247,11 @@
       "ownLinks": {
         "Google Drive": "https://drive.google.com/file/d/1_pDKjYT3jKPKGkMrXhh77lKGXW4FPR0i/view?usp=drive_link"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Uncle Timothy's Will (from #1) was  disappointing",
+        "at": 1796403316793
+      }
     },
     {
       "id": "pnj41lpiy93a",
@@ -18143,6 +18147,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Blood Brothers 2</b> — Uncle Timothy&#39;s Will (from #1) was  disappointing",
+      "at": 1796403316793
+    },
+    {
       "t": "Assigned <b>Blood Brothers</b> to <b>Uncle Timothy&#39;s Will</b>",
       "at": 1796403288047
     },
@@ -18457,10 +18465,6 @@
     {
       "t": "Planned <b>Memento Mori</b> (Short)",
       "at": 1796361611783
-    },
-    {
-      "t": "Planned <b>Goblin Quest</b> (One-Shot)",
-      "at": 1796361578444
     }
   ]
 }
