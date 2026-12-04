@@ -5694,9 +5694,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "i9nt5akghs20",
+      "added": 1796361898824,
+      "name": "The Witcher",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5z01addc8m1g",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Witcher</b> (Long)",
+      "at": 1796361898824
+    },
     {
       "t": "Planned <b>Tidal Blades</b> (Long)",
       "at": 1796361883453
@@ -6012,10 +6030,6 @@
     {
       "t": "Planned <b>Dead Inside</b> (Short)",
       "at": 1796359750485
-    },
-    {
-      "t": "Planned <b>Chill</b> (Short)",
-      "at": 1796359705608
     }
   ]
 }
