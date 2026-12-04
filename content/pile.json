@@ -4492,6 +4492,10 @@
         {
           "id": "ltp8k102hmo7",
           "role": "core"
+        },
+        {
+          "id": "i87v3cku0q66",
+          "role": "supp"
         }
       ]
     },
@@ -4844,6 +4848,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>The Between: The Nutcracker</b> to <b>The Between</b>",
+      "at": 1796360103979
+    },
+    {
       "t": "Planned <b>The Dare</b> (One-Shot)",
       "at": 1796360038411
     },
@@ -5158,10 +5166,6 @@
     {
       "t": "Removed <b>Yesterday to Today</b>",
       "at": 1796316744808
-    },
-    {
-      "t": "Added <b>The Emerald Oubliette</b>",
-      "at": 1796316701396
     }
   ]
 }
