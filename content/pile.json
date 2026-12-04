@@ -17833,9 +17833,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "l5c27880pr0v",
+      "added": 1796402581519,
+      "name": "Alma Mater",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9vgbqympfsh6",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Alma Mater</b> (One-Shot)",
+      "at": 1796402581519
+    },
     {
       "t": "Edited <b>Alma Mater</b>",
       "at": 1796402571822
@@ -18151,10 +18169,6 @@
     {
       "t": "Planned <b>Replicant Rebellion</b> (Long)",
       "at": 1796360677940
-    },
-    {
-      "t": "Planned <b>Carry-On</b> (Short)",
-      "at": 1796360654240
     }
   ]
 }
