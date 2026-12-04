@@ -5326,9 +5326,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "mbu4kz5808j8",
+      "added": 1796361080372,
+      "name": "At the Gates",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "oq6zg7x3f3qm",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>At the Gates</b> (Long)",
+      "at": 1796361080372
+    },
     {
       "t": "Planned <b>Death City</b> (Long)",
       "at": 1796361061019
@@ -5643,10 +5661,6 @@
     },
     {
       "t": "Assigned <b>Hawk’s Personnel Files</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>Ferocious Fighters: Factions in Action Vol. 1</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
