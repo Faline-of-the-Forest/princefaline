@@ -5480,9 +5480,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "flgmcxsz7s3q",
+      "added": 1796361432326,
+      "name": "Cyberpunk RED",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "o3gr20xwp7qn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Cyberpunk RED</b> (Epic)",
+      "at": 1796361432326
+    },
     {
       "t": "Planned <b>Doctor Who</b> (Long)",
       "at": 1796361408947
@@ -5798,10 +5816,6 @@
     {
       "t": "Added <b>Star Crossed</b>",
       "at": 1796342376302
-    },
-    {
-      "t": "Marked <b>Oni</b> read",
-      "at": 1796342293960
     }
   ]
 }
