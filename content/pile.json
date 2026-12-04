@@ -3548,7 +3548,11 @@
       "ownLinks": {
         "itch.io": "https://boyproblems.itch.io/in-case-of-an-emergency"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Don't like this type of system",
+        "at": 1796405344688
+      }
     },
     {
       "id": "lt2ckiv8u1ju",
@@ -18955,6 +18959,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>In Case of an Emergency</b> — Don&#39;t like this type of system",
+      "at": 1796405344688
+    },
+    {
       "t": "Assigned <b>i&#39;m sorry did you say street magic</b> to <b>Vasca Villa</b>",
       "at": 1796405329920
     },
@@ -19269,10 +19277,6 @@
     {
       "t": "Planned <b>Masks of Nyarlathotep</b> (Epic)",
       "at": 1796403953301
-    },
-    {
-      "t": "Planned <b>CAIN</b> (Short)",
-      "at": 1796403912668
     }
   ]
 }
