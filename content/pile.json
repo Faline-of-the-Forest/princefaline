@@ -18531,9 +18531,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "b12z5scix5hk",
+      "added": 1796404606472,
+      "name": "The Haunting",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pfntp4j2wr6g",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Haunting</b> (One-Shot)",
+      "at": 1796404606472
+    },
     {
       "t": "Planned <b>Mortal Coils</b> (Short)",
       "at": 1796404599558
@@ -18849,10 +18867,6 @@
     {
       "t": "Edited <b>Coffee Break of the Living Dead</b>",
       "at": 1796402529545
-    },
-    {
-      "t": "Edited <b>All Flesh Must Be Eaten</b>",
-      "at": 1796402494490
     }
   ]
 }
