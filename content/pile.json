@@ -4870,9 +4870,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "0y9knr4bgs6b",
+      "added": 1796360172707,
+      "name": "Cowboy Bebop RPG",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "it3nm10p03r0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Cowboy Bebop RPG</b> (Medium)",
+      "at": 1796360172707
+    },
     {
       "t": "Planned <b>Action Flicks</b> (One-Shot)",
       "at": 1796360134891
@@ -5188,10 +5206,6 @@
     {
       "t": "Removed <b>Catch a Falling Starscream</b>",
       "at": 1796316749277
-    },
-    {
-      "t": "Removed <b>Winner’s Cup</b>",
-      "at": 1796316747132
     }
   ]
 }
