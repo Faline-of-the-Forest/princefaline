@@ -18405,9 +18405,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qwybfn9er45n",
+      "added": 1796404324811,
+      "name": "Delta Green: Countdown",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "0wfz4lnh2mgy",
+          "role": "supp"
+        },
+        {
+          "id": "vrzoupbpjbbx",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Delta Green: Countdown</b> (Long)",
+      "at": 1796404324811
+    },
     {
       "t": "Edited <b>Delta Green</b>",
       "at": 1796404296741
@@ -18723,10 +18749,6 @@
     {
       "t": "Planned <b>10,000 Swords Against Heaven</b> (Long)",
       "at": 1796401924337
-    },
-    {
-      "t": "Planned <b>[BXLLET&gt;</b> (Short)",
-      "at": 1796401893443
     }
   ]
 }
