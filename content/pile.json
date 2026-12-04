@@ -4944,9 +4944,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "dsxwfitokn9b",
+      "added": 1796360352959,
+      "name": "The Bride of Pendle",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "vqjb9dtth98d",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>The Bride of Pendle</b> (Short)",
+      "at": 1796360352959
+    },
     {
       "t": "Assigned <b>Rock Gods &amp; Road Trips</b> to <b>Scion</b>",
       "at": 1796360330522
@@ -5262,10 +5284,6 @@
     {
       "t": "Added <b>Adventures in Angel Grove</b>",
       "at": 1796316981304
-    },
-    {
-      "t": "Added <b>Through the Shattered Grid</b>",
-      "at": 1796316931302
     }
   ]
 }
