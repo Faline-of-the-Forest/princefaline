@@ -5254,7 +5254,11 @@
       "ownLinks": {
         "itch.io": "https://blackwellwriter.itch.io/apothecaria"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "Journaling game",
+        "at": 1796402648569
+      }
     },
     {
       "id": "j3mtb3s0rwf0",
@@ -17865,6 +17869,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Apothecaria</b> — Journaling game",
+      "at": 1796402648569
+    },
+    {
       "t": "Edited <b>Apothecaria</b>",
       "at": 1796402631034
     },
@@ -18179,10 +18187,6 @@
     {
       "t": "Planned <b>Adventures in Ank-Morpork</b> (Short)",
       "at": 1796360813915
-    },
-    {
-      "t": "Planned <b>The Horror</b> (One-Shot)",
-      "at": 1796360781045
     }
   ]
 }
