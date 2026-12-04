@@ -18803,9 +18803,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "i6g2cekcaj2s",
+      "added": 1796405230612,
+      "name": "Rules to the Game of Dungeon",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yued2t37tqaq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Rules to the Game of Dungeon</b> (One-Shot)",
+      "at": 1796405230612
+    },
     {
       "t": "Planned <b>Foul Play</b> (One-Shot)",
       "at": 1796405224267
@@ -19121,10 +19139,6 @@
     {
       "t": "Planned <b>Mountains of Madness by Madara Usi</b> (One-Shot)",
       "at": 1796403493434
-    },
-    {
-      "t": "Edited <b>Mountains of Madness: The Madara Usi Collection</b>",
-      "at": 1796403458236
     }
   ]
 }
