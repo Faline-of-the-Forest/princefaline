@@ -4674,9 +4674,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "on7vkyvy7qdx",
+      "added": 1796359750485,
+      "name": "Dead Inside",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qkig5q29v1za",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Dead Inside</b> (Short)",
+      "at": 1796359750485
+    },
     {
       "t": "Planned <b>Chill</b> (Short)",
       "at": 1796359705608
@@ -4992,10 +5010,6 @@
     {
       "t": "Added <b>A Beacon of Hope</b>",
       "at": 1796316248972
-    },
-    {
-      "t": "Added <b>The Time is Now</b>",
-      "at": 1796316215500
     }
   ]
 }
