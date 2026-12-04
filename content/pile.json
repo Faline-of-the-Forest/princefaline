@@ -7420,7 +7420,7 @@
       "edition": "1e",
       "link": "https://drive.google.com/file/d/1V3F-mLmhmRzSiYobddK1TW-JgrvKDqzi/view?usp=drive_link",
       "desc": "A horror roleplaying game in which members of the secret organization SAVE investigate and confront supernatural threats.",
-      "img": "https://lh3.googleusercontent.com/ci/AL18g_RO76c4sZOtGfDKKfBPVL9gWWFCvXmwKsfYSeuJo6b1o7SbyzecOKrso3EeVTDIGK-h-nouK_AH",
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_NR0IteVtPIuY2P0qyFH6xp8q97dOu79ZGpNuamWVvA&s",
       "own": [
         "Google Drive"
       ],
@@ -18587,6 +18587,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Chill: Adventures Into the Unknown</b>",
+      "at": 1796404775191
+    },
+    {
       "t": "Passed on <b>BASILISK</b> — Enough CBR+PNK",
       "at": 1796404747433
     },
@@ -18901,10 +18905,6 @@
     {
       "t": "Edited <b>Ashen Stars</b>",
       "at": 1796402744673
-    },
-    {
-      "t": "Planned <b>Armour Astir: Advent</b> (Medium)",
-      "at": 1796402720247
     }
   ]
 }
