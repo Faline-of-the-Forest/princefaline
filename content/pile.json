@@ -5230,9 +5230,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "j8zdfo62wesn",
+      "added": 1796360901863,
+      "name": "France Occulte",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "b5ob51j5scph",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>France Occulte</b> (Long)",
+      "at": 1796360901863
+    },
     {
       "t": "Planned <b>Torque Borg</b> (One-Shot)",
       "at": 1796360877989
@@ -5547,10 +5569,6 @@
     },
     {
       "t": "Assigned <b>A Jump Through Time</b> to <b>Hasbro All-Stars</b>",
-      "at": 1796318094200
-    },
-    {
-      "t": "Assigned <b>A Beacon of Hope</b> to <b>Hasbro All-Stars</b>",
       "at": 1796318094200
     }
   ]
