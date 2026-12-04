@@ -17691,9 +17691,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "4zgrw8x92kse",
+      "added": 1796401500350,
+      "name": ".dungeon",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wsj1h61kz2ov",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>.dungeon</b> (Short)",
+      "at": 1796401500350
+    },
     {
       "t": "Edited <b>.dungeon//remastered</b>",
       "at": 1796401474284
@@ -18009,10 +18027,6 @@
     {
       "t": "Planned <b>The Dare</b> (One-Shot)",
       "at": 1796360038411
-    },
-    {
-      "t": "Assigned <b>BESM Fourth Edition</b> to <b>Big Eyes, Small Mouth</b>",
-      "at": 1796360020188
     }
   ]
 }
