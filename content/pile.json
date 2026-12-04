@@ -19339,9 +19339,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "o1cmmcc7q43s",
+      "added": 1796416035400,
+      "name": "Chain×Link",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2b5zn04de7ll",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Chain×Link</b> (One-Shot)",
+      "at": 1796416035400
+    },
     {
       "t": "Edited <b>Chain×Link</b>",
       "at": 1796416030850
@@ -19657,10 +19675,6 @@
     {
       "t": "Edited <b>Castlevanilla</b>",
       "at": 1796404653662
-    },
-    {
-      "t": "Planned <b>The Haunting</b> (One-Shot)",
-      "at": 1796404606472
     }
   ]
 }
