@@ -18261,9 +18261,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pfs3cesria58",
+      "added": 1796403912668,
+      "name": "CAIN",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "p84u1j6m67bu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>CAIN</b> (Short)",
+      "at": 1796403912668
+    },
     {
       "t": "Planned <b>Breakfast Cult</b> (One-Shot)",
       "at": 1796403884187
@@ -18579,10 +18597,6 @@
     {
       "t": "Assigned <b>DC20 Core Rules</b> to <b>Hollowed Roots</b>",
       "at": 1796362012868
-    },
-    {
-      "t": "Planned <b>The Longest Night</b> (One-Shot)",
-      "at": 1796361999765
     }
   ]
 }
