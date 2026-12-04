@@ -462,7 +462,10 @@
       "rt": "05:15",
       "campaignSlug": "",
       "slug": "le-r-veil-du-manoir-willowby",
-      "ed": "2e"
+      "ed": "2e",
+      "materials": [
+        "Knave 2e"
+      ]
     },
     {
       "n": 47,
