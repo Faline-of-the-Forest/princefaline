@@ -18157,9 +18157,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "80ogkuup9anu",
+      "added": 1796403493434,
+      "name": "Mountains of Madness by Madara Usi",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "prtuj7zj5sla",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Mountains of Madness by Madara Usi</b> (One-Shot)",
+      "at": 1796403493434
+    },
     {
       "t": "Edited <b>Mountains of Madness: The Madara Usi Collection</b>",
       "at": 1796403458236
@@ -18475,10 +18497,6 @@
     {
       "t": "Planned <b>RuneQuest</b> (Epic)",
       "at": 1796361728895
-    },
-    {
-      "t": "Planned <b>Savage Rifts</b> (Epic)",
-      "at": 1796361707199
     }
   ]
 }
