@@ -19159,9 +19159,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6bl59p7xf00w",
+      "added": 1796405439200,
+      "name": "THE GAS STATION",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "27k30utlrj9u",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>THE GAS STATION</b> (One-Shot)",
+      "at": 1796405439200
+    },
     {
       "t": "Planned <b>Lasers &amp; Feelings</b> (One-Shot)",
       "at": 1796405432188
@@ -19477,10 +19495,6 @@
     {
       "t": "Planned <b>Day of the Beast</b> (Epic)",
       "at": 1796404084266
-    },
-    {
-      "t": "Edited <b>The Day of the Beast</b>",
-      "at": 1796404032044
     }
   ]
 }
