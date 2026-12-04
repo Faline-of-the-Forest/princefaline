@@ -10066,7 +10066,7 @@
       "added": 1796395370550,
       "title": "Atomic Robo: The Roleplaying Game",
       "type": "Core Rulebook",
-      "system": "Atomic Robo",
+      "system": "Atomic Robo RPG",
       "engine": "Fate Core",
       "edition": "",
       "link": "https://drive.google.com/file/d/1816keaDHXU9EfZlMMy41E8DX5URwBiJQ/view?usp=drive_link",
@@ -17915,6 +17915,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Atomic Robo: The Roleplaying Game</b>",
+      "at": 1796402811716
+    },
+    {
       "t": "Planned <b>The Justice Trade</b> (Medium)",
       "at": 1796402787041
     },
@@ -18229,10 +18233,6 @@
     {
       "t": "Planned <b>Death City</b> (Long)",
       "at": 1796361061019
-    },
-    {
-      "t": "Planned <b>Return of the Living Dead</b> (Short)",
-      "at": 1796361039007
     }
   ]
 }
