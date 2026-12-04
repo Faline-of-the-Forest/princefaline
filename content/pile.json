@@ -18197,9 +18197,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "oyqher39cjeq",
+      "added": 1796403644738,
+      "name": "Beyond the Mountains of Madness",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9kosd5jdb3uy",
+          "role": "core"
+        },
+        {
+          "id": "333o6zfnb7r1",
+          "role": "supp"
+        },
+        {
+          "id": "qp4s9q81yg7z",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Beyond the Mountains of Madness</b> (Long)",
+      "at": 1796403644738
+    },
     {
       "t": "Edited <b>Call of Cthulhu: 5th Edition</b>",
       "at": 1796403599609
@@ -18515,10 +18541,6 @@
     {
       "t": "Planned <b>Tidal Blades</b> (Long)",
       "at": 1796361883453
-    },
-    {
-      "t": "Planned <b>The Misty Isles</b> (Medium)",
-      "at": 1796361863138
     }
   ]
 }
