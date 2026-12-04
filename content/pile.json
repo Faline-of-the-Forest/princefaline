@@ -5032,9 +5032,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "zgqhx252oj3m",
+      "added": 1796360534194,
+      "name": "Cats! The Conspurracy",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "u6h7m11e85f2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Cats! The Conspurracy</b> (One-Shot)",
+      "at": 1796360534194
+    },
     {
       "t": "Planned <b>A Familiar Tower</b> (One-Shot)",
       "at": 1796360509507
@@ -5350,10 +5368,6 @@
     {
       "t": "Added <b>Dark Skies Over Equestria</b>",
       "at": 1796317240024
-    },
-    {
-      "t": "Added <b>Story of the Seasons</b>",
-      "at": 1796317187006
     }
   ]
 }
