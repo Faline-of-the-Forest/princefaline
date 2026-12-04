@@ -4976,9 +4976,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "kqlrpwl2ls59",
+      "added": 1796360405949,
+      "name": "Outgunned Adventure",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qrnlx4svrh4s",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Outgunned Adventure</b> (Short)",
+      "at": 1796360405949
+    },
     {
       "t": "Planned <b>Candela Obscura</b> (Short)",
       "at": 1796360371880
@@ -5294,10 +5312,6 @@
     {
       "t": "Added <b>A Time of Knight</b>",
       "at": 1796317034847
-    },
-    {
-      "t": "Added <b>A Glutton for Punishment</b>",
-      "at": 1796317007832
     }
   ]
 }
