@@ -18275,9 +18275,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "u4p7gjx1j5hx",
+      "added": 1796403953301,
+      "name": "Masks of Nyarlathotep",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wd2scys1rpzs",
+          "role": "core"
+        },
+        {
+          "id": "mfi8a7elp6tn",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Masks of Nyarlathotep</b> (Epic)",
+      "at": 1796403953301
+    },
     {
       "t": "Planned <b>CAIN</b> (Short)",
       "at": 1796403912668
@@ -18593,10 +18615,6 @@
     {
       "t": "Imported <b>712</b> materials from a spreadsheet",
       "at": 1796395734550
-    },
-    {
-      "t": "Assigned <b>DC20 Core Rules</b> to <b>Hollowed Roots</b>",
-      "at": 1796362012868
     }
   ]
 }
