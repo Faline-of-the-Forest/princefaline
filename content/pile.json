@@ -5589,7 +5589,7 @@
       "title": "Brave Zenith",
       "type": "Core Rulebook",
       "system": "Brave Zenith",
-      "engine": "2d6 + modifiers",
+      "engine": "",
       "edition": "",
       "link": "https://roll4tarrasque.itch.io/brave-zenith",
       "desc": "Brave Zenith is a post-fantasy tabletop RPG, set in a world inspired by Brazilian culture and long summer nights playing JRPGs on a pirated PS1.",
@@ -18115,6 +18115,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Brave Zenith</b>",
+      "at": 1796403256261
+    },
+    {
       "t": "Planned <b>Born To Die</b> (One-Shot)",
       "at": 1796403249961
     },
@@ -18429,10 +18433,6 @@
     {
       "t": "Planned <b>Cyberpunk RED</b> (Epic)",
       "at": 1796361432326
-    },
-    {
-      "t": "Planned <b>Doctor Who</b> (Long)",
-      "at": 1796361408947
     }
   ]
 }
