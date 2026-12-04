@@ -18013,9 +18013,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "tyuwv0v613nb",
+      "added": 1796403111095,
+      "name": "Blades in the Dark",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "dbsnfu60hx81",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Blades in the Dark</b> (Long)",
+      "at": 1796403111095
+    },
     {
       "t": "Edited <b>Blades in the Dark</b>",
       "at": 1796403093354
@@ -18331,10 +18349,6 @@
     {
       "t": "Planned <b>Witching Hour</b> (One-Shot)",
       "at": 1796361169367
-    },
-    {
-      "t": "Planned <b>4D Mixtape</b> (One-Shot)",
-      "at": 1796361153156
     }
   ]
 }
