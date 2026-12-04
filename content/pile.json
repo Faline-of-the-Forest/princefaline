@@ -5552,7 +5552,11 @@
       "ownLinks": {
         "itch.io": "https://neon-rot.itch.io/chorogaiden-all-hallow-eve"
       },
-      "read": false
+      "read": false,
+      "pass": {
+        "why": "I prefer base CHOROGAIDEN",
+        "at": 1796404896233
+      }
     },
     {
       "id": "vglakzdjiq5f",
@@ -18617,6 +18621,10 @@
   ],
   "log": [
     {
+      "t": "Passed on <b>Chorogaiden: All Hallow Eve</b> — I prefer base CHOROGAIDEN",
+      "at": 1796404896233
+    },
+    {
       "t": "Passed on <b>Chorogaiden: Omens</b> — I prefer base CHOROGAIDEN",
       "at": 1796404892484
     },
@@ -18931,10 +18939,6 @@
     {
       "t": "Planned <b>Battle School</b> (Medium)",
       "at": 1796403010363
-    },
-    {
-      "t": "Edited <b>Battle School</b>",
-      "at": 1796402991550
     }
   ]
 }
