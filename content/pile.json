@@ -5624,9 +5624,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8g3jpr7tehsw",
+      "added": 1796361745568,
+      "name": "Symbaroum",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "loby5m0lipjo",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Symbaroum</b> (Epic)",
+      "at": 1796361745568
+    },
     {
       "t": "Planned <b>RuneQuest</b> (Epic)",
       "at": 1796361728895
@@ -5942,10 +5960,6 @@
     {
       "t": "Passed on <b>Jonathan Frakes Wants Your Attention, And You Must Not Give It To Him</b> — I like the concept, but I won&#39;t have the opportunity to play this",
       "at": 1796359470916
-    },
-    {
-      "t": "Assigned <b>Oni</b> to <b>ONI</b>",
-      "at": 1796359419562
     }
   ]
 }
