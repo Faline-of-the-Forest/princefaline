@@ -12350,7 +12350,7 @@
       "title": "13th Age",
       "type": "Core Rulebook",
       "system": "13th Age",
-      "engine": "d20 System",
+      "engine": "Archmage Engine",
       "edition": "1e",
       "link": "",
       "desc": "A fantasy RPG that combines d20 tactical combat with backgrounds, character-defining traits, and relationships with powerful Icons.",
@@ -17783,6 +17783,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>13th Age</b>",
+      "at": 1796401951087
+    },
+    {
       "t": "Planned <b>10,000 Swords Against Heaven</b> (Long)",
       "at": 1796401924337
     },
@@ -18097,10 +18101,6 @@
     {
       "t": "Planned <b>Ultraviolet Grasslands</b> (Long)",
       "at": 1796360256677
-    },
-    {
-      "t": "Planned <b>Twilight: 2000</b> (Long)",
-      "at": 1796360241232
     }
   ]
 }
