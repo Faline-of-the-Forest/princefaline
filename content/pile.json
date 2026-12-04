@@ -18701,9 +18701,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "fejrebii6xto",
+      "added": 1796405063100,
+      "name": "Desperation",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "29gb00uz7764",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Desperation</b> (One-Shot)",
+      "at": 1796405063100
+    },
     {
       "t": "Edited <b>Desperation</b>",
       "at": 1796405059312
@@ -19019,10 +19037,6 @@
     {
       "t": "Edited <b>Brave Zenith</b>",
       "at": 1796403256261
-    },
-    {
-      "t": "Planned <b>Born To Die</b> (One-Shot)",
-      "at": 1796403249961
     }
   ]
 }
