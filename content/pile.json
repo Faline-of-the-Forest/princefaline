@@ -17747,9 +17747,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "cgm95zphb03n",
+      "added": 1796401893443,
+      "name": "[BXLLET>",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7p5ltf661rnm",
+          "role": "core"
+        },
+        {
+          "id": "vq9ynhfbb8ev",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>[BXLLET&gt;</b> (Short)",
+      "at": 1796401893443
+    },
     {
       "t": "Planned <b>Alice Is Missing</b> (One-Shot)",
       "at": 1796401825515
@@ -18065,10 +18087,6 @@
     {
       "t": "Planned <b>The Ghosts of El Paso</b> (Long)",
       "at": 1796360218909
-    },
-    {
-      "t": "Planned <b>Broken Tales</b> (Medium)",
-      "at": 1796360201215
     }
   ]
 }
