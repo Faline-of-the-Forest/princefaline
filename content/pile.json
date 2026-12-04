@@ -5410,9 +5410,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "93ywvohp4n4k",
+      "added": 1796361285908,
+      "name": "Last Arc: Tactics Analogue",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "h1m7sybgbnr8",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Last Arc: Tactics Analogue</b> (Epic)",
+      "at": 1796361285908
+    },
     {
       "t": "Planned <b>Flesh</b> (Medium)",
       "at": 1796361254594
@@ -5728,10 +5746,6 @@
     {
       "t": "Added <b>Asher’s Ridge</b>",
       "at": 1796342175282
-    },
-    {
-      "t": "Edited <b>Oni</b>",
-      "at": 1796342014331
     }
   ]
 }
