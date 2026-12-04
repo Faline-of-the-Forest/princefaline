@@ -6493,7 +6493,7 @@
       "title": "DAWN: The RPG",
       "type": "Core Rulebook",
       "system": "DAWN",
-      "engine": "DAWN",
+      "engine": "",
       "edition": "",
       "link": "https://joel-happyhil.itch.io/dawn",
       "desc": "DAWN is a grid-based, combat-focused, setting-agnostic tabletop roleplaying game (or TTRPG), inspired by a wide range of battle manga, anime, and tactical video games.",
@@ -18691,6 +18691,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>DAWN: The RPG</b>",
+      "at": 1796405024228
+    },
+    {
       "t": "Planned <b>Dating.sim</b> (One-Shot)",
       "at": 1796405016998
     },
@@ -19005,10 +19009,6 @@
     {
       "t": "Planned <b>Blue Planet</b> (Long)",
       "at": 1796403209103
-    },
-    {
-      "t": "Edited <b>Blue Planet</b>",
-      "at": 1796403179461
     }
   ]
 }
