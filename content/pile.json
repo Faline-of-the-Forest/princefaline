@@ -19173,9 +19173,27 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7kdmrtr1g5gz",
+      "added": 1796405492915,
+      "name": "NIGHTHAWKS",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "jrc7cfu68s26",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>NIGHTHAWKS</b> (One-Shot)",
+      "at": 1796405492915
+    },
     {
       "t": "Planned <b>THE GAS STATION</b> (One-Shot)",
       "at": 1796405439200
@@ -19491,10 +19509,6 @@
     {
       "t": "Planned <b>Shadows of Yog-Sothoth</b> (Long)",
       "at": 1796404126438
-    },
-    {
-      "t": "Planned <b>Day of the Beast</b> (Epic)",
-      "at": 1796404084266
     }
   ]
 }
