@@ -4408,6 +4408,10 @@
         {
           "id": "gtdk8ehkogf4",
           "role": "core"
+        },
+        {
+          "id": "n67i3slffmzp",
+          "role": "supp"
         }
       ]
     },
@@ -4944,6 +4948,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>Rock Gods &amp; Road Trips</b> to <b>Scion</b>",
+      "at": 1796360330522
+    },
+    {
       "t": "Planned <b>Ultraviolet Grasslands</b> (Long)",
       "at": 1796360256677
     },
@@ -5258,10 +5266,6 @@
     {
       "t": "Added <b>Through the Shattered Grid</b>",
       "at": 1796316931302
-    },
-    {
-      "t": "Added <b>Beneath the Helmet</b>",
-      "at": 1796316875809
     }
   ]
 }
