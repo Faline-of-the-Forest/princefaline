@@ -10221,7 +10221,7 @@
       "title": "Don’t Rest Your Head",
       "type": "Core Rulebook",
       "system": "Don’t Rest Your Head",
-      "engine": "Discipline / Exhaustion / Madness dice pools",
+      "engine": "",
       "edition": "",
       "link": "https://drive.google.com/file/d/14_-w5uV4KTK-D4FkJCLs9Ik3-dt88lW3/view?usp=drive_link",
       "desc": "Insomniacs in the Mad City draw power from exhaustion and madness as they evade Nightmares and try to remain awake.",
@@ -18733,6 +18733,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>Don’t Rest Your Head</b>",
+      "at": 1796405074170
+    },
+    {
       "t": "Planned <b>DINOCAR</b> (One-Shot)",
       "at": 1796405067352
     },
@@ -19047,10 +19051,6 @@
     {
       "t": "Edited <b>Bunnies &amp; Burrows</b>",
       "at": 1796403270953
-    },
-    {
-      "t": "Planned <b>Brave Zenith</b> (One-Shot)",
-      "at": 1796403259906
     }
   ]
 }
