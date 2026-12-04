@@ -972,7 +972,10 @@
       "rt": "06:45",
       "campaignSlug": "",
       "slug": "baktos-terifying-cuisine",
-      "ed": "2e"
+      "ed": "2e",
+      "materials": [
+        "Knave 2e"
+      ]
     },
     {
       "n": 97,
