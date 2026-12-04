@@ -17815,9 +17815,27 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "dl2myvv6ot99",
+      "added": 1796402537757,
+      "name": "All Flesh Must Be Eaten",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "585ly0pwra9t",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>All Flesh Must Be Eaten</b> (One-Shot)",
+      "at": 1796402537757
+    },
     {
       "t": "Edited <b>Coffee Break of the Living Dead</b>",
       "at": 1796402529545
@@ -18133,10 +18151,6 @@
     {
       "t": "Planned <b>Hood: The Legend of Sherwood</b> (Long)",
       "at": 1796360596921
-    },
-    {
-      "t": "Planned <b>Planet of the Apes</b> (Medium)",
-      "at": 1796360575581
     }
   ]
 }
