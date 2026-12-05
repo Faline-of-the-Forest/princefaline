@@ -20235,9 +20235,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "tcajk0d0d5sk",
+      "added": 1796450702996,
+      "name": "KULT: Divinity Lost",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e877us4u1c6y",
+          "role": "core"
+        },
+        {
+          "id": "aaq6mun6s0iz",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>KULT: Divinity Lost</b>",
+      "at": 1796450703007
+    },
+    {
+      "t": "Planned <b>KULT: Divinity Lost</b> (Long)",
+      "at": 1796450702996
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Koriko: A Magical Year</b>",
       "at": 1796450687541
@@ -20549,14 +20575,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Despair Dilemma</b>",
       "at": 1796450404899
-    },
-    {
-      "t": "Planned <b>Despair Dilemma</b> (One-Shot)",
-      "at": 1796450404899
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Impossible Landscapes</b>",
-      "at": 1796450396716
     }
   ]
 }
