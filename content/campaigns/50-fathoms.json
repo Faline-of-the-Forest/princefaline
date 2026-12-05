@@ -5,5 +5,8 @@
   "status": "running",
   "banner": "",
   "covers": [],
-  "ed": "Deluxe"
+  "ed": "Deluxe",
+  "materials": [
+    "50 Fathoms"
+  ]
 }
