@@ -22459,9 +22459,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "vmmkh1dfsz6w",
+      "added": 1796451440936,
+      "name": "Night of Blood",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ky8b0lgw7g64",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Night of Blood</b>",
+      "at": 1796451440936
+    },
+    {
+      "t": "Planned <b>Night of Blood</b> (One-Shot)",
+      "at": 1796451440936
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Wanderhome</b>",
       "at": 1796451438124
@@ -22773,14 +22795,6 @@
     {
       "t": "Planned <b>Tenra Bansho Zero</b> (One-Shot)",
       "at": 1796451285507
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ten Candles</b>",
-      "at": 1796451284427
-    },
-    {
-      "t": "Planned <b>Ten Candles</b> (One-Shot)",
-      "at": 1796451284427
     }
   ]
 }
