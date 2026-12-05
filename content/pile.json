@@ -19549,9 +19549,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ggpixg8t5iqu",
+      "added": 1796450346534,
+      "name": "Urban Renewal",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "kexardlejnnr",
+          "role": "supp"
+        },
+        {
+          "id": "eqibfyi7yf8z",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Urban Renewal</b>",
+      "at": 1796450346534
+    },
+    {
+      "t": "Planned <b>Urban Renewal</b> (One-Shot)",
+      "at": 1796450346534
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>DAWN: The RPG</b>",
       "at": 1796450339175
@@ -19863,14 +19889,6 @@
     {
       "t": "Edited <b>DAWN: The RPG</b>",
       "at": 1796405024228
-    },
-    {
-      "t": "Planned <b>Dating.sim</b> (One-Shot)",
-      "at": 1796405016998
-    },
-    {
-      "t": "Planned <b>DAISY CHAINSAW</b> (One-Shot)",
-      "at": 1796405007097
     }
   ]
 }
