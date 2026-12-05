@@ -431,7 +431,10 @@
       "h": 3.517,
       "rt": "03:31",
       "campaignSlug": "",
-      "slug": "blood-heat-2"
+      "slug": "blood-heat-2",
+      "materials": [
+        "THEY FEED ON FEAR"
+      ]
     },
     {
       "n": 42,
