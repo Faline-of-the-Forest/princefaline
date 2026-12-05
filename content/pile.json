@@ -20395,9 +20395,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7cb1xv76eqcb",
+      "added": 1796450776283,
+      "name": "Lilancholy",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zfwimw34g7iu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Lilancholy</b>",
+      "at": 1796450776283
+    },
+    {
+      "t": "Planned <b>Lilancholy</b> (One-Shot)",
+      "at": 1796450776283
+    },
     {
       "t": "Assigned <b>3</b> materials to <b>City of Lies</b>",
       "at": 1796450773453
@@ -20709,14 +20731,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Kerberos Club</b>",
       "at": 1796450519252
-    },
-    {
-      "t": "Planned <b>The Kerberos Club</b> (Short)",
-      "at": 1796450519232
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Fabula Ultima: TTJRPG</b>",
-      "at": 1796450500373
     }
   ]
 }
