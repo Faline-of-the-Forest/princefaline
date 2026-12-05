@@ -19481,9 +19481,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "429dr2n04jqk",
+      "added": 1796450301164,
+      "name": "Night City Stories",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7cx0tm5olqlp",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
+      "at": 1796450301173
+    },
+    {
+      "t": "Planned <b>Night City Stories</b> (Medium)",
+      "at": 1796450301164
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>CY_BORG</b>",
       "at": 1796450291102
@@ -19795,14 +19817,6 @@
     {
       "t": "Passed on <b>Chorogaiden: All Hallow Eve</b> — I prefer base CHOROGAIDEN",
       "at": 1796404896233
-    },
-    {
-      "t": "Passed on <b>Chorogaiden: Omens</b> — I prefer base CHOROGAIDEN",
-      "at": 1796404892484
-    },
-    {
-      "t": "Passed on <b>Chorogaiden: Sunflower</b> — I prefer base CHOROGAIDEN",
-      "at": 1796404888726
     }
   ]
 }
