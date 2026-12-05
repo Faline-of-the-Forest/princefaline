@@ -21459,9 +21459,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "5qc7dua2mnzs",
+      "added": 1796451146488,
+      "name": "Nine Lives in the Fast Lane",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pudyy59bm9d9",
+          "role": "supp"
+        },
+        {
+          "id": "itrxkoeydgxh",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Nine Lives in the Fast Lane</b>",
+      "at": 1796451146488
+    },
+    {
+      "t": "Planned <b>Nine Lives in the Fast Lane</b> (One-Shot)",
+      "at": 1796451146488
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Songbirds</b>",
       "at": 1796451143316
@@ -21773,14 +21799,6 @@
     {
       "t": "Planned <b>Normality: A Guide for Prospective GMs</b> (One-Shot)",
       "at": 1796450923004
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Nobilis</b>",
-      "at": 1796450920966
-    },
-    {
-      "t": "Planned <b>Nobilis</b> (One-Shot)",
-      "at": 1796450920965
     }
   ]
 }
