@@ -20093,9 +20093,39 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "2irj8x37bokr",
+      "added": 1796450634027,
+      "name": "Sartar Rising",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "j4ppbrxaec50",
+          "role": "supp"
+        },
+        {
+          "id": "5y65m3m6otn4",
+          "role": "core"
+        },
+        {
+          "id": "359zdttakc0h",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>Sartar Rising</b>",
+      "at": 1796450634046
+    },
+    {
+      "t": "Planned <b>Sartar Rising</b> (Long)",
+      "at": 1796450634027
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Hell for Leather</b>",
       "at": 1796450611636
@@ -20407,14 +20437,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
       "at": 1796450311397
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
-      "at": 1796450301173
-    },
-    {
-      "t": "Planned <b>Night City Stories</b> (Medium)",
-      "at": 1796450301164
     }
   ]
 }
