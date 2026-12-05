@@ -21311,9 +21311,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ztzvekrfledl",
+      "added": 1796451087369,
+      "name": "Scion: Demigod",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ota38pa8kbq0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Scion: Demigod</b>",
+      "at": 1796451087376
+    },
+    {
+      "t": "Planned <b>Scion: Demigod</b> (Long)",
+      "at": 1796451087369
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>School Daze Bundle</b>",
       "at": 1796451083679
@@ -21625,14 +21647,6 @@
     {
       "t": "Planned <b>Mutant: Year Zero</b> (Long)",
       "at": 1796450882493
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Mechatron</b>",
-      "at": 1796450878511
-    },
-    {
-      "t": "Planned <b>Mechatron</b> (Long)",
-      "at": 1796450878503
     }
   ]
 }
