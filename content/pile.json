@@ -22403,9 +22403,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "gud38ij9sqsi",
+      "added": 1796451430050,
+      "name": "Giovanni Chronicles IV: Nuova Malattia",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1hqoc40nk0k3",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Giovanni Chronicles IV: Nuova Malattia</b>",
+      "at": 1796451430059
+    },
+    {
+      "t": "Planned <b>Giovanni Chronicles IV: Nuova Malattia</b> (Long)",
+      "at": 1796451430050
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Chicago by Night</b>",
       "at": 1796451425752
@@ -22717,14 +22739,6 @@
     {
       "t": "Planned <b>Magister Lor</b> (One-Shot)",
       "at": 1796451264980
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Lord Scurlock</b>",
-      "at": 1796451263877
-    },
-    {
-      "t": "Planned <b>Lord Scurlock</b> (One-Shot)",
-      "at": 1796451263877
     }
   ]
 }
