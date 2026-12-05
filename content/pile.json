@@ -20959,9 +20959,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "agby330ij7jt",
+      "added": 1796450985209,
+      "name": "Paris Gondo - The Life-Saving Magic of Inventorying",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "8bhe1bwb23vm",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Paris Gondo - The Life-Saving Magic of Inventorying</b>",
+      "at": 1796450985209
+    },
+    {
+      "t": "Planned <b>Paris Gondo - The Life-Saving Magic of Inventorying</b> (One-Shot)",
+      "at": 1796450985209
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Paranoia: First Edition</b>",
       "at": 1796450971285
@@ -21273,14 +21295,6 @@
     {
       "t": "Planned <b>City of Lies</b> (Epic)",
       "at": 1796450773444
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Lancer Core Book</b>",
-      "at": 1796450767121
-    },
-    {
-      "t": "Planned <b>Lancer Core Book</b> (Medium)",
-      "at": 1796450767106
     }
   ]
 }
