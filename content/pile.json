@@ -19579,9 +19579,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "e43hoc6h5zsh",
+      "added": 1796450368625,
+      "name": "Jehammed’s Will (campaign trilogy)",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l19uqj1st6mc",
+          "role": "supp"
+        },
+        {
+          "id": "z8kkjch4wy99",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Jehammed’s Will (campaign trilogy)</b>",
+      "at": 1796450368637
+    },
+    {
+      "t": "Planned <b>Jehammed’s Will (campaign trilogy)</b> (Epic)",
+      "at": 1796450368625
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Last Sons</b>",
       "at": 1796450361474
@@ -19893,14 +19919,6 @@
     {
       "t": "Planned <b>DINOCAR</b> (One-Shot)",
       "at": 1796405067352
-    },
-    {
-      "t": "Planned <b>Desperation</b> (One-Shot)",
-      "at": 1796405063100
-    },
-    {
-      "t": "Edited <b>Desperation</b>",
-      "at": 1796405059312
     }
   ]
 }
