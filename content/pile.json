@@ -20589,9 +20589,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "t81yyy60ftf2",
+      "added": 1796450826926,
+      "name": "Sturm über Mokattam",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "y2fsbshya2nv",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Sturm über Mokattam</b>",
+      "at": 1796450826935
+    },
+    {
+      "t": "Planned <b>Sturm über Mokattam</b> (Epic)",
+      "at": 1796450826926
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Smaskrifter</b>",
       "at": 1796450823927
@@ -20903,14 +20925,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Golden Sky Stories</b>",
       "at": 1796450575045
-    },
-    {
-      "t": "Planned <b>Golden Sky Stories</b> (One-Shot)",
-      "at": 1796450575045
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Goblin Errands</b>",
-      "at": 1796450573784
     }
   ]
 }
