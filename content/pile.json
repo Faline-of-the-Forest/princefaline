@@ -20047,9 +20047,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "u9h6e2eyb2wc",
+      "added": 1796450605932,
+      "name": "HârnWorld",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wbjwaor2wuow",
+          "role": "supp"
+        },
+        {
+          "id": "osm51ydrsca0",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>HârnWorld</b>",
+      "at": 1796450605952
+    },
+    {
+      "t": "Planned <b>HârnWorld</b> (Long)",
+      "at": 1796450605932
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Frandor’s Keep</b>",
       "at": 1796450600200
@@ -20361,14 +20387,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Costume Fairy Adventures</b>",
       "at": 1796450281060
-    },
-    {
-      "t": "Planned <b>Costume Fairy Adventures</b> (One-Shot)",
-      "at": 1796450281060
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Come Rain Come Shine: Dinosauria</b>",
-      "at": 1796450278322
     }
   ]
 }
