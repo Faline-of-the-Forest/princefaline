@@ -19381,9 +19381,22 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9dkg7cnujyx2",
+      "added": 1796447661446,
+      "name": "Labyrinth",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": []
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Labyrinth</b> (One-Shot)",
+      "at": 1796447661446
+    },
     {
       "t": "Edited <b>Changeling: The Dreaming 20th Anniversary Edition</b>",
       "at": 1796416234209
@@ -19699,10 +19712,6 @@
     {
       "t": "Assigned <b>Mind the Gap</b> to <b>Mind the Gap</b>",
       "at": 1796404722070
-    },
-    {
-      "t": "Passed on <b>CYBERPUNK HUNTERS</b> — Enough CBR+PNK",
-      "at": 1796404713931
     }
   ]
 }
