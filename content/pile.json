@@ -20603,9 +20603,75 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "jmhptusifvfw",
+      "added": 1796450829548,
+      "name": "Monsters! Monsters!",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "oswh8sirk4a0",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "yq2hn079fwby",
+      "added": 1796450830702,
+      "name": "Mobile Frame Zero: Firebrands",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7l096b4cq5sg",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "tg10z5jvfx8f",
+      "added": 1796450831871,
+      "name": "MIRU: An Analog Adventure Game",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "trbl5ctc17f5",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>MIRU: An Analog Adventure Game</b>",
+      "at": 1796450831871
+    },
+    {
+      "t": "Planned <b>MIRU: An Analog Adventure Game</b> (One-Shot)",
+      "at": 1796450831871
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mobile Frame Zero: Firebrands</b>",
+      "at": 1796450830702
+    },
+    {
+      "t": "Planned <b>Mobile Frame Zero: Firebrands</b> (One-Shot)",
+      "at": 1796450830702
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Monsters! Monsters!</b>",
+      "at": 1796450829548
+    },
+    {
+      "t": "Planned <b>Monsters! Monsters!</b> (One-Shot)",
+      "at": 1796450829548
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Sturm über Mokattam</b>",
       "at": 1796450826935
@@ -20901,30 +20967,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Frandor’s Keep</b>",
       "at": 1796450600200
-    },
-    {
-      "t": "Planned <b>Frandor’s Keep</b> (Long)",
-      "at": 1796450600180
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Grum Hall</b>",
-      "at": 1796450577849
-    },
-    {
-      "t": "Planned <b>Grum Hall</b> (One-Shot)",
-      "at": 1796450577849
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Green Dawn Mall</b>",
-      "at": 1796450576214
-    },
-    {
-      "t": "Planned <b>Green Dawn Mall</b> (One-Shot)",
-      "at": 1796450576214
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Golden Sky Stories</b>",
-      "at": 1796450575045
     }
   ]
 }
