@@ -21917,9 +21917,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "mqnocymmpzh0",
+      "added": 1796451301332,
+      "name": "The Lawnmower Man",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "73wcs6jclush",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Lawnmower Man</b>",
+      "at": 1796451301332
+    },
+    {
+      "t": "Planned <b>The Lawnmower Man</b> (One-Shot)",
+      "at": 1796451301332
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Laundry Roleplaying Game</b>",
       "at": 1796451298869
@@ -22231,14 +22253,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Scion: God</b>",
       "at": 1796451093663
-    },
-    {
-      "t": "Planned <b>Scion: God</b> (Long)",
-      "at": 1796451093655
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Scion: Demigod</b>",
-      "at": 1796451087376
     }
   ]
 }
