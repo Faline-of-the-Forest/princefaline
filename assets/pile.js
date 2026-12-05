@@ -514,6 +514,23 @@
   }
   /* ---------- assign: drag materials (left) onto campaigns (right) ---------- */
   var asel = {};
+  // A new campaign needs a length, so dropping on "+ New campaign" asks for it. One-shots need nothing, so they stay one drag.
+  function newCampaignFrom(ids) {
+    var len = "Short", first = mat(ids[0]).title;
+    open('<button type="button" class="x" data-close>×</button><h2>New campaign</h2><p class="pl-dim">' + ids.length + " material" + (ids.length === 1 ? "" : "s") + ' go in it.</p><div class="pl-form"><label class="f full">Name<input type="text" id="nn" value="' + esc(first) + '"></label>' +
+      '<div class="full"><span class="lbl">Planned length</span><div class="pl-chips" id="nl">' + LENGTHS.filter(function (l) { return l[0] !== "One-Shot"; }).map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + ' <span class="c">' + l[1] + "</span></button>"; }).join("") + "</div></div></div>" +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="nok">Create</button></div>');
+    $("#nl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#nl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    $("#nn").select();
+    var go = async function () {
+      var name = $("#nn").value.trim(); if (!name) { $("#nn").focus(); return; }
+      var c = { id: uid(), added: Date.now(), name: name, length: len, status: "planned", pitch: "", items: [] };
+      db.campaigns.push(c); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")");
+      close(); asel = {};
+      var n = await bulkInto(c, ids); saveSoon(); vAssign(); toast("Created “" + name + "” with " + n);
+    };
+    $("#nok").onclick = go; $("#nn").onkeydown = function (e) { if (e.key === "Enter") go(); };
+  }
   function vAssign() {
     var a = ui.a = Object.assign({ q: "", cq: "", ck: "", only: "un", type: "" }, ui.a || {});
     var pl = $("#pl-al") ? $("#pl-al").scrollTop : 0, pr = $("#pl-ar") ? $("#pl-ar").scrollTop : 0;
@@ -530,7 +547,7 @@
       (left.length ? left.map(function (m) { return '<div class="pl-arow ' + (asel[m.id] ? "on" : "") + '" draggable="true" data-id="' + m.id + '"><b>' + esc(m.title) + (m.edition ? " " + esc(m.edition) : "") + "</b><small>" + esc([m.type, m.system].filter(Boolean).join(" · ")) + "</small></div>"; }).join("") : '<div class="pl-empty">Nothing left here.</div>') + "</div></div>" +
       '<div class="pl-acol"><div class="pl-azones"><div class="pl-zone" data-new="campaign">+ New campaign<small>drop to create</small></div><div class="pl-zone" data-new="oneshot">+ New one-shot<small>drop to create</small></div></div>' +
       '<div class="pl-actl"><input type="search" id="pl-acq" placeholder="Search campaigns and one-shots…" value="' + esc(a.cq) + '"><select id="pl-ack">' + KINDS.map(function (k) { return opt(k[0], k[1], a.ck); }).join("") + '</select></div><div class="pl-alist" id="pl-ar">' +
-      right.map(function (c) { return '<div class="pl-arow pl-drop" data-c="' + c.id + '"><b>' + esc(c.name) + "</b><small>" + esc(c.site ? (c.label || "campaign") : c.length + " · " + c.status) + " · " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + "</small></div>"; }).join("") + "</div></div></div>";
+      right.map(function (c) { return '<div class="pl-arow pl-drop" data-c="' + c.id + '"><button type="button" class="pl-btn ghost pl-aedit" data-e="' + c.id + '">Edit</button><b>' + esc(c.name) + "</b><small>" + esc(c.site ? (c.label || "campaign") : c.length + " · " + c.status) + " · " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + "</small></div>"; }).join("") + "</div></div></div>";
     $("#pl-al").scrollTop = pl; $("#pl-ar").scrollTop = pr;
     $("#pl-aq").oninput = function (e) { a.q = e.target.value; var p = e.target.selectionStart; vAssign(); var n = $("#pl-aq"); n.focus(); n.setSelectionRange(p, p); };
     $("#pl-acq").oninput = function (e) { a.cq = e.target.value; var p = e.target.selectionStart; vAssign(); var n = $("#pl-acq"); n.focus(); n.setSelectionRange(p, p); };
@@ -547,6 +564,7 @@
       };
       r.ondragend = function () { r.classList.remove("drag"); };
     });
+    $$("#pl-ar .pl-aedit").forEach(function (b) { b.onclick = function (e) { e.stopPropagation(); editCampaign(camps().find(function (x) { return x.id === b.dataset.e; })); }; });
     $$("#pl-view .pl-drop, #pl-view .pl-zone").forEach(function (t) {
       t.ondragover = function (e) { e.preventDefault(); t.classList.add("over"); };
       t.ondragleave = function () { t.classList.remove("over"); };
@@ -555,8 +573,9 @@
         var ids = (e.dataTransfer.getData("text/plain") || "").split(",").filter(function (id) { return mat(id); });
         if (!ids.length) return;
         var c;
+        if (t.dataset.new === "campaign") { newCampaignFrom(ids); return; }
         if (t.dataset.new) {
-          var first = mat(ids[0]).title, one = t.dataset.new === "oneshot", len = one ? "One-Shot" : "Short";
+          var first = mat(ids[0]).title, one = true, len = "One-Shot";
           c = { id: uid(), added: Date.now(), name: first, length: len, status: "planned", pitch: "", items: [] };
           db.campaigns.push(c); addLog("Planned <b>" + esc(first) + "</b> (" + len + ")");
         } else c = camps().find(function (x) { return x.id === t.dataset.c; });
@@ -684,7 +703,7 @@
         if (c.status !== st) addLog("Now " + st + ": <b>" + esc(name) + "</b>");
         Object.assign(c, o);
       } else { db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")"); }
-      saveSoon(); close(); if (!preset) ui.view = "campaigns"; render(); toast("Campaign saved");
+      saveSoon(); close(); render(); toast("Campaign saved");
     };
   }
 
