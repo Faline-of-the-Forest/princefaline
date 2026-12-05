@@ -20207,9 +20207,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "5f45lpgycqvw",
+      "added": 1796450683676,
+      "name": "Kernel: A Tiny Mech Story",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "b6ot5bdwllkz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Kernel: A Tiny Mech Story</b>",
+      "at": 1796450683684
+    },
+    {
+      "t": "Planned <b>Kernel: A Tiny Mech Story</b> (Short)",
+      "at": 1796450683676
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Karanduun - Make God Bleed Edition</b>",
       "at": 1796450679036
@@ -20521,14 +20543,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>God&#39;s Teeth</b>",
       "at": 1796450388820
-    },
-    {
-      "t": "Planned <b>God&#39;s Teeth</b> (Long)",
-      "at": 1796450388808
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Jehammed’s Will (campaign trilogy)</b>",
-      "at": 1796450368637
     }
   ]
 }
