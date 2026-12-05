@@ -22389,9 +22389,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "5nc6t2s4sngx",
+      "added": 1796451425745,
+      "name": "Chicago by Night",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "aab1sjekbtsn",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Chicago by Night</b>",
+      "at": 1796451425752
+    },
+    {
+      "t": "Planned <b>Chicago by Night</b> (Long)",
+      "at": 1796451425745
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Transylvania Chronicles</b>",
       "at": 1796451422794
@@ -22703,14 +22725,6 @@
     {
       "t": "Planned <b>Lord Scurlock</b> (One-Shot)",
       "at": 1796451263877
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Lady Blackbird</b>",
-      "at": 1796451262910
-    },
-    {
-      "t": "Planned <b>Lady Blackbird</b> (One-Shot)",
-      "at": 1796451262910
     }
   ]
 }
