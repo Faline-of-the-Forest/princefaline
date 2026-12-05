@@ -20409,9 +20409,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ydt04xwmeulq",
+      "added": 1796450781806,
+      "name": "The Bloom",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wocveqk8hua0",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Bloom</b>",
+      "at": 1796450781814
+    },
+    {
+      "t": "Planned <b>The Bloom</b> (Long)",
+      "at": 1796450781806
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Lilancholy</b>",
       "at": 1796450776283
@@ -20723,14 +20745,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Fiasco Companion</b>",
       "at": 1796450524239
-    },
-    {
-      "t": "Planned <b>The Fiasco Companion</b> (One-Shot)",
-      "at": 1796450524239
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Kerberos Club</b>",
-      "at": 1796450519252
     }
   ]
 }
