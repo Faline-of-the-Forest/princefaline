@@ -19721,9 +19721,75 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6newq1oh8l12",
+      "added": 1796450489462,
+      "name": "Escape from Dino Island",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "p7lh2dg6sjvz",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "paf6urdl8m13",
+      "added": 1796450490759,
+      "name": "eXtreme: a 90's superhero TTRPG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "eudrqo7xzomr",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "bft6ak1e8nai",
+      "added": 1796450492394,
+      "name": "Eyes on the Prize",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q7u9u7xn0lqf",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Eyes on the Prize</b>",
+      "at": 1796450492394
+    },
+    {
+      "t": "Planned <b>Eyes on the Prize</b> (One-Shot)",
+      "at": 1796450492394
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>eXtreme: a 90&#39;s superhero TTRPG</b>",
+      "at": 1796450490759
+    },
+    {
+      "t": "Planned <b>eXtreme: a 90&#39;s superhero TTRPG</b> (One-Shot)",
+      "at": 1796450490759
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Escape from Dino Island</b>",
+      "at": 1796450489462
+    },
+    {
+      "t": "Planned <b>Escape from Dino Island</b> (One-Shot)",
+      "at": 1796450489462
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>EMERGENT</b>",
       "at": 1796450468078
@@ -20019,30 +20085,6 @@
     {
       "t": "Planned <b>Magna Veritas / In Nomine Satanis</b> (Epic)",
       "at": 1796405402420
-    },
-    {
-      "t": "Passed on <b>In Case of an Emergency</b> — Don&#39;t like this type of system",
-      "at": 1796405344688
-    },
-    {
-      "t": "Assigned <b>i&#39;m sorry did you say street magic</b> to <b>Vasca Villa</b>",
-      "at": 1796405329920
-    },
-    {
-      "t": "Planned <b>HyperMall: Unlimited Violence</b> (One-Shot)",
-      "at": 1796405320011
-    },
-    {
-      "t": "Planned <b>HOW&#39;S MY DRIVING?</b> (One-Shot)",
-      "at": 1796405312886
-    },
-    {
-      "t": "Edited <b>HOW&#39;S MY DRIVING?</b>",
-      "at": 1796405309039
-    },
-    {
-      "t": "Planned <b>HOUNDs</b> (One-Shot)",
-      "at": 1796405301239
     }
   ]
 }
