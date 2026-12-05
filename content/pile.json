@@ -20881,9 +20881,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "o08vnhy4hvjw",
+      "added": 1796450923004,
+      "name": "Normality: A Guide for Prospective GMs",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ioo53i4ytr6z",
+          "role": "supp"
+        },
+        {
+          "id": "yvntnekyp0jk",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Normality: A Guide for Prospective GMs</b>",
+      "at": 1796450923004
+    },
+    {
+      "t": "Planned <b>Normality: A Guide for Prospective GMs</b> (One-Shot)",
+      "at": 1796450923004
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Nobilis</b>",
       "at": 1796450920966
@@ -21195,14 +21221,6 @@
     {
       "t": "Planned <b>A Red &amp; Pleasant Land</b> (Long)",
       "at": 1796450723854
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Lacuna Part I: The Creation of the Mystery and the Girl from Blue City</b>",
-      "at": 1796450718515
-    },
-    {
-      "t": "Planned <b>Lacuna Part I: The Creation of the Mystery and the Girl from Blue City</b> (Short)",
-      "at": 1796450718506
     }
   ]
 }
