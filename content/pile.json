@@ -20221,9 +20221,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "zeikpzpwctuz",
+      "added": 1796450687531,
+      "name": "Koriko: A Magical Year",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cnqntqyypa1s",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Koriko: A Magical Year</b>",
+      "at": 1796450687541
+    },
+    {
+      "t": "Planned <b>Koriko: A Magical Year</b> (Medium)",
+      "at": 1796450687531
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Kernel: A Tiny Mech Story</b>",
       "at": 1796450683684
@@ -20535,14 +20557,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Impossible Landscapes</b>",
       "at": 1796450396716
-    },
-    {
-      "t": "Planned <b>Impossible Landscapes</b> (Epic)",
-      "at": 1796450396705
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>God&#39;s Teeth</b>",
-      "at": 1796450388820
     }
   ]
 }
