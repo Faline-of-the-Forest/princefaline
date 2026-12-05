@@ -20437,9 +20437,53 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "qiookn3jf04s",
+      "added": 1796450788972,
+      "name": "Little Wolves: A Realm of Folk and Fae",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cb94k5xfk871",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "d6n7qbwzf1gh",
+      "added": 1796450790689,
+      "name": "Mall Kids",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zjphzhl0om3h",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mall Kids</b>",
+      "at": 1796450790689
+    },
+    {
+      "t": "Planned <b>Mall Kids</b> (One-Shot)",
+      "at": 1796450790689
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Little Wolves: A Realm of Folk and Fae</b>",
+      "at": 1796450788972
+    },
+    {
+      "t": "Planned <b>Little Wolves: A Realm of Folk and Fae</b> (One-Shot)",
+      "at": 1796450788972
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>This Mortal Coil</b>",
       "at": 1796450786923
@@ -20743,22 +20787,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b>",
       "at": 1796450530593
-    },
-    {
-      "t": "Planned <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b> (One-Shot)",
-      "at": 1796450530593
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Fight Item Run</b>",
-      "at": 1796450529189
-    },
-    {
-      "t": "Planned <b>Fight Item Run</b> (One-Shot)",
-      "at": 1796450529188
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Fiendgazer v2</b>",
-      "at": 1796450527531
     }
   ]
 }
