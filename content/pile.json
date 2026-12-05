@@ -21043,9 +21043,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "vgqavus9jqpp",
+      "added": 1796451010045,
+      "name": "Season of Ghosts",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1sqr2tqi8vrv",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Season of Ghosts</b>",
+      "at": 1796451010055
+    },
+    {
+      "t": "Planned <b>Season of Ghosts</b> (Epic)",
+      "at": 1796451010045
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Rise of the Runelords</b>",
       "at": 1796451005830
@@ -21357,14 +21379,6 @@
     {
       "t": "Planned <b>All This and World War II</b> (Short)",
       "at": 1796450797338
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Mall Kids</b>",
-      "at": 1796450790689
-    },
-    {
-      "t": "Planned <b>Mall Kids</b> (One-Shot)",
-      "at": 1796450790689
     }
   ]
 }
