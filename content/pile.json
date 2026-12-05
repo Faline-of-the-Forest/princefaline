@@ -19517,9 +19517,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "62r9y0r559fb",
+      "added": 1796450334455,
+      "name": "Haarlock’s Legacy Trilogy",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "x26xqctazo93",
+          "role": "supp"
+        },
+        {
+          "id": "az56o14rcx8y",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Haarlock’s Legacy Trilogy</b>",
+      "at": 1796450334465
+    },
+    {
+      "t": "Planned <b>Haarlock’s Legacy Trilogy</b> (Epic)",
+      "at": 1796450334455
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Shadows of the City</b>",
       "at": 1796450325378
@@ -19831,14 +19857,6 @@
     {
       "t": "Edited <b>DAISY CHAINSAW</b>",
       "at": 1796404995766
-    },
-    {
-      "t": "Planned <b>CORP BORG</b> (One-Shot)",
-      "at": 1796404958557
-    },
-    {
-      "t": "Planned <b>Clean Spirit</b> (One-Shot)",
-      "at": 1796404943041
     }
   ]
 }
