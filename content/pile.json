@@ -20341,9 +20341,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "m802o97xedzi",
+      "added": 1796450760270,
+      "name": "Last Train to Bremen",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "y7w7r22vsf2y",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Last Train to Bremen</b>",
+      "at": 1796450760270
+    },
+    {
+      "t": "Planned <b>Last Train to Bremen</b> (One-Shot)",
+      "at": 1796450760270
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Operation Winter Scar</b>",
       "at": 1796450749490
@@ -20655,14 +20677,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>eXtreme: a 90&#39;s superhero TTRPG</b>",
       "at": 1796450490759
-    },
-    {
-      "t": "Planned <b>eXtreme: a 90&#39;s superhero TTRPG</b> (One-Shot)",
-      "at": 1796450490759
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Escape from Dino Island</b>",
-      "at": 1796450489462
     }
   ]
 }
