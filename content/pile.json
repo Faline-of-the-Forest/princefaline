@@ -20695,9 +20695,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qkpyljmigs5h",
+      "added": 1796450871941,
+      "name": "Ad Astra",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gkde6jenjgpd",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ad Astra</b>",
+      "at": 1796450871949
+    },
+    {
+      "t": "Planned <b>Ad Astra</b> (Long)",
+      "at": 1796450871941
+    },
     {
       "t": "Assigned <b>3</b> materials to <b>Bergen Chrypt: Archfrost</b>",
       "at": 1796450867921
@@ -21009,14 +21031,6 @@
     {
       "t": "Assigned <b>3</b> materials to <b>Sartar Rising</b>",
       "at": 1796450634046
-    },
-    {
-      "t": "Planned <b>Sartar Rising</b> (Long)",
-      "at": 1796450634027
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Hell for Leather</b>",
-      "at": 1796450611636
     }
   ]
 }
