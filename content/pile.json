@@ -19658,17 +19658,17 @@
       "id": "bmq0p79x6yym",
       "added": 1796450414206,
       "name": "The Last Days of Anglekite",
-      "length": "One-Shot",
+      "length": "Medium",
       "status": "planned",
       "pitch": "",
       "items": [
         {
-          "id": "g3ktnocldbkq",
-          "role": "supp"
-        },
-        {
           "id": "1u2qudsgy7wt",
           "role": "core"
+        },
+        {
+          "id": "g3ktnocldbkq",
+          "role": "supp"
         }
       ]
     }
