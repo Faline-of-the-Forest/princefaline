@@ -20553,9 +20553,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "zmtvsul3fl7f",
+      "added": 1796450816283,
+      "name": "Middle-earth Role Playing",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0j34qzsha7sd",
+          "role": "core"
+        },
+        {
+          "id": "4zs74669tv3k",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Middle-earth Role Playing</b>",
+      "at": 1796450816291
+    },
+    {
+      "t": "Planned <b>Middle-earth Role Playing</b> (Medium)",
+      "at": 1796450816283
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Michtim: Fluffy Adventures</b>",
       "at": 1796450811495
@@ -20867,14 +20893,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>LOSERS</b>",
       "at": 1796450571691
-    },
-    {
-      "t": "Planned <b>LOSERS</b> (Short)",
-      "at": 1796450571672
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Girl By Moonlight</b>",
-      "at": 1796450560596
     }
   ]
 }
