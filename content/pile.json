@@ -22177,9 +22177,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "gqe6z3igr9qq",
+      "added": 1796451361298,
+      "name": "The Armitage Files",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gwspwgrz4vel",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Armitage Files</b>",
+      "at": 1796451361308
+    },
+    {
+      "t": "Planned <b>The Armitage Files</b> (Long)",
+      "at": 1796451361298
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Eternal Lies</b>",
       "at": 1796451358938
@@ -22491,14 +22513,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
       "at": 1796451218660
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
-      "at": 1796451216718
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The DarkStryder Campaign</b>",
-      "at": 1796451196569
     }
   ]
 }
