@@ -189,3 +189,9 @@ dialog.pl-dlg::backdrop{background:rgba(40,25,12,.72)}
   .pl .hide-m{display:none}
   .pl-controls input[type=search]{width:100%;max-width:none}
 }
+
+/* Save-failure lock: covers the page so no more work can be added until a save succeeds */
+.pl-lock{position:fixed;inset:0;z-index:9999;background:rgba(40,20,10,.78);display:flex;align-items:center;justify-content:center;padding:20px}
+.pl-lockbox{background:#fff8e8;border:3px solid #b3121e;border-radius:8px;max-width:520px;padding:26px 28px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.pl-lockbox h2{margin:0 0 10px;color:#b3121e}
+.pl-lockbox p{margin:8px 0}

@@ -134,9 +134,31 @@
     try {
       await api("POST", "/api/pile", { pile: { materials: db.materials, campaigns: db.campaigns, log: db.log } });
       setSync(dirty ? "Unsaved…" : "Saved");
-    } catch (e) { dirty = true; setSync("Not saved"); toast("Couldn't save the Pile: " + e.message, 6000); }
+    } catch (e) { dirty = true; setSync("Not saved"); lockPage(e.message); }
     saving = false;
-    if (dirty && !saveT) saveT = setTimeout(flush, 1800);
+    if (dirty && !saveT && !$("#pl-lock")) saveT = setTimeout(flush, 1800);
+  }
+  // The first failed save freezes the page. Nothing more can be added until the save goes through,
+  // so unsaved work can never pile up silently. Keep this tab open: it holds the only copy.
+  function lockPage(msg) {
+    clearTimeout(saveT); saveT = 0;
+    $$("dialog.pl-dlg").forEach(function (d) { if (d.open) d.close(); }); // an open dialog would sit above the lock
+    var o = $("#pl-lock");
+    if (!o) { o = document.createElement("div"); o.id = "pl-lock"; o.className = "pl-lock"; document.body.appendChild(o); }
+    o.innerHTML = '<div class="pl-lockbox"><h2>Your last change did not save</h2><p>' + esc(msg || "Unknown error") + "</p>" +
+      "<p>Editing is paused so nothing else is lost. <b>Do not close or reload this tab.</b> Your work is held here until it saves.</p>" +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" id="pl-dl">Download my work</button><button type="button" class="pl-btn" id="pl-retry-save">Retry save</button></div></div>';
+    $("#pl-dl").onclick = function () {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify({ materials: db.materials, campaigns: db.campaigns, log: db.log }, null, 2)], { type: "application/json" }));
+      a.download = "pile-unsaved-" + Date.now() + ".json"; a.click();
+    };
+    $("#pl-retry-save").onclick = async function () {
+      var b = this; b.disabled = true; b.textContent = "Saving…";
+      saving = true;
+      try { await api("POST", "/api/pile", { pile: { materials: db.materials, campaigns: db.campaigns, log: db.log } }); dirty = false; saving = false; o.remove(); setSync("Saved"); toast("Saved"); }
+      catch (e) { saving = false; b.disabled = false; b.textContent = "Retry save"; $("#pl-lock p").textContent = e.message; }
+    };
   }
   addEventListener("beforeunload", function (e) { if (dirty || saving) { e.preventDefault(); e.returnValue = ""; } });
 
