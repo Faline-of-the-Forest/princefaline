@@ -20945,9 +20945,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "mjohc0z6iwst",
+      "added": 1796450971277,
+      "name": "Paranoia: First Edition",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fi4qcvw9upnl",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Paranoia: First Edition</b>",
+      "at": 1796450971285
+    },
+    {
+      "t": "Planned <b>Paranoia: First Edition</b> (Short)",
+      "at": 1796450971277
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Seversen Convocation</b>",
       "at": 1796450942921
@@ -21259,14 +21281,6 @@
     {
       "t": "Planned <b>Lancer Core Book</b> (Medium)",
       "at": 1796450767106
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Last Train to Bremen</b>",
-      "at": 1796450760270
-    },
-    {
-      "t": "Planned <b>Last Train to Bremen</b> (One-Shot)",
-      "at": 1796450760270
     }
   ]
 }
