@@ -21001,9 +21001,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "n8x88dc0jgnf",
+      "added": 1796450997003,
+      "name": "Curse of the Crimson Throne",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mg9tcwqwzx1o",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Curse of the Crimson Throne</b>",
+      "at": 1796450997012
+    },
+    {
+      "t": "Planned <b>Curse of the Crimson Throne</b> (Epic)",
+      "at": 1796450997003
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Carrion Crown</b>",
       "at": 1796450993120
@@ -21315,14 +21337,6 @@
     {
       "t": "Planned <b>This Mortal Coil</b> (Medium)",
       "at": 1796450786914
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Bloom</b>",
-      "at": 1796450781814
-    },
-    {
-      "t": "Planned <b>The Bloom</b> (Long)",
-      "at": 1796450781806
     }
   ]
 }
