@@ -21977,9 +21977,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "3agz6nlpq7mv",
+      "added": 1796451311911,
+      "name": "Ruins of the Lost Realm",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "8bmqld43s5b4",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ruins of the Lost Realm</b>",
+      "at": 1796451311920
+    },
+    {
+      "t": "Planned <b>Ruins of the Lost Realm</b> (Epic)",
+      "at": 1796451311911
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Moria: Through the Doors of Durin</b>",
       "at": 1796451308888
@@ -22291,14 +22313,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>JVB</b>",
       "at": 1796451130233
-    },
-    {
-      "t": "Planned <b>JVB</b> (Short)",
-      "at": 1796451130224
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Siren’s Call</b>",
-      "at": 1796451122319
     }
   ]
 }
