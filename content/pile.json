@@ -20737,9 +20737,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "kurgyr13h0al",
+      "added": 1796450882493,
+      "name": "Mutant: Year Zero",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "918zu8q9325e",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mutant: Year Zero</b>",
+      "at": 1796450882501
+    },
+    {
+      "t": "Planned <b>Mutant: Year Zero</b> (Long)",
+      "at": 1796450882493
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Mechatron</b>",
       "at": 1796450878511
@@ -21051,14 +21073,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Sins of the Past</b>",
       "at": 1796450644278
-    },
-    {
-      "t": "Planned <b>Sins of the Past</b> (Medium)",
-      "at": 1796450644256
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Heroes of Cerulea</b>",
-      "at": 1796450638314
     }
   ]
 }
