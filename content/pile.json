@@ -20355,9 +20355,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lmibyuouej9e",
+      "added": 1796450767106,
+      "name": "Lancer Core Book",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l2vcd8pcgnlp",
+          "role": "core"
+        },
+        {
+          "id": "6sckk4feif17",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Lancer Core Book</b>",
+      "at": 1796450767121
+    },
+    {
+      "t": "Planned <b>Lancer Core Book</b> (Medium)",
+      "at": 1796450767106
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Last Train to Bremen</b>",
       "at": 1796450760270
@@ -20669,14 +20695,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Eyes on the Prize</b>",
       "at": 1796450492394
-    },
-    {
-      "t": "Planned <b>Eyes on the Prize</b> (One-Shot)",
-      "at": 1796450492394
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>eXtreme: a 90&#39;s superhero TTRPG</b>",
-      "at": 1796450490759
     }
   ]
 }
