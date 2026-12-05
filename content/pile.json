@@ -22529,9 +22529,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "8488nosetap3",
+      "added": 1796451455847,
+      "name": "Europe Ablaze",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "efs7rf0dj4fu",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Europe Ablaze</b>",
+      "at": 1796451455847
+    },
+    {
+      "t": "Planned <b>Europe Ablaze</b> (One-Shot)",
+      "at": 1796451455847
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Longest Night: A Ghost Hunters Jumpstart</b>",
       "at": 1796451453529
@@ -22843,14 +22865,6 @@
     {
       "t": "Planned <b>UNIT DH-17</b> (One-Shot)",
       "at": 1796451303935
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Lawnmower Man</b>",
-      "at": 1796451301332
-    },
-    {
-      "t": "Planned <b>The Lawnmower Man</b> (One-Shot)",
-      "at": 1796451301332
     }
   ]
 }
