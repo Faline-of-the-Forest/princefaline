@@ -21127,9 +21127,57 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "0j62kaawk9an",
+      "added": 1796451034127,
+      "name": "The Great Pendragon Campaign",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "i8tgkfoqlyo8",
+          "role": "supp"
+        },
+        {
+          "id": "qz27t9uz0kd4",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "0j701bp5kahg",
+      "added": 1796451035668,
+      "name": "Pine Shallows",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zqtfjyyyayxa",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Pine Shallows</b>",
+      "at": 1796451035668
+    },
+    {
+      "t": "Planned <b>Pine Shallows</b> (One-Shot)",
+      "at": 1796451035668
+    },
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Great Pendragon Campaign</b>",
+      "at": 1796451034136
+    },
+    {
+      "t": "Planned <b>The Great Pendragon Campaign</b> (Epic)",
+      "at": 1796451034127
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Strength of Thousands</b>",
       "at": 1796451028997
@@ -21433,22 +21481,6 @@
     {
       "t": "Planned <b>Smaskrifter</b> (Long)",
       "at": 1796450823918
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Middle-earth Role Playing</b>",
-      "at": 1796450816291
-    },
-    {
-      "t": "Planned <b>Middle-earth Role Playing</b> (Medium)",
-      "at": 1796450816283
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Michtim: Fluffy Adventures</b>",
-      "at": 1796450811495
-    },
-    {
-      "t": "Planned <b>Michtim: Fluffy Adventures</b> (One-Shot)",
-      "at": 1796450811495
     }
   ]
 }
