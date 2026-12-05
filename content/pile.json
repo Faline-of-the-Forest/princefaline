@@ -20373,9 +20373,39 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ss6dv9hieo5g",
+      "added": 1796450773444,
+      "name": "City of Lies",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1cz39tcbnu13",
+          "role": "supp"
+        },
+        {
+          "id": "rmiv9xhxerxf",
+          "role": "core"
+        },
+        {
+          "id": "y3oszno71gkl",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>City of Lies</b>",
+      "at": 1796450773453
+    },
+    {
+      "t": "Planned <b>City of Lies</b> (Epic)",
+      "at": 1796450773444
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Lancer Core Book</b>",
       "at": 1796450767121
@@ -20687,14 +20717,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Fabula Ultima: TTJRPG</b>",
       "at": 1796450500373
-    },
-    {
-      "t": "Planned <b>Fabula Ultima: TTJRPG</b> (Long)",
-      "at": 1796450500355
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Eyes on the Prize</b>",
-      "at": 1796450492394
     }
   ]
 }
