@@ -21899,9 +21899,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "fy0477kmpxkd",
+      "added": 1796451298861,
+      "name": "The Laundry Roleplaying Game",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bf7598xfarhp",
+          "role": "core"
+        },
+        {
+          "id": "fwffgy4o8ep8",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Laundry Roleplaying Game</b>",
+      "at": 1796451298869
+    },
+    {
+      "t": "Planned <b>The Laundry Roleplaying Game</b> (Medium)",
+      "at": 1796451298861
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Borellus Connection</b>",
       "at": 1796451291354
@@ -22213,14 +22239,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Scion: Demigod</b>",
       "at": 1796451087376
-    },
-    {
-      "t": "Planned <b>Scion: Demigod</b> (Long)",
-      "at": 1796451087369
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>School Daze Bundle</b>",
-      "at": 1796451083679
     }
   ]
 }
