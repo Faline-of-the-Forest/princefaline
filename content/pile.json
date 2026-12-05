@@ -22163,9 +22163,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "l3eoduixr7ww",
+      "added": 1796451358928,
+      "name": "Eternal Lies",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "17320p2ia5mw",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Eternal Lies</b>",
+      "at": 1796451358938
+    },
+    {
+      "t": "Planned <b>Eternal Lies</b> (Epic)",
+      "at": 1796451358928
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Dreamhounds of Paris</b>",
       "at": 1796451353573
@@ -22477,14 +22499,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The DarkStryder Campaign</b>",
       "at": 1796451196569
-    },
-    {
-      "t": "Planned <b>The DarkStryder Campaign</b> (Epic)",
-      "at": 1796451196546
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Jewel of Yavin</b>",
-      "at": 1796451189847
     }
   ]
 }
