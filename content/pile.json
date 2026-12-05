@@ -20673,9 +20673,39 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ls4u6fe6gp1l",
+      "added": 1796450867913,
+      "name": "Bergen Chrypt: Archfrost",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "39gqyfk7a53q",
+          "role": "supp"
+        },
+        {
+          "id": "z3dr2kyosh45",
+          "role": "core"
+        },
+        {
+          "id": "j3yyfvk3cn0w",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>Bergen Chrypt: Archfrost</b>",
+      "at": 1796450867921
+    },
+    {
+      "t": "Planned <b>Bergen Chrypt: Archfrost</b> (Long)",
+      "at": 1796450867913
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Moonlight on Roseville Beach</b>",
       "at": 1796450837540
@@ -20987,14 +21017,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Hell for Leather</b>",
       "at": 1796450611636
-    },
-    {
-      "t": "Planned <b>Hell for Leather</b> (One-Shot)",
-      "at": 1796450611635
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Heart: The City Beneath</b>",
-      "at": 1796450609100
     }
   ]
 }
