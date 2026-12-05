@@ -19813,9 +19813,75 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6x4haq1j9eej",
+      "added": 1796450527531,
+      "name": "Fiendgazer v2",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9mnbv4kqg9zz",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "h8kftyyf9fok",
+      "added": 1796450529188,
+      "name": "Fight Item Run",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "eq3kzc1qetgz",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "j31f8g5q9grl",
+      "added": 1796450530593,
+      "name": "Fight to Survive: Role-Playing Martial Arts Meets Heart",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5t2qd2e2s0h3",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b>",
+      "at": 1796450530593
+    },
+    {
+      "t": "Planned <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b> (One-Shot)",
+      "at": 1796450530593
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Fight Item Run</b>",
+      "at": 1796450529189
+    },
+    {
+      "t": "Planned <b>Fight Item Run</b> (One-Shot)",
+      "at": 1796450529188
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Fiendgazer v2</b>",
+      "at": 1796450527531
+    },
+    {
+      "t": "Planned <b>Fiendgazer v2</b> (One-Shot)",
+      "at": 1796450527531
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Fiasco Companion</b>",
       "at": 1796450524239
@@ -20111,30 +20177,6 @@
     {
       "t": "Passed on <b>The Yokai Compendium</b> — No use for this",
       "at": 1796405635715
-    },
-    {
-      "t": "Passed on <b>QuarterShots: Woodlands &amp; Waterfalls</b> — No use for this",
-      "at": 1796405632535
-    },
-    {
-      "t": "Planned <b>Single Unique Power</b> (One-Shot)",
-      "at": 1796405576435
-    },
-    {
-      "t": "Planned <b>Scene Thieves</b> (One-Shot)",
-      "at": 1796405569340
-    },
-    {
-      "t": "Planned <b>RAD</b> (One-Shot)",
-      "at": 1796405555727
-    },
-    {
-      "t": "Passed on <b>Primetime Adventures</b> — Good, but have no use for it",
-      "at": 1796405550170
-    },
-    {
-      "t": "Planned <b>Perfect Draw!</b> (One-Shot)",
-      "at": 1796405535103
     }
   ]
 }
