@@ -22361,9 +22361,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "dus86u2isgvj",
+      "added": 1796451417199,
+      "name": "Unworthy",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1caxg5dh5stw",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Unworthy</b>",
+      "at": 1796451417199
+    },
+    {
+      "t": "Planned <b>Unworthy</b> (One-Shot)",
+      "at": 1796451417199
+    },
     {
       "t": "Assigned <b>9</b> materials to <b>Break Today</b>",
       "at": 1796451415182
@@ -22675,14 +22697,6 @@
     {
       "t": "Planned <b>Tacklebox</b> (One-Shot)",
       "at": 1796451259917
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Tales from the Loop</b>",
-      "at": 1796451258365
-    },
-    {
-      "t": "Planned <b>Tales from the Loop</b> (One-Shot)",
-      "at": 1796451258365
     }
   ]
 }
