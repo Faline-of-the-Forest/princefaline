@@ -19499,9 +19499,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "fvn4j8hy52eu",
+      "added": 1796450325366,
+      "name": "Shadows of the City",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2bcut6h10deg",
+          "role": "supp"
+        },
+        {
+          "id": "7cyoutmznsd2",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Shadows of the City</b>",
+      "at": 1796450325378
+    },
+    {
+      "t": "Planned <b>Shadows of the City</b> (Short)",
+      "at": 1796450325366
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
       "at": 1796450311397
@@ -19813,14 +19839,6 @@
     {
       "t": "Planned <b>Clean Spirit</b> (One-Shot)",
       "at": 1796404943041
-    },
-    {
-      "t": "Edited <b>Clean Spirit</b>",
-      "at": 1796404938923
-    },
-    {
-      "t": "Planned <b>KAIROGAIDEN</b> (Short)",
-      "at": 1796404916539
     }
   ]
 }
