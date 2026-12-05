@@ -22417,9 +22417,75 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "gwkydqscsuzr",
+      "added": 1796451435495,
+      "name": "REZVAR",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "888tb2yubnf9",
+          "role": "supp"
+        }
+      ]
+    },
+    {
+      "id": "g867tyyosvxu",
+      "added": 1796451436722,
+      "name": "Visigoths vs. Mall Goths",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gbd73qa5pcfu",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "zfwrr7hysx0r",
+      "added": 1796451438123,
+      "name": "Wanderhome",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "z2v2u6m4k5zh",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Wanderhome</b>",
+      "at": 1796451438124
+    },
+    {
+      "t": "Planned <b>Wanderhome</b> (One-Shot)",
+      "at": 1796451438123
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Visigoths vs. Mall Goths</b>",
+      "at": 1796451436722
+    },
+    {
+      "t": "Planned <b>Visigoths vs. Mall Goths</b> (One-Shot)",
+      "at": 1796451436722
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>REZVAR</b>",
+      "at": 1796451435502
+    },
+    {
+      "t": "Planned <b>REZVAR</b> (Short)",
+      "at": 1796451435495
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Giovanni Chronicles IV: Nuova Malattia</b>",
       "at": 1796451430059
@@ -22715,30 +22781,6 @@
     {
       "t": "Planned <b>Ten Candles</b> (One-Shot)",
       "at": 1796451284427
-    },
-    {
-      "t": "Assigned <b>3</b> materials to <b>BLOOD COTILLION</b>",
-      "at": 1796451282814
-    },
-    {
-      "t": "Planned <b>BLOOD COTILLION</b> (Long)",
-      "at": 1796451282803
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>TarotWeaver, a Tarot TTRPG</b>",
-      "at": 1796451266060
-    },
-    {
-      "t": "Planned <b>TarotWeaver, a Tarot TTRPG</b> (One-Shot)",
-      "at": 1796451266060
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Magister Lor</b>",
-      "at": 1796451264980
-    },
-    {
-      "t": "Planned <b>Magister Lor</b> (One-Shot)",
-      "at": 1796451264980
     }
   ]
 }
