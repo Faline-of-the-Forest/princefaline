@@ -21519,9 +21519,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "u3s214j3mxil",
+      "added": 1796451158829,
+      "name": "Star Frontiers: Alpha Dawn",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "cpooccuo196o",
+          "role": "core"
+        },
+        {
+          "id": "fr597zs7m2bw",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Star Frontiers: Alpha Dawn</b>",
+      "at": 1796451158837
+    },
+    {
+      "t": "Planned <b>Star Frontiers: Alpha Dawn</b> (Long)",
+      "at": 1796451158829
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Spycraft 2.0</b>",
       "at": 1796451152818
@@ -21833,14 +21859,6 @@
     {
       "t": "Planned <b>Paranoia: First Edition</b> (Short)",
       "at": 1796450971277
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Seversen Convocation</b>",
-      "at": 1796450942921
-    },
-    {
-      "t": "Planned <b>The Seversen Convocation</b> (Medium)",
-      "at": 1796450942913
     }
   ]
 }
