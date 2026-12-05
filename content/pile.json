@@ -20853,9 +20853,53 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "yfshj01ihsv9",
+      "added": 1796450919525,
+      "name": "No Future",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tb0ed0gjqkfa",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "2jrgahofhtz9",
+      "added": 1796450920965,
+      "name": "Nobilis",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wxqnwwdu3ix6",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Nobilis</b>",
+      "at": 1796450920966
+    },
+    {
+      "t": "Planned <b>Nobilis</b> (One-Shot)",
+      "at": 1796450920965
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>No Future</b>",
+      "at": 1796450919525
+    },
+    {
+      "t": "Planned <b>No Future</b> (One-Shot)",
+      "at": 1796450919525
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Zalozhniy Quartet</b>",
       "at": 1796450916727
@@ -21159,22 +21203,6 @@
     {
       "t": "Planned <b>Lacuna Part I: The Creation of the Mystery and the Girl from Blue City</b> (Short)",
       "at": 1796450718506
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Kuro</b>",
-      "at": 1796450712395
-    },
-    {
-      "t": "Planned <b>Kuro</b> (Long)",
-      "at": 1796450712387
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Judas Grail</b>",
-      "at": 1796450705997
-    },
-    {
-      "t": "Planned <b>The Judas Grail</b> (Long)",
-      "at": 1796450705989
     }
   ]
 }
