@@ -20645,9 +20645,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pt68l6ssfzn4",
+      "added": 1796450834992,
+      "name": "Mooncroft Manor",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "hl7ulr3h6u1t",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mooncroft Manor</b>",
+      "at": 1796450834992
+    },
+    {
+      "t": "Planned <b>Mooncroft Manor</b> (One-Shot)",
+      "at": 1796450834992
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>MIRU: An Analog Adventure Game</b>",
       "at": 1796450831871
@@ -20959,14 +20981,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>HârnWorld</b>",
       "at": 1796450605952
-    },
-    {
-      "t": "Planned <b>HârnWorld</b> (Long)",
-      "at": 1796450605932
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Frandor’s Keep</b>",
-      "at": 1796450600200
     }
   ]
 }
