@@ -15785,6 +15785,10 @@
         {
           "id": "mqwlswg019jp",
           "role": "core"
+        },
+        {
+          "id": "qs1dylv1co3q",
+          "role": "supp"
         }
       ]
     },
@@ -19481,6 +19485,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>1</b> materials to <b>CY_BORG</b>",
+      "at": 1796450291102
+    },
+    {
       "t": "Assigned <b>1</b> materials to <b>Cozy Town</b>",
       "at": 1796450285208
     },
@@ -19795,10 +19803,6 @@
     {
       "t": "Passed on <b>Chorogaiden: Sunflower</b> — I prefer base CHOROGAIDEN",
       "at": 1796404888726
-    },
-    {
-      "t": "Edited <b>Chorogaiden: Sunflower</b>",
-      "at": 1796404878136
     }
   ]
 }
