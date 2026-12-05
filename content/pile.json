@@ -20709,9 +20709,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "6ucqirdrguk4",
+      "added": 1796450875060,
+      "name": "Genlab Alpha",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3ci7tzhx8psp",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Genlab Alpha</b>",
+      "at": 1796450875068
+    },
+    {
+      "t": "Planned <b>Genlab Alpha</b> (Long)",
+      "at": 1796450875060
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Ad Astra</b>",
       "at": 1796450871949
@@ -21023,14 +21045,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Huntervania</b>",
       "at": 1796450636866
-    },
-    {
-      "t": "Planned <b>Huntervania</b> (One-Shot)",
-      "at": 1796450636866
-    },
-    {
-      "t": "Assigned <b>3</b> materials to <b>Sartar Rising</b>",
-      "at": 1796450634046
     }
   ]
 }
