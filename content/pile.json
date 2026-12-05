@@ -20267,9 +20267,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "zallwa8gdd1f",
+      "added": 1796450712387,
+      "name": "Kuro",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "odlf8v7iirw4",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Kuro</b>",
+      "at": 1796450712395
+    },
+    {
+      "t": "Planned <b>Kuro</b> (Long)",
+      "at": 1796450712387
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Judas Grail</b>",
       "at": 1796450705997
@@ -20581,14 +20603,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Last Days of Anglekite</b>",
       "at": 1796450414206
-    },
-    {
-      "t": "Planned <b>The Last Days of Anglekite</b> (One-Shot)",
-      "at": 1796450414206
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>DIE: The Roleplaying Game</b>",
-      "at": 1796450409379
     }
   ]
 }
