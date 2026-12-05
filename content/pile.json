@@ -19175,6 +19175,10 @@
         {
           "id": "9brxfouq56dd",
           "role": "supp"
+        },
+        {
+          "id": "q5vrm77jmq3j",
+          "role": "core"
         }
       ]
     },
@@ -21609,6 +21613,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
+      "at": 1796451216718
+    },
+    {
       "t": "Assigned <b>2</b> materials to <b>The DarkStryder Campaign</b>",
       "at": 1796451196569
     },
@@ -21923,10 +21931,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Curse of the Crimson Throne</b>",
       "at": 1796450997012
-    },
-    {
-      "t": "Planned <b>Curse of the Crimson Throne</b> (Epic)",
-      "at": 1796450997003
     }
   ]
 }
