@@ -19493,11 +19493,19 @@
         {
           "id": "7cx0tm5olqlp",
           "role": "supp"
+        },
+        {
+          "id": "xsflrli0n4mz",
+          "role": "core"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
+      "at": 1796450311397
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Night City Stories</b>",
       "at": 1796450301173
@@ -19813,10 +19821,6 @@
     {
       "t": "Planned <b>KAIROGAIDEN</b> (Short)",
       "at": 1796404916539
-    },
-    {
-      "t": "Passed on <b>Chorogaiden: All Hallow Eve</b> — I prefer base CHOROGAIDEN",
-      "at": 1796404896233
     }
   ]
 }
