@@ -19449,9 +19449,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "bgbfqdcg4484",
+      "added": 1796450281060,
+      "name": "Costume Fairy Adventures",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mgsl3u53x1ah",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Costume Fairy Adventures</b>",
+      "at": 1796450281060
+    },
+    {
+      "t": "Planned <b>Costume Fairy Adventures</b> (One-Shot)",
+      "at": 1796450281060
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Come Rain Come Shine: Dinosauria</b>",
       "at": 1796450278322
@@ -19763,14 +19785,6 @@
     {
       "t": "Edited <b>Chorogaiden: All Hallow Eve</b>",
       "at": 1796404868581
-    },
-    {
-      "t": "Edited <b>Chorogaiden</b>",
-      "at": 1796404854024
-    },
-    {
-      "t": "Planned <b>Chill: Adventures Into the Unknown</b> (One-Shot)",
-      "at": 1796404832507
     }
   ]
 }
