@@ -19795,9 +19795,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ztihd14h9bv3",
+      "added": 1796450524239,
+      "name": "The Fiasco Companion",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "nzuyna2fmtxl",
+          "role": "supp"
+        },
+        {
+          "id": "dcdw158r8h20",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Fiasco Companion</b>",
+      "at": 1796450524239
+    },
+    {
+      "t": "Planned <b>The Fiasco Companion</b> (One-Shot)",
+      "at": 1796450524239
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Kerberos Club</b>",
       "at": 1796450519252
@@ -20109,14 +20135,6 @@
     {
       "t": "Planned <b>Perfect Draw!</b> (One-Shot)",
       "at": 1796405535103
-    },
-    {
-      "t": "Planned <b>Perils &amp; Princesses</b> (One-Shot)",
-      "at": 1796405517912
-    },
-    {
-      "t": "Planned <b>OBSCURE</b> (One-Shot)",
-      "at": 1796405498593
     }
   ]
 }
