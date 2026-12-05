@@ -19463,9 +19463,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "457dyhmk47fc",
+      "added": 1796450285208,
+      "name": "Cozy Town",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "36lkeot7n4k6",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Cozy Town</b>",
+      "at": 1796450285208
+    },
+    {
+      "t": "Planned <b>Cozy Town</b> (One-Shot)",
+      "at": 1796450285208
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Costume Fairy Adventures</b>",
       "at": 1796450281060
@@ -19777,14 +19799,6 @@
     {
       "t": "Edited <b>Chorogaiden: Sunflower</b>",
       "at": 1796404878136
-    },
-    {
-      "t": "Edited <b>Chorogaiden: Omens</b>",
-      "at": 1796404873044
-    },
-    {
-      "t": "Edited <b>Chorogaiden: All Hallow Eve</b>",
-      "at": 1796404868581
     }
   ]
 }
