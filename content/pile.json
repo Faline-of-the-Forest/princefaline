@@ -20465,9 +20465,57 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "yx9g1tb6f6l6",
+      "added": 1796450797338,
+      "name": "All This and World War II",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "twqe06hh6uyf",
+          "role": "supp"
+        },
+        {
+          "id": "xcg5zoxitnm6",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "yvlmi9dgf7o1",
+      "added": 1796450798737,
+      "name": "MASHED: A Korean War MASH RPG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7layucmk6kns",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>MASHED: A Korean War MASH RPG</b>",
+      "at": 1796450798737
+    },
+    {
+      "t": "Planned <b>MASHED: A Korean War MASH RPG</b> (One-Shot)",
+      "at": 1796450798737
+    },
+    {
+      "t": "Assigned <b>2</b> materials to <b>All This and World War II</b>",
+      "at": 1796450797347
+    },
+    {
+      "t": "Planned <b>All This and World War II</b> (Short)",
+      "at": 1796450797338
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Mall Kids</b>",
       "at": 1796450790689
@@ -20771,22 +20819,6 @@
     {
       "t": "Assigned <b>3</b> materials to <b>Raven’s Purge</b>",
       "at": 1796450547377
-    },
-    {
-      "t": "Planned <b>Raven’s Purge</b> (Epic)",
-      "at": 1796450547357
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>RATIONS Collection</b>",
-      "at": 1796450532759
-    },
-    {
-      "t": "Planned <b>RATIONS Collection</b> (One-Shot)",
-      "at": 1796450532759
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b>",
-      "at": 1796450530593
     }
   ]
 }
