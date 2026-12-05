@@ -20571,9 +20571,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "xqw5ly8mfr3i",
+      "added": 1796450823918,
+      "name": "Smaskrifter",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ada31szm4j1p",
+          "role": "supp"
+        },
+        {
+          "id": "i7c12dz68dmq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Smaskrifter</b>",
+      "at": 1796450823927
+    },
+    {
+      "t": "Planned <b>Smaskrifter</b> (Long)",
+      "at": 1796450823918
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Middle-earth Role Playing</b>",
       "at": 1796450816291
@@ -20885,14 +20911,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Goblin Errands</b>",
       "at": 1796450573784
-    },
-    {
-      "t": "Planned <b>Goblin Errands</b> (One-Shot)",
-      "at": 1796450573784
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>LOSERS</b>",
-      "at": 1796450571691
     }
   ]
 }
