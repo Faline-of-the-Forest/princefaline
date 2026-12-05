@@ -20927,9 +20927,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "2zs3sn24iawx",
+      "added": 1796450942913,
+      "name": "The Seversen Convocation",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ots5akfjvhfy",
+          "role": "supp"
+        },
+        {
+          "id": "qtm8kpug4f0k",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Seversen Convocation</b>",
+      "at": 1796450942921
+    },
+    {
+      "t": "Planned <b>The Seversen Convocation</b> (Medium)",
+      "at": 1796450942913
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Our Haunt</b>",
       "at": 1796450936399
@@ -21241,14 +21267,6 @@
     {
       "t": "Planned <b>Last Train to Bremen</b> (One-Shot)",
       "at": 1796450760270
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Operation Winter Scar</b>",
-      "at": 1796450749490
-    },
-    {
-      "t": "Planned <b>Operation Winter Scar</b> (Long)",
-      "at": 1796450749481
     }
   ]
 }
