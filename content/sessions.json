@@ -441,7 +441,10 @@
       "h": 3.75,
       "rt": "03:45",
       "campaignSlug": "",
-      "slug": "greetings-from-sunvale"
+      "slug": "greetings-from-sunvale",
+      "materials": [
+        "THEY FEED ON FEAR"
+      ]
     },
     {
       "n": 43,
