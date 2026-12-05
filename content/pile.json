@@ -19973,9 +19973,97 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ao9w8guyae3c",
+      "added": 1796450573784,
+      "name": "Goblin Errands",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ys10mwj3fj0s",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "pj73zt9waf2d",
+      "added": 1796450575045,
+      "name": "Golden Sky Stories",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qgzhclpj25s8",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "t7onwf9xafyu",
+      "added": 1796450576214,
+      "name": "Green Dawn Mall",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fv2xodp25psa",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "pmjn044lah89",
+      "added": 1796450577849,
+      "name": "Grum Hall",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fs9w8k5g1fk0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Grum Hall</b>",
+      "at": 1796450577849
+    },
+    {
+      "t": "Planned <b>Grum Hall</b> (One-Shot)",
+      "at": 1796450577849
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Green Dawn Mall</b>",
+      "at": 1796450576214
+    },
+    {
+      "t": "Planned <b>Green Dawn Mall</b> (One-Shot)",
+      "at": 1796450576214
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Golden Sky Stories</b>",
+      "at": 1796450575045
+    },
+    {
+      "t": "Planned <b>Golden Sky Stories</b> (One-Shot)",
+      "at": 1796450575045
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Goblin Errands</b>",
+      "at": 1796450573784
+    },
+    {
+      "t": "Planned <b>Goblin Errands</b> (One-Shot)",
+      "at": 1796450573784
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>LOSERS</b>",
       "at": 1796450571691
@@ -20263,38 +20351,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
       "at": 1796450273050
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
-      "at": 1796450264792
-    },
-    {
-      "t": "Planned <b>Nights of Payne Town</b> (Long)",
-      "at": 1796450264773
-    },
-    {
-      "t": "Assigned <b>Fortitude: The Glass-Maker’s Dragon</b> to <b>Fortitude: The Glass-Maker&#39;s Dragon</b>",
-      "at": 1796450251426
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Chuubo’s Marvelous Wish-Granting Engine</b>",
-      "at": 1796449826400
-    },
-    {
-      "t": "Planned <b>Chuubo’s Marvelous Wish-Granting Engine</b> (Short)",
-      "at": 1796449826400
-    },
-    {
-      "t": "Planned <b>Eat the Reich</b> (One-Shot)",
-      "at": 1796447685416
-    },
-    {
-      "t": "Planned <b>Labyrinth</b> (One-Shot)",
-      "at": 1796447661446
-    },
-    {
-      "t": "Edited <b>Changeling: The Dreaming 20th Anniversary Edition</b>",
-      "at": 1796416234209
     }
   ]
 }
