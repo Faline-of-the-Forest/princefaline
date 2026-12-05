@@ -21555,9 +21555,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ib8jd9j8n3jo",
+      "added": 1796451166644,
+      "name": "Operation: Elrood",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "f9anp8rj2d59",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Operation: Elrood</b>",
+      "at": 1796451166652
+    },
+    {
+      "t": "Planned <b>Operation: Elrood</b> (Long)",
+      "at": 1796451166644
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Star Trek Adventures</b>",
       "at": 1796451162441
@@ -21869,14 +21891,6 @@
     {
       "t": "Planned <b>Abomination Vaults</b> (Epic)",
       "at": 1796450990260
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Paris Gondo - The Life-Saving Magic of Inventorying</b>",
-      "at": 1796450985209
-    },
-    {
-      "t": "Planned <b>Paris Gondo - The Life-Saving Magic of Inventorying</b> (One-Shot)",
-      "at": 1796450985209
     }
   ]
 }
