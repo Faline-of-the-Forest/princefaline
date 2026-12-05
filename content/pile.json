@@ -19653,9 +19653,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "bmq0p79x6yym",
+      "added": 1796450414206,
+      "name": "The Last Days of Anglekite",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "g3ktnocldbkq",
+          "role": "supp"
+        },
+        {
+          "id": "1u2qudsgy7wt",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Last Days of Anglekite</b>",
+      "at": 1796450414206
+    },
+    {
+      "t": "Planned <b>The Last Days of Anglekite</b> (One-Shot)",
+      "at": 1796450414206
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>DIE: The Roleplaying Game</b>",
       "at": 1796450409379
@@ -19967,14 +19993,6 @@
     {
       "t": "Planned <b>GoGoGolf!</b> (One-Shot)",
       "at": 1796405257207
-    },
-    {
-      "t": "Planned <b>Ghostbusters</b> (One-Shot)",
-      "at": 1796405247586
-    },
-    {
-      "t": "Planned <b>Rules to the Game of Dungeon</b> (One-Shot)",
-      "at": 1796405230612
     }
   ]
 }
