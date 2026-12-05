@@ -21057,9 +21057,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "m4d8e6h1jv75",
+      "added": 1796451015857,
+      "name": "Rappan Athuk",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "z37gi1e8x00v",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Rappan Athuk</b>",
+      "at": 1796451015866
+    },
+    {
+      "t": "Planned <b>Rappan Athuk</b> (Epic)",
+      "at": 1796451015857
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Season of Ghosts</b>",
       "at": 1796451010055
@@ -21371,14 +21393,6 @@
     {
       "t": "Planned <b>MASHED: A Korean War MASH RPG</b> (One-Shot)",
       "at": 1796450798737
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>All This and World War II</b>",
-      "at": 1796450797347
-    },
-    {
-      "t": "Planned <b>All This and World War II</b> (Short)",
-      "at": 1796450797338
     }
   ]
 }
