@@ -20811,9 +20811,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pbvwdcohhhks",
+      "added": 1796450904892,
+      "name": "Necronautilus",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "dje2mjueaysd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Necronautilus</b>",
+      "at": 1796450904892
+    },
+    {
+      "t": "Planned <b>Necronautilus</b> (One-Shot)",
+      "at": 1796450904892
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Nechronica: The Long, Long Sequel</b>",
       "at": 1796450902715
@@ -21125,14 +21147,6 @@
     {
       "t": "Planned <b>Koriko: A Magical Year</b> (Medium)",
       "at": 1796450687531
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Kernel: A Tiny Mech Story</b>",
-      "at": 1796450683684
-    },
-    {
-      "t": "Planned <b>Kernel: A Tiny Mech Story</b> (Short)",
-      "at": 1796450683676
     }
   ]
 }
