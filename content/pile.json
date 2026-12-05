@@ -21389,9 +21389,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lb9wbo26mbg0",
+      "added": 1796451130224,
+      "name": "JVB",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "inz8mx30g5wz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>JVB</b>",
+      "at": 1796451130233
+    },
+    {
+      "t": "Planned <b>JVB</b> (Short)",
+      "at": 1796451130224
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Siren’s Call</b>",
       "at": 1796451122319
@@ -21703,14 +21725,6 @@
     {
       "t": "Planned <b>Necronautilus</b> (One-Shot)",
       "at": 1796450904892
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Nechronica: The Long, Long Sequel</b>",
-      "at": 1796450902715
-    },
-    {
-      "t": "Planned <b>Nechronica: The Long, Long Sequel</b> (Short)",
-      "at": 1796450902706
     }
   ]
 }
