@@ -21099,9 +21099,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "siyer9pqk38j",
+      "added": 1796451026275,
+      "name": "Way of the Wicked",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "hzwip78t43w6",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Way of the Wicked</b>",
+      "at": 1796451026283
+    },
+    {
+      "t": "Planned <b>Way of the Wicked</b> (Epic)",
+      "at": 1796451026275
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Inner Sea World Guide</b>",
       "at": 1796451023860
@@ -21413,14 +21435,6 @@
     {
       "t": "Planned <b>Microscope</b> (One-Shot)",
       "at": 1796450810055
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Vitacernis</b>",
-      "at": 1796450805634
-    },
-    {
-      "t": "Planned <b>The Vitacernis</b> (Long)",
-      "at": 1796450805626
     }
   ]
 }
