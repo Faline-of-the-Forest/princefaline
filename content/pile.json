@@ -19955,9 +19955,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "w5ol6bciacgo",
+      "added": 1796450571672,
+      "name": "LOSERS",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q8xpncruf7t6",
+          "role": "core"
+        },
+        {
+          "id": "vt7u4o4rmcg9",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>LOSERS</b>",
+      "at": 1796450571691
+    },
+    {
+      "t": "Planned <b>LOSERS</b> (Short)",
+      "at": 1796450571672
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Girl By Moonlight</b>",
       "at": 1796450560596
@@ -20269,14 +20295,6 @@
     {
       "t": "Edited <b>Changeling: The Dreaming 20th Anniversary Edition</b>",
       "at": 1796416234209
-    },
-    {
-      "t": "Planned <b>Champions</b> (Long)",
-      "at": 1796416151278
-    },
-    {
-      "t": "Edited <b>Champions</b>",
-      "at": 1796416129390
     }
   ]
 }
