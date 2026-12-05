@@ -22301,9 +22301,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "al2xo25bs1ae",
+      "added": 1796451396998,
+      "name": "To Go",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "w7gzst7vxuhv",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>To Go</b>",
+      "at": 1796451397005
+    },
+    {
+      "t": "Planned <b>To Go</b> (Long)",
+      "at": 1796451396998
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Under the Neighborhood</b>",
       "at": 1796451389284
@@ -22615,14 +22637,6 @@
     {
       "t": "Planned <b>The Dark of Hot Springs Island</b> (Long)",
       "at": 1796451256051
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Swineheart Motel</b>",
-      "at": 1796451251945
-    },
-    {
-      "t": "Planned <b>Swineheart Motel</b> (One-Shot)",
-      "at": 1796451251945
     }
   ]
 }
