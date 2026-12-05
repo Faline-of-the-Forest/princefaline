@@ -20065,9 +20065,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "zxx84tnpb5bu",
+      "added": 1796450609082,
+      "name": "Heart: The City Beneath",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bk4mjaj66m3q",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Heart: The City Beneath</b>",
+      "at": 1796450609100
+    },
+    {
+      "t": "Planned <b>Heart: The City Beneath</b> (Medium)",
+      "at": 1796450609082
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>HârnWorld</b>",
       "at": 1796450605952
@@ -20379,14 +20401,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Cozy Town</b>",
       "at": 1796450285208
-    },
-    {
-      "t": "Planned <b>Cozy Town</b> (One-Shot)",
-      "at": 1796450285208
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Costume Fairy Adventures</b>",
-      "at": 1796450281060
     }
   ]
 }
