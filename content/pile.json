@@ -21537,9 +21537,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "ij7knvmhn0ax",
+      "added": 1796451162441,
+      "name": "Star Trek Adventures",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wxtusitlbawk",
+          "role": "core"
+        },
+        {
+          "id": "pesua6x8453q",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Star Trek Adventures</b>",
+      "at": 1796451162441
+    },
+    {
+      "t": "Planned <b>Star Trek Adventures</b> (One-Shot)",
+      "at": 1796451162441
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Star Frontiers: Alpha Dawn</b>",
       "at": 1796451158837
@@ -21851,14 +21877,6 @@
     {
       "t": "Planned <b>Paris Gondo - The Life-Saving Magic of Inventorying</b> (One-Shot)",
       "at": 1796450985209
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Paranoia: First Edition</b>",
-      "at": 1796450971285
-    },
-    {
-      "t": "Planned <b>Paranoia: First Edition</b> (Short)",
-      "at": 1796450971277
     }
   ]
 }
