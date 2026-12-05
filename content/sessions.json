@@ -926,7 +926,10 @@
       "rt": "04:00",
       "campaignSlug": "",
       "slug": "barkeep-on-the-borderlands",
-      "ed": "2e"
+      "ed": "2e",
+      "materials": [
+        "Barkeep on the Borderlands"
+      ]
     },
     {
       "n": 90,
