@@ -19435,9 +19435,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4mk4gc504242",
+      "added": 1796450278322,
+      "name": "Come Rain Come Shine: Dinosauria",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "nrxk5rngta81",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Come Rain Come Shine: Dinosauria</b>",
+      "at": 1796450278322
+    },
+    {
+      "t": "Planned <b>Come Rain Come Shine: Dinosauria</b> (One-Shot)",
+      "at": 1796450278322
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
       "at": 1796450273050
@@ -19749,14 +19771,6 @@
     {
       "t": "Planned <b>Chill: Adventures Into the Unknown</b> (One-Shot)",
       "at": 1796404832507
-    },
-    {
-      "t": "Edited <b>Thutmose’s Night</b>",
-      "at": 1796404801007
-    },
-    {
-      "t": "Edited <b>Highland Terror</b>",
-      "at": 1796404787237
     }
   ]
 }
