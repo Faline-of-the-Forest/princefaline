@@ -21339,9 +21339,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "mee98egxlotv",
+      "added": 1796451100915,
+      "name": "Shiki: Four Seasons",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9ffc0urgr806",
+          "role": "supp"
+        },
+        {
+          "id": "5a3v5pnt0hk2",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Shiki: Four Seasons</b>",
+      "at": 1796451100923
+    },
+    {
+      "t": "Planned <b>Shiki: Four Seasons</b> (Medium)",
+      "at": 1796451100915
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Scion: God</b>",
       "at": 1796451093663
@@ -21653,14 +21679,6 @@
     {
       "t": "Planned <b>Mythic Bastionland</b> (Long)",
       "at": 1796450890143
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Elysium</b>",
-      "at": 1796450886903
-    },
-    {
-      "t": "Planned <b>Elysium</b> (Long)",
-      "at": 1796450886896
     }
   ]
 }
