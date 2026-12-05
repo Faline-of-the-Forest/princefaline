@@ -21695,9 +21695,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "16h66lmhoujk",
+      "added": 1796451248288,
+      "name": "Into the Wyrd and Wild",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "6buhgrwucknr",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Into the Wyrd and Wild</b>",
+      "at": 1796451248295
+    },
+    {
+      "t": "Planned <b>Into the Wyrd and Wild</b> (Long)",
+      "at": 1796451248288
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Symbaroum</b>",
       "at": 1796451244045
@@ -22009,14 +22031,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Way of the Wicked</b>",
       "at": 1796451026283
-    },
-    {
-      "t": "Planned <b>Way of the Wicked</b> (Epic)",
-      "at": 1796451026275
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Inner Sea World Guide</b>",
-      "at": 1796451023860
     }
   ]
 }
