@@ -21645,9 +21645,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "mxgw2e4uol7r",
+      "added": 1796451236199,
+      "name": "Stormbringer",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tu4bjz6s4jc8",
+          "role": "core"
+        },
+        {
+          "id": "0672lx8rzg1x",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Stormbringer</b>",
+      "at": 1796451236207
+    },
+    {
+      "t": "Planned <b>Stormbringer</b> (Long)",
+      "at": 1796451236199
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Starfinder Adventure Path: Scoured Stars</b>",
       "at": 1796451228092
@@ -21959,14 +21985,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Rappan Athuk</b>",
       "at": 1796451015866
-    },
-    {
-      "t": "Planned <b>Rappan Athuk</b> (Epic)",
-      "at": 1796451015857
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Season of Ghosts</b>",
-      "at": 1796451010055
     }
   ]
 }
