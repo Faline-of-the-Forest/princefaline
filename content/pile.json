@@ -22315,9 +22315,63 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "rzfpfjy5sfb6",
+      "added": 1796451415170,
+      "name": "Break Today",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "i92r51wgskfo",
+          "role": "supp"
+        },
+        {
+          "id": "q1swxsgi50dj",
+          "role": "supp"
+        },
+        {
+          "id": "pg5m2i0kdsen",
+          "role": "supp"
+        },
+        {
+          "id": "q60fh7lm9yya",
+          "role": "supp"
+        },
+        {
+          "id": "4o9tbvwn2df1",
+          "role": "supp"
+        },
+        {
+          "id": "cj4732ukprmz",
+          "role": "supp"
+        },
+        {
+          "id": "kmnz7z6n2q8r",
+          "role": "core"
+        },
+        {
+          "id": "jf8ptgga8hwx",
+          "role": "core"
+        },
+        {
+          "id": "1ttn5dceoqje",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>9</b> materials to <b>Break Today</b>",
+      "at": 1796451415182
+    },
+    {
+      "t": "Planned <b>Break Today</b> (Long)",
+      "at": 1796451415170
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>To Go</b>",
       "at": 1796451397005
@@ -22629,14 +22683,6 @@
     {
       "t": "Planned <b>Tales from the Loop</b> (One-Shot)",
       "at": 1796451258365
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Dark of Hot Springs Island</b>",
-      "at": 1796451256062
-    },
-    {
-      "t": "Planned <b>The Dark of Hot Springs Island</b> (Long)",
-      "at": 1796451256051
     }
   ]
 }
