@@ -19707,9 +19707,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "4bmot7rx84ik",
+      "added": 1796450468060,
+      "name": "EMERGENT",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "l5pqs7ej5u4a",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>EMERGENT</b>",
+      "at": 1796450468078
+    },
+    {
+      "t": "Planned <b>EMERGENT</b> (Medium)",
+      "at": 1796450468060
+    },
     {
       "t": "Assigned <b>3</b> materials to <b>Parlainth: The Forgotten City</b>",
       "at": 1796450462941
@@ -20021,14 +20043,6 @@
     {
       "t": "Planned <b>HOUNDs</b> (One-Shot)",
       "at": 1796405301239
-    },
-    {
-      "t": "Planned <b>Honey Heist</b> (One-Shot)",
-      "at": 1796405298134
-    },
-    {
-      "t": "Planned <b>HOME - Mech x Kaiju Mapmaking RPG</b> (One-Shot)",
-      "at": 1796405291399
     }
   ]
 }
