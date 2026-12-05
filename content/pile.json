@@ -20253,9 +20253,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "gkra2leyd83p",
+      "added": 1796450705989,
+      "name": "The Judas Grail",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0uyo8w0bsf5o",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Judas Grail</b>",
+      "at": 1796450705997
+    },
+    {
+      "t": "Planned <b>The Judas Grail</b> (Long)",
+      "at": 1796450705989
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>KULT: Divinity Lost</b>",
       "at": 1796450703007
@@ -20567,14 +20589,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>DIE: The Roleplaying Game</b>",
       "at": 1796450409379
-    },
-    {
-      "t": "Planned <b>DIE: The Roleplaying Game</b> (Short)",
-      "at": 1796450409365
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Despair Dilemma</b>",
-      "at": 1796450404899
     }
   ]
 }
