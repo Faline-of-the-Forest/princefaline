@@ -296,7 +296,10 @@
       "h": 1.867,
       "rt": "01:52",
       "campaignSlug": "",
-      "slug": "the-wolf-i"
+      "slug": "the-wolf-i",
+      "materials": [
+        "To Change"
+      ]
     },
     {
       "n": 30,
