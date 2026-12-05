@@ -20765,9 +20765,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "64s7xgpxh673",
+      "added": 1796450890143,
+      "name": "Mythic Bastionland",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ou2t8gvc2w9o",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mythic Bastionland</b>",
+      "at": 1796450890151
+    },
+    {
+      "t": "Planned <b>Mythic Bastionland</b> (Long)",
+      "at": 1796450890143
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Elysium</b>",
       "at": 1796450886903
@@ -21079,14 +21101,6 @@
     {
       "t": "Planned <b>Into the Blind</b> (One-Shot)",
       "at": 1796450665111
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>In the Light of a Ghost Star</b>",
-      "at": 1796450662410
-    },
-    {
-      "t": "Planned <b>In the Light of a Ghost Star</b> (One-Shot)",
-      "at": 1796450662410
     }
   ]
 }
