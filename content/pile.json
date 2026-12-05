@@ -22375,9 +22375,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "gpqvqgr8sl6n",
+      "added": 1796451422783,
+      "name": "Transylvania Chronicles",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "gz1t3xkyzlsf",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Transylvania Chronicles</b>",
+      "at": 1796451422794
+    },
+    {
+      "t": "Planned <b>Transylvania Chronicles</b> (Epic)",
+      "at": 1796451422783
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Unworthy</b>",
       "at": 1796451417199
@@ -22689,14 +22711,6 @@
     {
       "t": "Planned <b>Lady Blackbird</b> (One-Shot)",
       "at": 1796451262910
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Tacklebox</b>",
-      "at": 1796451259917
-    },
-    {
-      "t": "Planned <b>Tacklebox</b> (One-Shot)",
-      "at": 1796451259917
     }
   ]
 }
