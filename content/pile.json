@@ -19913,9 +19913,53 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "pxwadere9z8y",
+      "added": 1796450554546,
+      "name": "going rogue 2e",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "s2bbrdkd9obx",
+          "role": "supp"
+        }
+      ]
+    },
+    {
+      "id": "jjndzxxaa08k",
+      "added": 1796450555828,
+      "name": "Ghostboy",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "s64lhg2mx615",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ghostboy</b>",
+      "at": 1796450555828
+    },
+    {
+      "t": "Planned <b>Ghostboy</b> (One-Shot)",
+      "at": 1796450555828
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>going rogue 2e</b>",
+      "at": 1796450554546
+    },
+    {
+      "t": "Planned <b>going rogue 2e</b> (One-Shot)",
+      "at": 1796450554546
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Collectors: The Burning House</b>",
       "at": 1796450552079
@@ -20219,22 +20263,6 @@
     {
       "t": "Edited <b>Chains of Gaelia</b>",
       "at": 1796416077303
-    },
-    {
-      "t": "Planned <b>Chain×Link</b> (One-Shot)",
-      "at": 1796416035400
-    },
-    {
-      "t": "Edited <b>Chain×Link</b>",
-      "at": 1796416030850
-    },
-    {
-      "t": "Planned <b>Castle Noth</b> (Short)",
-      "at": 1796415969434
-    },
-    {
-      "t": "Edited <b>Castle Noth</b>",
-      "at": 1796415954251
     }
   ]
 }
