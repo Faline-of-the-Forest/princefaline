@@ -21949,9 +21949,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ptn0rfyuq36j",
+      "added": 1796451306139,
+      "name": "The Mystery Business",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "9gfckhsg6guv",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Mystery Business</b>",
+      "at": 1796451306139
+    },
+    {
+      "t": "Planned <b>The Mystery Business</b> (One-Shot)",
+      "at": 1796451306139
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>UNIT DH-17</b>",
       "at": 1796451303935
@@ -22263,14 +22285,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Shadows of a Dying Sun</b>",
       "at": 1796451108261
-    },
-    {
-      "t": "Planned <b>Shadows of a Dying Sun</b> (One-Shot)",
-      "at": 1796451108261
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Shiki: Four Seasons</b>",
-      "at": 1796451100923
     }
   ]
 }
