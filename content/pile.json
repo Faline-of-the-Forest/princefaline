@@ -19429,11 +19429,19 @@
         {
           "id": "b5t4dyu9517k",
           "role": "supp"
+        },
+        {
+          "id": "65hzhe5ttc4a",
+          "role": "core"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
+      "at": 1796450273050
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
       "at": 1796450264792
@@ -19749,10 +19757,6 @@
     {
       "t": "Edited <b>Highland Terror</b>",
       "at": 1796404787237
-    },
-    {
-      "t": "Edited <b>Chill: Adventures Into the Unknown</b>",
-      "at": 1796404775191
     }
   ]
 }
