@@ -22149,9 +22149,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "hbwtnt06r3ry",
+      "added": 1796451353566,
+      "name": "Dreamhounds of Paris",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2fjadmboy3f7",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Dreamhounds of Paris</b>",
+      "at": 1796451353573
+    },
+    {
+      "t": "Planned <b>Dreamhounds of Paris</b> (Medium)",
+      "at": 1796451353566
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Cthulhu City</b>",
       "at": 1796451348119
@@ -22463,14 +22485,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Jewel of Yavin</b>",
       "at": 1796451189847
-    },
-    {
-      "t": "Planned <b>The Jewel of Yavin</b> (Long)",
-      "at": 1796451189826
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Operation: Elrood</b>",
-      "at": 1796451166652
     }
   ]
 }
