@@ -21737,9 +21737,53 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "hlpb2vckp2bh",
+      "added": 1796451258365,
+      "name": "Tales from the Loop",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tbdv1v6xp1id",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "sqi2moq2p3il",
+      "added": 1796451259917,
+      "name": "Tacklebox",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "nxighujsydiq",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tacklebox</b>",
+      "at": 1796451259917
+    },
+    {
+      "t": "Planned <b>Tacklebox</b> (One-Shot)",
+      "at": 1796451259917
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tales from the Loop</b>",
+      "at": 1796451258365
+    },
+    {
+      "t": "Planned <b>Tales from the Loop</b> (One-Shot)",
+      "at": 1796451258365
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Dark of Hot Springs Island</b>",
       "at": 1796451256062
@@ -22043,22 +22087,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>PIRATE BORG</b>",
       "at": 1796451041320
-    },
-    {
-      "t": "Planned <b>PIRATE BORG</b> (Short)",
-      "at": 1796451041312
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Pine Shallows</b>",
-      "at": 1796451035668
-    },
-    {
-      "t": "Planned <b>Pine Shallows</b> (One-Shot)",
-      "at": 1796451035668
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Great Pendragon Campaign</b>",
-      "at": 1796451034136
     }
   ]
 }
