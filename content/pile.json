@@ -21297,9 +21297,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "d9whzsz2lbj3",
+      "added": 1796451083679,
+      "name": "School Daze Bundle",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ifl0v5nfne1s",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>School Daze Bundle</b>",
+      "at": 1796451083679
+    },
+    {
+      "t": "Planned <b>School Daze Bundle</b> (One-Shot)",
+      "at": 1796451083679
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Ryuutama: Natural Fantasy Roleplay</b>",
       "at": 1796451078937
@@ -21611,14 +21633,6 @@
     {
       "t": "Planned <b>Mechatron</b> (Long)",
       "at": 1796450878503
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Genlab Alpha</b>",
-      "at": 1796450875068
-    },
-    {
-      "t": "Planned <b>Genlab Alpha</b> (Long)",
-      "at": 1796450875060
     }
   ]
 }
