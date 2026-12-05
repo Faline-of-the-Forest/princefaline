@@ -20839,9 +20839,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "qrayie2ghqp8",
+      "added": 1796450916716,
+      "name": "The Zalozhniy Quartet",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "q4u2y4qif8z8",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Zalozhniy Quartet</b>",
+      "at": 1796450916727
+    },
+    {
+      "t": "Planned <b>The Zalozhniy Quartet</b> (Long)",
+      "at": 1796450916716
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Persephone Extraction</b>",
       "at": 1796450911376
@@ -21153,14 +21175,6 @@
     {
       "t": "Planned <b>The Judas Grail</b> (Long)",
       "at": 1796450705989
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>KULT: Divinity Lost</b>",
-      "at": 1796450703007
-    },
-    {
-      "t": "Planned <b>KULT: Divinity Lost</b> (Long)",
-      "at": 1796450702996
     }
   ]
 }
