@@ -19941,9 +19941,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "8hfr4az9a3wd",
+      "added": 1796450560573,
+      "name": "Girl By Moonlight",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "18m02tssbo0v",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Girl By Moonlight</b>",
+      "at": 1796450560596
+    },
+    {
+      "t": "Planned <b>Girl By Moonlight</b> (Medium)",
+      "at": 1796450560573
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Ghostboy</b>",
       "at": 1796450555828
@@ -20255,14 +20277,6 @@
     {
       "t": "Edited <b>Champions</b>",
       "at": 1796416129390
-    },
-    {
-      "t": "Planned <b>Chains of Gaelia</b> (Medium)",
-      "at": 1796416088504
-    },
-    {
-      "t": "Edited <b>Chains of Gaelia</b>",
-      "at": 1796416077303
     }
   ]
 }
