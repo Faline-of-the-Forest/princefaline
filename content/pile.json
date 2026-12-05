@@ -21219,9 +21219,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "98hp9c7rkq4l",
+      "added": 1796451055941,
+      "name": "Rosewood Abbey",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mg82q6w1h3p7",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Rosewood Abbey</b>",
+      "at": 1796451055941
+    },
+    {
+      "t": "Planned <b>Rosewood Abbey</b> (One-Shot)",
+      "at": 1796451055941
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Rebels of the Outlaw Wastes</b>",
       "at": 1796451047480
@@ -21533,14 +21555,6 @@
     {
       "t": "Planned <b>Mooncroft Manor</b> (One-Shot)",
       "at": 1796450834992
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>MIRU: An Analog Adventure Game</b>",
-      "at": 1796450831871
-    },
-    {
-      "t": "Planned <b>MIRU: An Analog Adventure Game</b> (One-Shot)",
-      "at": 1796450831871
     }
   ]
 }
