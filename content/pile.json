@@ -22515,9 +22515,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "xzjsewtot8wp",
+      "added": 1796451453529,
+      "name": "The Longest Night: A Ghost Hunters Jumpstart",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "d83u11uyt7jm",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Longest Night: A Ghost Hunters Jumpstart</b>",
+      "at": 1796451453529
+    },
+    {
+      "t": "Planned <b>The Longest Night: A Ghost Hunters Jumpstart</b> (One-Shot)",
+      "at": 1796451453529
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>We&#39;re In Danger</b>",
       "at": 1796451450491
@@ -22829,14 +22851,6 @@
     {
       "t": "Planned <b>The Lawnmower Man</b> (One-Shot)",
       "at": 1796451301332
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Laundry Roleplaying Game</b>",
-      "at": 1796451298869
-    },
-    {
-      "t": "Planned <b>The Laundry Roleplaying Game</b> (Medium)",
-      "at": 1796451298861
     }
   ]
 }
