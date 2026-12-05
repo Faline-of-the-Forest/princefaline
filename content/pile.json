@@ -20079,9 +20079,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "skw2eax4b7ar",
+      "added": 1796450611635,
+      "name": "Hell for Leather",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "inhaezqnidej",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Hell for Leather</b>",
+      "at": 1796450611636
+    },
+    {
+      "t": "Planned <b>Hell for Leather</b> (One-Shot)",
+      "at": 1796450611635
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Heart: The City Beneath</b>",
       "at": 1796450609100
@@ -20393,14 +20415,6 @@
     {
       "t": "Planned <b>Night City Stories</b> (Medium)",
       "at": 1796450301164
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>CY_BORG</b>",
-      "at": 1796450291102
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Cozy Town</b>",
-      "at": 1796450285208
     }
   ]
 }
