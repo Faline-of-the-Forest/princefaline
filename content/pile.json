@@ -19855,9 +19855,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "gku7cj5i9ifr",
+      "added": 1796450532759,
+      "name": "RATIONS Collection",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "evkd9ooxumso",
+          "role": "supp"
+        },
+        {
+          "id": "v6aof5nne5k0",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>RATIONS Collection</b>",
+      "at": 1796450532759
+    },
+    {
+      "t": "Planned <b>RATIONS Collection</b> (One-Shot)",
+      "at": 1796450532759
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Fight to Survive: Role-Playing Martial Arts Meets Heart</b>",
       "at": 1796450530593
@@ -20169,14 +20195,6 @@
     {
       "t": "Planned <b>Wetrunner</b> (One-Shot)",
       "at": 1796405650325
-    },
-    {
-      "t": "Planned <b>VIGILANTE [Demo Edition]</b> (One-Shot)",
-      "at": 1796405644385
-    },
-    {
-      "t": "Passed on <b>The Yokai Compendium</b> — No use for this",
-      "at": 1796405635715
     }
   ]
 }
