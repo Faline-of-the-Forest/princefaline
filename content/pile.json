@@ -21991,9 +21991,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "e09u2xsrqalc",
+      "added": 1796451315744,
+      "name": "Tales from Wilderland",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ikfoe3u7lz1b",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tales from Wilderland</b>",
+      "at": 1796451315753
+    },
+    {
+      "t": "Planned <b>Tales from Wilderland</b> (Epic)",
+      "at": 1796451315744
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Ruins of the Lost Realm</b>",
       "at": 1796451311920
@@ -22305,14 +22327,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Sock Puppets</b>",
       "at": 1796451132433
-    },
-    {
-      "t": "Planned <b>Sock Puppets</b> (One-Shot)",
-      "at": 1796451132433
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>JVB</b>",
-      "at": 1796451130233
     }
   ]
 }
