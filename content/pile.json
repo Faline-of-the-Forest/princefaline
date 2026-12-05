@@ -19895,9 +19895,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "7zkfwtvo9xce",
+      "added": 1796450552078,
+      "name": "The Collectors: The Burning House",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "aipnyirot7v0",
+          "role": "supp"
+        },
+        {
+          "id": "3fhw8n64exjn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Collectors: The Burning House</b>",
+      "at": 1796450552079
+    },
+    {
+      "t": "Planned <b>The Collectors: The Burning House</b> (One-Shot)",
+      "at": 1796450552078
+    },
     {
       "t": "Assigned <b>3</b> materials to <b>Raven’s Purge</b>",
       "at": 1796450547377
@@ -20209,14 +20235,6 @@
     {
       "t": "Edited <b>Castle Noth</b>",
       "at": 1796415954251
-    },
-    {
-      "t": "Planned <b>Treasure</b> (Long)",
-      "at": 1796415894495
-    },
-    {
-      "t": "Edited <b>The Rose-Bride&#39;s Plight</b>",
-      "at": 1796415874699
     }
   ]
 }
