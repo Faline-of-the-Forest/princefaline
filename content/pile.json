@@ -20973,9 +20973,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6if8194vjbg4",
+      "added": 1796450990260,
+      "name": "Abomination Vaults",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "14nudvd3x7xe",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Abomination Vaults</b>",
+      "at": 1796450990268
+    },
+    {
+      "t": "Planned <b>Abomination Vaults</b> (Epic)",
+      "at": 1796450990260
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Paris Gondo - The Life-Saving Magic of Inventorying</b>",
       "at": 1796450985209
@@ -21287,14 +21309,6 @@
     {
       "t": "Planned <b>Lilancholy</b> (One-Shot)",
       "at": 1796450776283
-    },
-    {
-      "t": "Assigned <b>3</b> materials to <b>City of Lies</b>",
-      "at": 1796450773453
-    },
-    {
-      "t": "Planned <b>City of Lies</b> (Epic)",
-      "at": 1796450773444
     }
   ]
 }
