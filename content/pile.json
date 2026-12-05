@@ -21569,9 +21569,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "5ny34euxnlfm",
+      "added": 1796451189826,
+      "name": "The Jewel of Yavin",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "pq3fz6a1s4hl",
+          "role": "supp"
+        },
+        {
+          "id": "xns0ix5019bo",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Jewel of Yavin</b>",
+      "at": 1796451189847
+    },
+    {
+      "t": "Planned <b>The Jewel of Yavin</b> (Long)",
+      "at": 1796451189826
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Operation: Elrood</b>",
       "at": 1796451166652
@@ -21883,14 +21909,6 @@
     {
       "t": "Planned <b>Carrion Crown</b> (Epic)",
       "at": 1796450993110
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Abomination Vaults</b>",
-      "at": 1796450990268
-    },
-    {
-      "t": "Planned <b>Abomination Vaults</b> (Epic)",
-      "at": 1796450990260
     }
   ]
 }
