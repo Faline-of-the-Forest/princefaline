@@ -344,7 +344,10 @@
       "h": 4.433,
       "rt": "04:26",
       "campaignSlug": "",
-      "slug": "the-pink-stuff"
+      "slug": "the-pink-stuff",
+      "materials": [
+        "To Change"
+      ]
     },
     {
       "n": 35,
