@@ -21113,9 +21113,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "2jgk9wx1k5by",
+      "added": 1796451028990,
+      "name": "Strength of Thousands",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "n286fz76kj82",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Strength of Thousands</b>",
+      "at": 1796451028997
+    },
+    {
+      "t": "Planned <b>Strength of Thousands</b> (Epic)",
+      "at": 1796451028990
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Way of the Wicked</b>",
       "at": 1796451026283
@@ -21427,14 +21449,6 @@
     {
       "t": "Planned <b>Michtim: Fluffy Adventures</b> (One-Shot)",
       "at": 1796450811495
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Microscope</b>",
-      "at": 1796450810055
-    },
-    {
-      "t": "Planned <b>Microscope</b> (One-Shot)",
-      "at": 1796450810055
     }
   ]
 }
