@@ -19171,6 +19171,10 @@
         {
           "id": "c6pbd883sogw",
           "role": "supp"
+        },
+        {
+          "id": "9brxfouq56dd",
+          "role": "supp"
         }
       ]
     },
@@ -20165,6 +20169,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
+      "at": 1796450656913
+    },
+    {
       "t": "Assigned <b>2</b> materials to <b>Sins of the Past</b>",
       "at": 1796450644278
     },
@@ -20479,10 +20487,6 @@
     {
       "t": "Planned <b>Urban Renewal</b> (One-Shot)",
       "at": 1796450346534
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>DAWN: The RPG</b>",
-      "at": 1796450339175
     }
   ]
 }
