@@ -21371,9 +21371,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ix6pn8zdm5c8",
+      "added": 1796451122312,
+      "name": "Siren’s Call",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3o5nbd45y26c",
+          "role": "supp"
+        },
+        {
+          "id": "b20i5cbip3yk",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Siren’s Call</b>",
+      "at": 1796451122319
+    },
+    {
+      "t": "Planned <b>Siren’s Call</b> (Long)",
+      "at": 1796451122312
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Shadows of a Dying Sun</b>",
       "at": 1796451108261
@@ -21685,14 +21711,6 @@
     {
       "t": "Planned <b>Nechronica: The Long, Long Sequel</b> (Short)",
       "at": 1796450902706
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Monster Island</b>",
-      "at": 1796450899533
-    },
-    {
-      "t": "Planned <b>Monster Island</b> (Epic)",
-      "at": 1796450899525
     }
   ]
 }
