@@ -22543,9 +22543,53 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "6ga8bimutdh2",
+      "added": 1796451459446,
+      "name": "You're In Space And Everything's Fucked",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qi2vquovd8tf",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "fyrm6pijtedk",
+      "added": 1796451460616,
+      "name": "You Will Die In This Place",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "8hhcen2z9ss7",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>You Will Die In This Place</b>",
+      "at": 1796451460616
+    },
+    {
+      "t": "Planned <b>You Will Die In This Place</b> (One-Shot)",
+      "at": 1796451460616
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>You&#39;re In Space And Everything&#39;s Fucked</b>",
+      "at": 1796451459447
+    },
+    {
+      "t": "Planned <b>You&#39;re In Space And Everything&#39;s Fucked</b> (One-Shot)",
+      "at": 1796451459446
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Europe Ablaze</b>",
       "at": 1796451455847
@@ -22849,22 +22893,6 @@
     {
       "t": "Planned <b>Moria: Through the Doors of Durin</b> (Long)",
       "at": 1796451308881
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Mystery Business</b>",
-      "at": 1796451306139
-    },
-    {
-      "t": "Planned <b>The Mystery Business</b> (One-Shot)",
-      "at": 1796451306139
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>UNIT DH-17</b>",
-      "at": 1796451303935
-    },
-    {
-      "t": "Planned <b>UNIT DH-17</b> (One-Shot)",
-      "at": 1796451303935
     }
   ]
 }
