@@ -19873,9 +19873,39 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9pzp5fr59tp9",
+      "added": 1796450547357,
+      "name": "Raven’s Purge",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "xyld7ftvjd9r",
+          "role": "supp"
+        },
+        {
+          "id": "m03b36anhqmr",
+          "role": "core"
+        },
+        {
+          "id": "pja9vlu4eh0l",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>Raven’s Purge</b>",
+      "at": 1796450547377
+    },
+    {
+      "t": "Planned <b>Raven’s Purge</b> (Epic)",
+      "at": 1796450547357
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>RATIONS Collection</b>",
       "at": 1796450532759
@@ -20187,14 +20217,6 @@
     {
       "t": "Edited <b>The Rose-Bride&#39;s Plight</b>",
       "at": 1796415874699
-    },
-    {
-      "t": "Edited <b>Victorian Lost: A Maze of Smoke and Hedge</b>",
-      "at": 1796415844624
-    },
-    {
-      "t": "Planned <b>Wetrunner</b> (One-Shot)",
-      "at": 1796405650325
     }
   ]
 }
