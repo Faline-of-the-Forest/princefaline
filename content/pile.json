@@ -21631,9 +21631,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "wx9zyb9doeyc",
+      "added": 1796451228084,
+      "name": "Starfinder Adventure Path: Scoured Stars",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "k8cpzhnrs7bk",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Starfinder Adventure Path: Scoured Stars</b>",
+      "at": 1796451228092
+    },
+    {
+      "t": "Planned <b>Starfinder Adventure Path: Scoured Stars</b> (Long)",
+      "at": 1796451228084
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Stewpot: Tales from a Fantasy Tavern</b>",
       "at": 1796451222607
@@ -21945,14 +21967,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Season of Ghosts</b>",
       "at": 1796451010055
-    },
-    {
-      "t": "Planned <b>Season of Ghosts</b> (Epic)",
-      "at": 1796451010045
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Rise of the Runelords</b>",
-      "at": 1796451005830
     }
   ]
 }
