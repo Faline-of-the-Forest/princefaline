@@ -21821,9 +21821,105 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rkxqfxggpl6b",
+      "added": 1796451282803,
+      "name": "BLOOD COTILLION",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wjyfrq2oxwwx",
+          "role": "supp"
+        },
+        {
+          "id": "ldbrmt6m0hr8",
+          "role": "supp"
+        },
+        {
+          "id": "ebm3505wtr0j",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "uw2y6mlkpmff",
+      "added": 1796451284427,
+      "name": "Ten Candles",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2kipj0qw2cj8",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "egwn3xxtpn9f",
+      "added": 1796451285507,
+      "name": "Tenra Bansho Zero",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yk6mxqi4cwd4",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "mh82v9ufpokq",
+      "added": 1796451287210,
+      "name": "The Door Locks Behind You",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "g064fvjno7rr",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Door Locks Behind You</b>",
+      "at": 1796451287210
+    },
+    {
+      "t": "Planned <b>The Door Locks Behind You</b> (One-Shot)",
+      "at": 1796451287210
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tenra Bansho Zero</b>",
+      "at": 1796451285507
+    },
+    {
+      "t": "Planned <b>Tenra Bansho Zero</b> (One-Shot)",
+      "at": 1796451285507
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ten Candles</b>",
+      "at": 1796451284427
+    },
+    {
+      "t": "Planned <b>Ten Candles</b> (One-Shot)",
+      "at": 1796451284427
+    },
+    {
+      "t": "Assigned <b>3</b> materials to <b>BLOOD COTILLION</b>",
+      "at": 1796451282814
+    },
+    {
+      "t": "Planned <b>BLOOD COTILLION</b> (Long)",
+      "at": 1796451282803
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>TarotWeaver, a Tarot TTRPG</b>",
       "at": 1796451266060
@@ -22111,38 +22207,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Ryuutama: Natural Fantasy Roleplay</b>",
       "at": 1796451078937
-    },
-    {
-      "t": "Planned <b>Ryuutama: Natural Fantasy Roleplay</b> (Medium)",
-      "at": 1796451078924
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>RuneQuest: First Edition</b>",
-      "at": 1796451072656
-    },
-    {
-      "t": "Planned <b>RuneQuest: First Edition</b> (Long)",
-      "at": 1796451072648
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Runecairn Wardensaga</b>",
-      "at": 1796451061018
-    },
-    {
-      "t": "Planned <b>Runecairn Wardensaga</b> (One-Shot)",
-      "at": 1796451061018
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ritual</b>",
-      "at": 1796451057810
-    },
-    {
-      "t": "Planned <b>Ritual</b> (One-Shot)",
-      "at": 1796451057810
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Rosewood Abbey</b>",
-      "at": 1796451055941
     }
   ]
 }
