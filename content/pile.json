@@ -22487,9 +22487,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "1x16crspt43g",
+      "added": 1796451447292,
+      "name": "The Thousand Thrones",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "7rwewat2b2oe",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Thousand Thrones</b>",
+      "at": 1796451447298
+    },
+    {
+      "t": "Planned <b>The Thousand Thrones</b> (Epic)",
+      "at": 1796451447292
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Enemy Within First Edition</b>",
       "at": 1796451443718
@@ -22801,14 +22823,6 @@
     {
       "t": "Planned <b>The Borellus Connection</b> (Long)",
       "at": 1796451291346
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Door Locks Behind You</b>",
-      "at": 1796451287210
-    },
-    {
-      "t": "Planned <b>The Door Locks Behind You</b> (One-Shot)",
-      "at": 1796451287210
     }
   ]
 }
