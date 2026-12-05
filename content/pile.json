@@ -21587,9 +21587,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "8twkvv7fnqma",
+      "added": 1796451196546,
+      "name": "The DarkStryder Campaign",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "alcrzmiprsny",
+          "role": "supp"
+        },
+        {
+          "id": "982qet7jzs8t",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The DarkStryder Campaign</b>",
+      "at": 1796451196569
+    },
+    {
+      "t": "Planned <b>The DarkStryder Campaign</b> (Epic)",
+      "at": 1796451196546
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>The Jewel of Yavin</b>",
       "at": 1796451189847
@@ -21901,14 +21927,6 @@
     {
       "t": "Planned <b>Curse of the Crimson Throne</b> (Epic)",
       "at": 1796450997003
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Carrion Crown</b>",
-      "at": 1796450993120
-    },
-    {
-      "t": "Planned <b>Carrion Crown</b> (Epic)",
-      "at": 1796450993110
     }
   ]
 }
