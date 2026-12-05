@@ -20143,9 +20143,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "f7ciraiubwgw",
+      "added": 1796450644256,
+      "name": "Sins of the Past",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mo8za775o4xt",
+          "role": "supp"
+        },
+        {
+          "id": "sd04pwg4xj4m",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Sins of the Past</b>",
+      "at": 1796450644278
+    },
+    {
+      "t": "Planned <b>Sins of the Past</b> (Medium)",
+      "at": 1796450644256
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Heroes of Cerulea</b>",
       "at": 1796450638314
@@ -20457,14 +20483,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>DAWN: The RPG</b>",
       "at": 1796450339175
-    },
-    {
-      "t": "Planned <b>DAWN: The RPG</b> (Short)",
-      "at": 1796450339165
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Haarlock’s Legacy Trilogy</b>",
-      "at": 1796450334465
     }
   ]
 }
