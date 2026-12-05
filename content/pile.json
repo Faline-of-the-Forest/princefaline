@@ -19179,6 +19179,14 @@
         {
           "id": "q5vrm77jmq3j",
           "role": "core"
+        },
+        {
+          "id": "gh4tjxdyxv69",
+          "role": "supp"
+        },
+        {
+          "id": "ywcf7zvjtmsb",
+          "role": "supp"
         }
       ]
     },
@@ -21609,9 +21617,39 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "4jrmjgozoaq7",
+      "added": 1796451222607,
+      "name": "Stewpot: Tales from a Fantasy Tavern",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qlpunzss00oz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Stewpot: Tales from a Fantasy Tavern</b>",
+      "at": 1796451222607
+    },
+    {
+      "t": "Planned <b>Stewpot: Tales from a Fantasy Tavern</b> (One-Shot)",
+      "at": 1796451222607
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
+      "at": 1796451220902
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
+      "at": 1796451218660
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
       "at": 1796451216718
@@ -21915,22 +21953,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Rise of the Runelords</b>",
       "at": 1796451005830
-    },
-    {
-      "t": "Planned <b>Rise of the Runelords</b> (Epic)",
-      "at": 1796451005822
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Kingmaker</b>",
-      "at": 1796450999798
-    },
-    {
-      "t": "Planned <b>Kingmaker</b> (Epic)",
-      "at": 1796450999785
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Curse of the Crimson Throne</b>",
-      "at": 1796450997012
     }
   ]
 }
