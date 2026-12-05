@@ -19625,9 +19625,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "3e0p6bdi6rs3",
+      "added": 1796450404899,
+      "name": "Despair Dilemma",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "k3cqv7a63fk6",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Despair Dilemma</b>",
+      "at": 1796450404899
+    },
+    {
+      "t": "Planned <b>Despair Dilemma</b> (One-Shot)",
+      "at": 1796450404899
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Impossible Landscapes</b>",
       "at": 1796450396716
@@ -19939,14 +19961,6 @@
     {
       "t": "Edited <b>Foul Play</b>",
       "at": 1796405216362
-    },
-    {
-      "t": "Assigned <b>Everyone Is John</b> to <b>All Bets Off</b>",
-      "at": 1796405197600
-    },
-    {
-      "t": "Planned <b>ECO MOFOS!!</b> (One-Shot)",
-      "at": 1796405178668
     }
   ]
 }
