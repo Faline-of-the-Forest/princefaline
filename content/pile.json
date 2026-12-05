@@ -22191,9 +22191,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "7a6lectcri3c",
+      "added": 1796451372120,
+      "name": "Triangle Agency: The Amaranth Folder",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yxv4ffq0u64j",
+          "role": "supp"
+        },
+        {
+          "id": "xd008qkbngqs",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Triangle Agency: The Amaranth Folder</b>",
+      "at": 1796451372127
+    },
+    {
+      "t": "Planned <b>Triangle Agency: The Amaranth Folder</b> (Long)",
+      "at": 1796451372120
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Armitage Files</b>",
       "at": 1796451361308
@@ -22505,14 +22531,6 @@
     {
       "t": "Planned <b>Stewpot: Tales from a Fantasy Tavern</b> (One-Shot)",
       "at": 1796451222607
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
-      "at": 1796451220902
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
-      "at": 1796451218660
     }
   ]
 }
