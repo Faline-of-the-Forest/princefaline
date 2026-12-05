@@ -4,5 +4,8 @@
   "sys": "Yazeba's Bed & Breakfast",
   "status": "running",
   "banner": "https://princefalinerpgdiaries.vercel.app/img/user/Images/Banners/bnr_yazebabnb.jpg",
-  "covers": []
+  "covers": [],
+  "materials": [
+    "Yazeba's Bed & Breakfast"
+  ]
 }
