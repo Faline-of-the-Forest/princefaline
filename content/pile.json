@@ -19777,9 +19777,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "azn9fg0l9800",
+      "added": 1796450519232,
+      "name": "The Kerberos Club",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "8ttjhck4yuj7",
+          "role": "core"
+        },
+        {
+          "id": "95z04hmotpn9",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>The Kerberos Club</b>",
+      "at": 1796450519252
+    },
+    {
+      "t": "Planned <b>The Kerberos Club</b> (Short)",
+      "at": 1796450519232
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Fabula Ultima: TTJRPG</b>",
       "at": 1796450500373
@@ -20091,14 +20117,6 @@
     {
       "t": "Planned <b>OBSCURE</b> (One-Shot)",
       "at": 1796405498593
-    },
-    {
-      "t": "Planned <b>NIGHTHAWKS</b> (One-Shot)",
-      "at": 1796405492915
-    },
-    {
-      "t": "Planned <b>THE GAS STATION</b> (One-Shot)",
-      "at": 1796405439200
     }
   ]
 }
