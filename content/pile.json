@@ -22117,9 +22117,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "zl0b2yybqwaz",
+      "added": 1796451343883,
+      "name": "Torg: Roleplaying the Possibility Wars",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "xarc9cs91gfq",
+          "role": "core"
+        },
+        {
+          "id": "7qxvayoz145a",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Torg: Roleplaying the Possibility Wars</b>",
+      "at": 1796451343889
+    },
+    {
+      "t": "Planned <b>Torg: Roleplaying the Possibility Wars</b> (Long)",
+      "at": 1796451343883
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>TOON</b>",
       "at": 1796451332427
@@ -22431,14 +22457,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Star Trek Adventures</b>",
       "at": 1796451162441
-    },
-    {
-      "t": "Planned <b>Star Trek Adventures</b> (One-Shot)",
-      "at": 1796451162441
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Star Frontiers: Alpha Dawn</b>",
-      "at": 1796451158837
     }
   ]
 }
