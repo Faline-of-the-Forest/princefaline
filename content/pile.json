@@ -22209,9 +22209,39 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "f8nbwsbernzv",
+      "added": 1796451379771,
+      "name": "Children of Lilith",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "3db67s569xg7",
+          "role": "supp"
+        },
+        {
+          "id": "8c4znhu6uz01",
+          "role": "core"
+        },
+        {
+          "id": "edvnrgqijdz9",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>Children of Lilith</b>",
+      "at": 1796451379778
+    },
+    {
+      "t": "Planned <b>Children of Lilith</b> (Long)",
+      "at": 1796451379771
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Triangle Agency: The Amaranth Folder</b>",
       "at": 1796451372127
@@ -22523,14 +22553,6 @@
     {
       "t": "Planned <b>Starfinder Adventure Path: Scoured Stars</b> (Long)",
       "at": 1796451228084
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Stewpot: Tales from a Fantasy Tavern</b>",
-      "at": 1796451222607
-    },
-    {
-      "t": "Planned <b>Stewpot: Tales from a Fantasy Tavern</b> (One-Shot)",
-      "at": 1796451222607
     }
   ]
 }
