@@ -20323,9 +20323,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "22kyngake5nt",
+      "added": 1796450749481,
+      "name": "Operation Winter Scar",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mu1c7uneajj7",
+          "role": "supp"
+        },
+        {
+          "id": "2r7x9htw32zn",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Operation Winter Scar</b>",
+      "at": 1796450749490
+    },
+    {
+      "t": "Planned <b>Operation Winter Scar</b> (Long)",
+      "at": 1796450749481
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>No Room for a Wallflower: Act 1</b>",
       "at": 1796450735638
@@ -20637,14 +20663,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Escape from Dino Island</b>",
       "at": 1796450489462
-    },
-    {
-      "t": "Planned <b>Escape from Dino Island</b> (One-Shot)",
-      "at": 1796450489462
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>EMERGENT</b>",
-      "at": 1796450468078
     }
   ]
 }
