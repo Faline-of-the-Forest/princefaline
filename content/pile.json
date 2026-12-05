@@ -21265,9 +21265,35 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "p3tq3guil30o",
+      "added": 1796451072648,
+      "name": "RuneQuest: First Edition",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "slcoht4nfe1p",
+          "role": "core"
+        },
+        {
+          "id": "vzx5f2amxwzh",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>RuneQuest: First Edition</b>",
+      "at": 1796451072656
+    },
+    {
+      "t": "Planned <b>RuneQuest: First Edition</b> (Long)",
+      "at": 1796451072648
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Runecairn Wardensaga</b>",
       "at": 1796451061018
@@ -21579,14 +21605,6 @@
     {
       "t": "Planned <b>Ad Astra</b> (Long)",
       "at": 1796450871941
-    },
-    {
-      "t": "Assigned <b>3</b> materials to <b>Bergen Chrypt: Archfrost</b>",
-      "at": 1796450867921
-    },
-    {
-      "t": "Planned <b>Bergen Chrypt: Archfrost</b> (Long)",
-      "at": 1796450867913
     }
   ]
 }
