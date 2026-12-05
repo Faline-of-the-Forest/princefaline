@@ -21663,9 +21663,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "q45wuaogooga",
+      "added": 1796451240394,
+      "name": "Substratum Protocol",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "wyegvliguxgu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Substratum Protocol</b>",
+      "at": 1796451240394
+    },
+    {
+      "t": "Planned <b>Substratum Protocol</b> (One-Shot)",
+      "at": 1796451240394
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Stormbringer</b>",
       "at": 1796451236207
@@ -21977,14 +21999,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Strange Aeons</b>",
       "at": 1796451019517
-    },
-    {
-      "t": "Planned <b>Strange Aeons</b> (Epic)",
-      "at": 1796451019510
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Rappan Athuk</b>",
-      "at": 1796451015866
     }
   ]
 }
