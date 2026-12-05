@@ -22473,9 +22473,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "jbbtqc8jt1bw",
+      "added": 1796451443708,
+      "name": "The Enemy Within First Edition",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "024t2uf4kxnq",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Enemy Within First Edition</b>",
+      "at": 1796451443718
+    },
+    {
+      "t": "Planned <b>The Enemy Within First Edition</b> (Epic)",
+      "at": 1796451443708
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Night of Blood</b>",
       "at": 1796451440936
@@ -22787,14 +22809,6 @@
     {
       "t": "Planned <b>The Door Locks Behind You</b> (One-Shot)",
       "at": 1796451287210
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Tenra Bansho Zero</b>",
-      "at": 1796451285507
-    },
-    {
-      "t": "Planned <b>Tenra Bansho Zero</b> (One-Shot)",
-      "at": 1796451285507
     }
   ]
 }
