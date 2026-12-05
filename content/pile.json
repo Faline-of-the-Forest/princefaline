@@ -20497,9 +20497,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "mkglid8pfai8",
+      "added": 1796450802416,
+      "name": "Mausritter: The Estate Adventure Collection",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "qd1660u35lf7",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mausritter: The Estate Adventure Collection</b>",
+      "at": 1796450802425
+    },
+    {
+      "t": "Planned <b>Mausritter: The Estate Adventure Collection</b> (Long)",
+      "at": 1796450802416
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>MASHED: A Korean War MASH RPG</b>",
       "at": 1796450798737
@@ -20811,14 +20833,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Collectors: The Burning House</b>",
       "at": 1796450552079
-    },
-    {
-      "t": "Planned <b>The Collectors: The Burning House</b> (One-Shot)",
-      "at": 1796450552078
-    },
-    {
-      "t": "Assigned <b>3</b> materials to <b>Raven’s Purge</b>",
-      "at": 1796450547377
     }
   ]
 }
