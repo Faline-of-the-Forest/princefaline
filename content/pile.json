@@ -21357,9 +21357,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "nmd5o875luhx",
+      "added": 1796451108261,
+      "name": "Shadows of a Dying Sun",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "axgirgbbrttp",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Shadows of a Dying Sun</b>",
+      "at": 1796451108261
+    },
+    {
+      "t": "Planned <b>Shadows of a Dying Sun</b> (One-Shot)",
+      "at": 1796451108261
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Shiki: Four Seasons</b>",
       "at": 1796451100923
@@ -21671,14 +21693,6 @@
     {
       "t": "Planned <b>Monster Island</b> (Epic)",
       "at": 1796450899525
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Mythic Bastionland</b>",
-      "at": 1796450890151
-    },
-    {
-      "t": "Planned <b>Mythic Bastionland</b> (Long)",
-      "at": 1796450890143
     }
   ]
 }
