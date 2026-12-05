@@ -21325,9 +21325,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "gqwqzn57lj87",
+      "added": 1796451093655,
+      "name": "Scion: God",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "m04ddm8z6630",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Scion: God</b>",
+      "at": 1796451093663
+    },
+    {
+      "t": "Planned <b>Scion: God</b> (Long)",
+      "at": 1796451093655
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Scion: Demigod</b>",
       "at": 1796451087376
@@ -21639,14 +21661,6 @@
     {
       "t": "Planned <b>Elysium</b> (Long)",
       "at": 1796450886896
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Mutant: Year Zero</b>",
-      "at": 1796450882501
-    },
-    {
-      "t": "Planned <b>Mutant: Year Zero</b> (Long)",
-      "at": 1796450882493
     }
   ]
 }
