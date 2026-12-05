@@ -21963,9 +21963,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ede2bi27q5ap",
+      "added": 1796451308881,
+      "name": "Moria: Through the Doors of Durin",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mrlxvt8vzccq",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Moria: Through the Doors of Durin</b>",
+      "at": 1796451308888
+    },
+    {
+      "t": "Planned <b>Moria: Through the Doors of Durin</b> (Long)",
+      "at": 1796451308881
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Mystery Business</b>",
       "at": 1796451306139
@@ -22277,14 +22299,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Siren’s Call</b>",
       "at": 1796451122319
-    },
-    {
-      "t": "Planned <b>Siren’s Call</b> (Long)",
-      "at": 1796451122312
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Shadows of a Dying Sun</b>",
-      "at": 1796451108261
     }
   ]
 }
