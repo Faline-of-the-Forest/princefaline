@@ -21765,9 +21765,97 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "rg0m1rrwp5tq",
+      "added": 1796451262910,
+      "name": "Lady Blackbird",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2vapxsr4qgw6",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "1wk3ssk8p6kl",
+      "added": 1796451263877,
+      "name": "Lord Scurlock",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "bz5raepcus3n",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "zx9duftep7f8",
+      "added": 1796451264980,
+      "name": "Magister Lor",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "w27s9brwpsry",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "0jvyn5hcp898",
+      "added": 1796451266060,
+      "name": "TarotWeaver, a Tarot TTRPG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "19k0zrfzvzuu",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>TarotWeaver, a Tarot TTRPG</b>",
+      "at": 1796451266060
+    },
+    {
+      "t": "Planned <b>TarotWeaver, a Tarot TTRPG</b> (One-Shot)",
+      "at": 1796451266060
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Magister Lor</b>",
+      "at": 1796451264980
+    },
+    {
+      "t": "Planned <b>Magister Lor</b> (One-Shot)",
+      "at": 1796451264980
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Lord Scurlock</b>",
+      "at": 1796451263877
+    },
+    {
+      "t": "Planned <b>Lord Scurlock</b> (One-Shot)",
+      "at": 1796451263877
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Lady Blackbird</b>",
+      "at": 1796451262910
+    },
+    {
+      "t": "Planned <b>Lady Blackbird</b> (One-Shot)",
+      "at": 1796451262910
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Tacklebox</b>",
       "at": 1796451259917
@@ -22055,38 +22143,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Rosewood Abbey</b>",
       "at": 1796451055941
-    },
-    {
-      "t": "Planned <b>Rosewood Abbey</b> (One-Shot)",
-      "at": 1796451055941
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Rebels of the Outlaw Wastes</b>",
-      "at": 1796451047480
-    },
-    {
-      "t": "Planned <b>Rebels of the Outlaw Wastes</b> (One-Shot)",
-      "at": 1796451047480
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>QUANTUM NOBODIES</b>",
-      "at": 1796451046439
-    },
-    {
-      "t": "Planned <b>QUANTUM NOBODIES</b> (One-Shot)",
-      "at": 1796451046439
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Push SRD</b>",
-      "at": 1796451045051
-    },
-    {
-      "t": "Planned <b>Push SRD</b> (One-Shot)",
-      "at": 1796451045051
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>PIRATE BORG</b>",
-      "at": 1796451041320
     }
   ]
 }
