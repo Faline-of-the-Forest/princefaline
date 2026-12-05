@@ -20179,9 +20179,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ia930z48cck7",
+      "added": 1796450665111,
+      "name": "Into the Blind",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "sntno2zyl46y",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Into the Blind</b>",
+      "at": 1796450665111
+    },
+    {
+      "t": "Planned <b>Into the Blind</b> (One-Shot)",
+      "at": 1796450665111
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>In the Light of a Ghost Star</b>",
       "at": 1796450662410
@@ -20493,14 +20515,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Last Sons</b>",
       "at": 1796450361474
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Flood</b>",
-      "at": 1796450356961
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>The Flood</b>",
-      "at": 1796450354365
     }
   ]
 }
