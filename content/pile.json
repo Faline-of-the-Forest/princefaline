@@ -20525,9 +20525,53 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "smem2ysmfgef",
+      "added": 1796450810055,
+      "name": "Microscope",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "uog6is2atn0l",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "8gnbnd2xfhif",
+      "added": 1796450811495,
+      "name": "Michtim: Fluffy Adventures",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "m5h7uw24wgxa",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Michtim: Fluffy Adventures</b>",
+      "at": 1796450811495
+    },
+    {
+      "t": "Planned <b>Michtim: Fluffy Adventures</b> (One-Shot)",
+      "at": 1796450811495
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Microscope</b>",
+      "at": 1796450810055
+    },
+    {
+      "t": "Planned <b>Microscope</b> (One-Shot)",
+      "at": 1796450810055
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Vitacernis</b>",
       "at": 1796450805634
@@ -20831,22 +20875,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Girl By Moonlight</b>",
       "at": 1796450560596
-    },
-    {
-      "t": "Planned <b>Girl By Moonlight</b> (Medium)",
-      "at": 1796450560573
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ghostboy</b>",
-      "at": 1796450555828
-    },
-    {
-      "t": "Planned <b>Ghostboy</b> (One-Shot)",
-      "at": 1796450555828
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>going rogue 2e</b>",
-      "at": 1796450554546
     }
   ]
 }
