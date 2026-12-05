@@ -21931,9 +21931,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "vg0n7rkaq1hb",
+      "added": 1796451303935,
+      "name": "UNIT DH-17",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "c5xu9kwty8th",
+          "role": "supp"
+        },
+        {
+          "id": "x8mzwozjuwpz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>UNIT DH-17</b>",
+      "at": 1796451303935
+    },
+    {
+      "t": "Planned <b>UNIT DH-17</b> (One-Shot)",
+      "at": 1796451303935
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Lawnmower Man</b>",
       "at": 1796451301332
@@ -22245,14 +22271,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Shiki: Four Seasons</b>",
       "at": 1796451100923
-    },
-    {
-      "t": "Planned <b>Shiki: Four Seasons</b> (Medium)",
-      "at": 1796451100915
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Scion: God</b>",
-      "at": 1796451093663
     }
   ]
 }
