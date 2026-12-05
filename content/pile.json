@@ -20779,9 +20779,35 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "9dtikn1phdfp",
+      "added": 1796450899525,
+      "name": "Monster Island",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "40xzwf12ohi8",
+          "role": "supp"
+        },
+        {
+          "id": "bl0ztczm48ep",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>2</b> materials to <b>Monster Island</b>",
+      "at": 1796450899533
+    },
+    {
+      "t": "Planned <b>Monster Island</b> (Epic)",
+      "at": 1796450899525
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Mythic Bastionland</b>",
       "at": 1796450890151
@@ -21093,14 +21119,6 @@
     {
       "t": "Planned <b>Karanduun - Make God Bleed Edition</b> (Short)",
       "at": 1796450679027
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Into the Blind</b>",
-      "at": 1796450665111
-    },
-    {
-      "t": "Planned <b>Into the Blind</b> (One-Shot)",
-      "at": 1796450665111
     }
   ]
 }
