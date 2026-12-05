@@ -20723,9 +20723,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "oa3utm8ngx7r",
+      "added": 1796450878503,
+      "name": "Mechatron",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "jn8itlumybcs",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Mechatron</b>",
+      "at": 1796450878511
+    },
+    {
+      "t": "Planned <b>Mechatron</b> (Long)",
+      "at": 1796450878503
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Genlab Alpha</b>",
       "at": 1796450875068
@@ -21037,14 +21059,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Heroes of Cerulea</b>",
       "at": 1796450638314
-    },
-    {
-      "t": "Planned <b>Heroes of Cerulea</b> (One-Shot)",
-      "at": 1796450638314
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Huntervania</b>",
-      "at": 1796450636866
     }
   ]
 }
