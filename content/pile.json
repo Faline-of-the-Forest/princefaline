@@ -21015,9 +21015,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "sned1udjjisp",
+      "added": 1796450999785,
+      "name": "Kingmaker",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "1fuycs3bjsl3",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Kingmaker</b>",
+      "at": 1796450999798
+    },
+    {
+      "t": "Planned <b>Kingmaker</b> (Epic)",
+      "at": 1796450999785
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Curse of the Crimson Throne</b>",
       "at": 1796450997012
@@ -21329,14 +21351,6 @@
     {
       "t": "Planned <b>Little Wolves: A Realm of Folk and Fae</b> (One-Shot)",
       "at": 1796450788972
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>This Mortal Coil</b>",
-      "at": 1796450786923
-    },
-    {
-      "t": "Planned <b>This Mortal Coil</b> (Medium)",
-      "at": 1796450786914
     }
   ]
 }
