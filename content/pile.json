@@ -22075,9 +22075,75 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "an0enmz2qlq9",
+      "added": 1796451330177,
+      "name": "THEY FEED ON FEAR (1E)",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tkzor07tn32y",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "8yiezhivqmil",
+      "added": 1796451331197,
+      "name": "this person should not exist",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e6m78r5jgu9z",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "z3quclr0qngr",
+      "added": 1796451332427,
+      "name": "TOON",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lv4i11k314te",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>TOON</b>",
+      "at": 1796451332427
+    },
+    {
+      "t": "Planned <b>TOON</b> (One-Shot)",
+      "at": 1796451332427
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>this person should not exist</b>",
+      "at": 1796451331197
+    },
+    {
+      "t": "Planned <b>this person should not exist</b> (One-Shot)",
+      "at": 1796451331197
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>THEY FEED ON FEAR (1E)</b>",
+      "at": 1796451330178
+    },
+    {
+      "t": "Planned <b>THEY FEED ON FEAR (1E)</b> (One-Shot)",
+      "at": 1796451330178
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Witch Is Dead</b>",
       "at": 1796451327860
@@ -22373,30 +22439,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Star Frontiers: Alpha Dawn</b>",
       "at": 1796451158837
-    },
-    {
-      "t": "Planned <b>Star Frontiers: Alpha Dawn</b> (Long)",
-      "at": 1796451158829
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Spycraft 2.0</b>",
-      "at": 1796451152818
-    },
-    {
-      "t": "Planned <b>Spycraft 2.0</b> (One-Shot)",
-      "at": 1796451152818
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>SPROUTS ~ RPG</b>",
-      "at": 1796451149480
-    },
-    {
-      "t": "Planned <b>SPROUTS ~ RPG</b> (One-Shot)",
-      "at": 1796451149480
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Spirit of the Century</b>",
-      "at": 1796451148390
     }
   ]
 }
