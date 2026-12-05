@@ -21709,9 +21709,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "tfp5e5nfoxd5",
+      "added": 1796451251945,
+      "name": "Swineheart Motel",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "x6a6rma6hfo1",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Swineheart Motel</b>",
+      "at": 1796451251945
+    },
+    {
+      "t": "Planned <b>Swineheart Motel</b> (One-Shot)",
+      "at": 1796451251945
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Into the Wyrd and Wild</b>",
       "at": 1796451248295
@@ -22023,14 +22045,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Strength of Thousands</b>",
       "at": 1796451028997
-    },
-    {
-      "t": "Planned <b>Strength of Thousands</b> (Epic)",
-      "at": 1796451028990
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Way of the Wicked</b>",
-      "at": 1796451026283
     }
   ]
 }
