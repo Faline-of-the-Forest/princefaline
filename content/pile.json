@@ -21885,9 +21885,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "1pxioh4sprrm",
+      "added": 1796451291346,
+      "name": "The Borellus Connection",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "0q8bz2b4d5a8",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Borellus Connection</b>",
+      "at": 1796451291354
+    },
+    {
+      "t": "Planned <b>The Borellus Connection</b> (Long)",
+      "at": 1796451291346
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Door Locks Behind You</b>",
       "at": 1796451287210
@@ -22199,14 +22221,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>School Daze Bundle</b>",
       "at": 1796451083679
-    },
-    {
-      "t": "Planned <b>School Daze Bundle</b> (One-Shot)",
-      "at": 1796451083679
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ryuutama: Natural Fantasy Roleplay</b>",
-      "at": 1796451078937
     }
   ]
 }
