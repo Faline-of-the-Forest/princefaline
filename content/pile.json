@@ -22019,9 +22019,53 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "bv7xr5i4qf8i",
+      "added": 1796451321762,
+      "name": "The Sticker Game: A Solo Journaling Experience",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "um6dbx1imcs4",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "ec8c7am9qg6o",
+      "added": 1796451322992,
+      "name": "The Thunder Perfect Mind",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5q5a1ty9774w",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Thunder Perfect Mind</b>",
+      "at": 1796451322992
+    },
+    {
+      "t": "Planned <b>The Thunder Perfect Mind</b> (One-Shot)",
+      "at": 1796451322992
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Sticker Game: A Solo Journaling Experience</b>",
+      "at": 1796451321762
+    },
+    {
+      "t": "Planned <b>The Sticker Game: A Solo Journaling Experience</b> (One-Shot)",
+      "at": 1796451321762
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Darkening of Mirkwood</b>",
       "at": 1796451318827
@@ -22325,22 +22369,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Songbirds</b>",
       "at": 1796451143316
-    },
-    {
-      "t": "Planned <b>Songbirds</b> (One-Shot)",
-      "at": 1796451143316
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Something Is Wrong With This House</b>",
-      "at": 1796451135005
-    },
-    {
-      "t": "Planned <b>Something Is Wrong With This House</b> (One-Shot)",
-      "at": 1796451135005
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Solstice 1 &amp; 2</b>",
-      "at": 1796451133640
     }
   ]
 }
