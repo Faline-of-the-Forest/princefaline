@@ -17537,6 +17537,10 @@
         {
           "id": "cbl7jrrhmm42",
           "role": "supp"
+        },
+        {
+          "id": "p7scakd9xj4l",
+          "role": "supp"
         }
       ]
     },
@@ -19579,6 +19583,10 @@
   ],
   "log": [
     {
+      "t": "Assigned <b>1</b> materials to <b>Last Sons</b>",
+      "at": 1796450361474
+    },
+    {
       "t": "Assigned <b>1</b> materials to <b>The Flood</b>",
       "at": 1796450356961
     },
@@ -19893,10 +19901,6 @@
     {
       "t": "Edited <b>Desperation</b>",
       "at": 1796405059312
-    },
-    {
-      "t": "Planned <b>The Birth of Inauro</b> (One-Shot)",
-      "at": 1796405042332
     }
   ]
 }
