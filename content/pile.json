@@ -20165,9 +20165,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "p15fexv7cah6",
+      "added": 1796450662410,
+      "name": "In the Light of a Ghost Star",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "5co6rovkwiaz",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>In the Light of a Ghost Star</b>",
+      "at": 1796450662410
+    },
+    {
+      "t": "Planned <b>In the Light of a Ghost Star</b> (One-Shot)",
+      "at": 1796450662410
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
       "at": 1796450656913
@@ -20479,14 +20501,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>The Flood</b>",
       "at": 1796450354365
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Urban Renewal</b>",
-      "at": 1796450346534
-    },
-    {
-      "t": "Planned <b>Urban Renewal</b> (One-Shot)",
-      "at": 1796450346534
     }
   ]
 }
