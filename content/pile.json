@@ -19535,9 +19535,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "gxcpuf6k5d25",
+      "added": 1796450339165,
+      "name": "DAWN: The RPG",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2hyosz17u273",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>DAWN: The RPG</b>",
+      "at": 1796450339175
+    },
+    {
+      "t": "Planned <b>DAWN: The RPG</b> (Short)",
+      "at": 1796450339165
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Haarlock’s Legacy Trilogy</b>",
       "at": 1796450334465
@@ -19849,14 +19871,6 @@
     {
       "t": "Planned <b>DAISY CHAINSAW</b> (One-Shot)",
       "at": 1796405007097
-    },
-    {
-      "t": "Edited <b>DAISY CHAINSAW</b>",
-      "at": 1796405001300
-    },
-    {
-      "t": "Edited <b>DAISY CHAINSAW</b>",
-      "at": 1796404995766
     }
   ]
 }
