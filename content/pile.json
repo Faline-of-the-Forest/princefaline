@@ -19685,9 +19685,39 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "s1x1r96880ju",
+      "added": 1796450462922,
+      "name": "Parlainth: The Forgotten City",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zp6eaoiz0q00",
+          "role": "supp"
+        },
+        {
+          "id": "zsyr40qzl9xk",
+          "role": "core"
+        },
+        {
+          "id": "5mviyfjgw65f",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>3</b> materials to <b>Parlainth: The Forgotten City</b>",
+      "at": 1796450462941
+    },
+    {
+      "t": "Planned <b>Parlainth: The Forgotten City</b> (Long)",
+      "at": 1796450462922
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Neverland: A Fantasy Role-Playing Setting</b>",
       "at": 1796450441326
@@ -19999,14 +20029,6 @@
     {
       "t": "Planned <b>HOME - Mech x Kaiju Mapmaking RPG</b> (One-Shot)",
       "at": 1796405291399
-    },
-    {
-      "t": "Planned <b>Hieronymus: Garden of Earthly Delights Edition</b> (One-Shot)",
-      "at": 1796405288421
-    },
-    {
-      "t": "Planned <b>Hellriders</b> (One-Shot)",
-      "at": 1796405273714
     }
   ]
 }
