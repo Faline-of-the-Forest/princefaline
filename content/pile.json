@@ -19390,9 +19390,22 @@
       "status": "planned",
       "pitch": "",
       "items": []
+    },
+    {
+      "id": "szal1alekhew",
+      "added": 1796447685416,
+      "name": "Eat the Reich",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": []
     }
   ],
   "log": [
+    {
+      "t": "Planned <b>Eat the Reich</b> (One-Shot)",
+      "at": 1796447685416
+    },
     {
       "t": "Planned <b>Labyrinth</b> (One-Shot)",
       "at": 1796447661446
@@ -19708,10 +19721,6 @@
     {
       "t": "Assigned <b>CBR+PNK Core</b> to <b>PRDTR</b>",
       "at": 1796404730155
-    },
-    {
-      "t": "Assigned <b>Mind the Gap</b> to <b>Mind the Gap</b>",
-      "at": 1796404722070
     }
   ]
 }
