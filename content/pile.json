@@ -20899,9 +20899,53 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "asgw1qhli4lu",
+      "added": 1796450934738,
+      "name": "Orpheus",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "yza1h6vrddlj",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "b3brlp08i5vz",
+      "added": 1796450936399,
+      "name": "Our Haunt",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "fccjr74s38fw",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Our Haunt</b>",
+      "at": 1796450936399
+    },
+    {
+      "t": "Planned <b>Our Haunt</b> (One-Shot)",
+      "at": 1796450936399
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Orpheus</b>",
+      "at": 1796450934745
+    },
+    {
+      "t": "Planned <b>Orpheus</b> (Long)",
+      "at": 1796450934738
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Normality: A Guide for Prospective GMs</b>",
       "at": 1796450923004
@@ -21205,22 +21249,6 @@
     {
       "t": "Planned <b>Operation Winter Scar</b> (Long)",
       "at": 1796450749481
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>No Room for a Wallflower: Act 1</b>",
-      "at": 1796450735638
-    },
-    {
-      "t": "Planned <b>No Room for a Wallflower: Act 1</b> (Long)",
-      "at": 1796450735629
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>A Red &amp; Pleasant Land</b>",
-      "at": 1796450723863
-    },
-    {
-      "t": "Planned <b>A Red &amp; Pleasant Land</b> (Long)",
-      "at": 1796450723854
     }
   ]
 }
