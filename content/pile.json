@@ -19403,19 +19403,27 @@
     {
       "id": "d4mks5xyudeo",
       "added": 1796449826400,
-      "name": "Chuubo’s Marvelous Wish-Granting Engine",
-      "length": "Short",
+      "name": "Fortitude: The Glass-Maker's Dragon",
+      "length": "Epic",
       "status": "planned",
       "pitch": "",
       "items": [
         {
           "id": "87o769xiyder",
           "role": "core"
+        },
+        {
+          "id": "lnthn94ahhnv",
+          "role": "supp"
         }
       ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>Fortitude: The Glass-Maker’s Dragon</b> to <b>Fortitude: The Glass-Maker&#39;s Dragon</b>",
+      "at": 1796450251426
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Chuubo’s Marvelous Wish-Granting Engine</b>",
       "at": 1796449826400
@@ -19731,10 +19739,6 @@
     {
       "t": "Assigned <b>PRDTR</b> to <b>PRDTR</b>",
       "at": 1796404741135
-    },
-    {
-      "t": "Passed on <b>+Weird</b> — Enough CBR+PNK",
-      "at": 1796404733746
     }
   ]
 }
