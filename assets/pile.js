@@ -227,7 +227,7 @@
     }));
   }
   function shell() {
-    root.innerHTML = '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
+    root.innerHTML = '<nav class="pl-tabs" id="pl-tabs">' + [["materials", "Materials"], ["assign", "Assign"], ["campaigns", "Campaigns"], ["passed", "Passed"], ["log", "Log"]].map(function (t) { return '<button type="button" data-v="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</nav>" +
       '<div id="pl-view"></div>';
     $("#pl-tabs").onclick = function (e) { var b = e.target.closest("button"); if (!b) return; ui.view = b.dataset.v; saveUI(); render(); };
   }
@@ -244,7 +244,7 @@
   function render() {
     if (!loaded) return;
     $$("#pl-tabs button").forEach(function (b) { b.classList.toggle("on", b.dataset.v === ui.view); });
-    ({ materials: vMaterials, campaigns: vCampaigns, passed: vPassed, log: vLog })[ui.view]();
+    ({ materials: vMaterials, assign: vAssign, campaigns: vCampaigns, passed: vPassed, log: vLog })[ui.view]();
   }
 
   /* ---------- shared controls ---------- */
@@ -272,6 +272,7 @@
     own: { owned: { label: "Owned", test: function (m) { return !!(m.own && m.own.length); } }, unowned: { label: "Unowned", test: function (m) { return !(m.own && m.own.length); } } },
     rev: { reviewed: { label: "Reviewed", test: isRev }, notrev: { label: "Not reviewed", test: function (m) { return !isRev(m); } } }
   };
+  var sel = {};   // ids ticked for bulk assignment
   function vMaterials() {
     var s = ui.m, cnt = counts();
     s.f = s.f || {};
@@ -292,10 +293,10 @@
     var body;
     if (!list.length) body = '<div class="pl-empty">' + (db.materials.length ? "Nothing matches these filters." : "The pile is empty. Add the first book that caught your eye.") + "</div>";
     else if (s.layout === "grid") body = '<div class="pl-grid">' + list.map(tome).join("") + "</div>";
-    else body = '<table class="pl-list"><thead><tr><th></th>' + th(s, "title", "Title") + th(s, "type", "Type", "hide-m") + th(s, "system", "Game", "hide-m") + '<th class="hide-m">Engine</th>' + '<th class="hide-m">Owned</th>' + th(s, "camps", "Campaigns", "hide-m") + th(s, "status", "Status") + th(s, "rev", "Review") + th(s, "added", "Added", "hide-m") + "</tr></thead><tbody>" +
+    else body = '<table class="pl-list"><thead><tr><th class="pl-sel"><input type="checkbox" id="pl-ckall" title="Select everything shown"></th><th></th>' + th(s, "title", "Title") + th(s, "type", "Type", "hide-m") + th(s, "system", "Game", "hide-m") + '<th class="hide-m">Engine</th>' + '<th class="hide-m">Owned</th>' + th(s, "camps", "Campaigns", "hide-m") + th(s, "status", "Status") + th(s, "rev", "Review") + th(s, "added", "Added", "hide-m") + "</tr></thead><tbody>" +
       list.map(function (m) {
         var r = revOf(m);
-        return '<tr class="r" data-id="' + m.id + '"><td>' + (m.img ? '<img class="thumb" src="' + esc(m.img) + '" alt="">' : '<span class="thumb"></span>') + '</td><td class="t">' + esc(m.title) + '</td><td class="hide-m">' + esc(m.type) + '</td><td class="hide-m">' + esc(m.system) + '</td><td class="hide-m">' + esc(m.engine) + '</td><td class="hide-m">' + (esc((m.own || []).join(", ")) || "—") + '</td><td class="hide-m">' + (campsFor(m.id).map(function (c) { return esc(c.name); }).join(", ") || "—") + "</td><td>" + pill(status(m)) + "</td><td>" + (r ? stars(r.stars) : '<span class="pl-dim">—</span>') + '</td><td class="hide-m">' + fmtD(m.added) + "</td></tr>";
+        return '<tr class="r" data-id="' + m.id + '"><td class="pl-sel"><input type="checkbox" class="pl-ck" data-ck="' + m.id + '" ' + (sel[m.id] ? "checked" : "") + '></td><td>' + (m.img ? '<img class="thumb" src="' + esc(m.img) + '" alt="">' : '<span class="thumb"></span>') + '</td><td class="t">' + esc(m.title) + '</td><td class="hide-m">' + esc(m.type) + '</td><td class="hide-m">' + esc(m.system) + '</td><td class="hide-m">' + esc(m.engine) + '</td><td class="hide-m">' + (esc((m.own || []).join(", ")) || "—") + '</td><td class="hide-m">' + (campsFor(m.id).map(function (c) { return esc(c.name); }).join(", ") || "—") + "</td><td>" + pill(status(m)) + "</td><td>" + (r ? stars(r.stars) : '<span class="pl-dim">—</span>') + '</td><td class="hide-m">' + fmtD(m.added) + "</td></tr>";
       }).join("") + "</tbody></table>";
     $("#pl-view").innerHTML =
       '<div class="pl-head"><h2>Materials</h2><button type="button" class="pl-btn dash" id="pl-add">+ New material</button><span class="grow"></span>' + seg(s.layout) + "</div>" +
@@ -304,7 +305,13 @@
       '<select id="pl-sf">' + opt("", "All games", s.system) + systems.map(function (t) { return opt(t, t, s.system); }).join("") + "</select>" +
       (engines.length ? '<select id="pl-ef">' + opt("", "All engines", s.engine) + engines.map(function (t) { return opt(t, t, s.engine); }).join("") + "</select>" : "") +
       '<select id="pl-sort">' + [["added|-1", "Newest"], ["added|1", "Oldest"], ["title|1", "Title A–Z"], ["system|1", "Game"], ["type|1", "Type"], ["status|1", "Status"], ["rev|-1", "Rating"]].map(function (o) { return opt(o[0], o[1], s.sort + "|" + s.dir); }).join("") + "</select>" +
-      '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body;
+      '<input type="search" id="pl-q" placeholder="Search…" value="' + esc(s.q) + '"></div>' + body +
+      (Object.keys(sel).length ? '<div class="pl-selbar"><b>' + Object.keys(sel).length + ' selected</b><button type="button" class="pl-btn" id="pl-bulk">Assign to…</button><button type="button" class="pl-btn ghost" id="pl-selnone">Clear</button></div>' : "");
+    $$("#pl-view .pl-ck").forEach(function (c) { c.onclick = function (e) { e.stopPropagation(); if (c.checked) sel[c.dataset.ck] = 1; else delete sel[c.dataset.ck]; vMaterials(); }; });
+    $$("#pl-view .pl-sel").forEach(function (c) { c.onclick = function (e) { e.stopPropagation(); }; });
+    if ($("#pl-ckall")) $("#pl-ckall").onclick = function () { var on = this.checked; list.forEach(function (m) { if (on) sel[m.id] = 1; else delete sel[m.id]; }); vMaterials(); };
+    if ($("#pl-selnone")) $("#pl-selnone").onclick = function () { sel = {}; vMaterials(); };
+    if ($("#pl-bulk")) $("#pl-bulk").onclick = function () { bulkAssign(Object.keys(sel)); };
     $("#pl-add").onclick = function () { editMaterial(); };
     $("#pl-chips").onclick = function (e) {
       var b = e.target.closest(".pl-chip"); if (!b) return;
@@ -320,7 +327,7 @@
   }
   function tome(m) {
     var s = status(m), r = revOf(m);
-    return '<div class="pl-tome ' + (s === "passed" ? "dim" : "") + '" data-id="' + m.id + '"><div class="tile">' + (m.img ? '<img src="' + esc(m.img) + '" alt="" loading="lazy">' : '<div class="ph">' + esc(m.title) + "</div>") + pill(s) + (r ? '<span class="pl-revb">★ ' + (r.stars || "–") + " Shelf</span>" : "") + "</div>" +
+    return '<div class="pl-tome ' + (s === "passed" ? "dim" : "") + '" data-id="' + m.id + '"><div class="tile"><label class="pl-sel pl-selt"><input type="checkbox" class="pl-ck" data-ck="' + m.id + '" ' + (sel[m.id] ? "checked" : "") + '></label>' + (m.img ? '<img src="' + esc(m.img) + '" alt="" loading="lazy">' : '<div class="ph">' + esc(m.title) + "</div>") + pill(s) + (r ? '<span class="pl-revb">★ ' + (r.stars || "–") + " Shelf</span>" : "") + "</div>" +
       "<h3>" + esc(m.title) + (m.edition ? ' <span class="pl-ed">' + esc(m.edition) + "</span>" : "") + '</h3><div class="meta">' + esc(m.type) + (m.system ? " · " + esc(m.system) : "") + "</div></div>";
   }
 
@@ -471,6 +478,92 @@
       close(); render(); toast("Saving…");
       for (var k = 0; k < changed.length; k++) await commitItems(changed[k]);
       saveSoon(); toast("Used in updated");
+    });
+  }
+  // Tick many materials, then drop them all into an existing campaign or one-shot, or into a brand-new one.
+  async function bulkInto(c, ids) {
+    var n = 0;
+    ids.forEach(function (id) { if (!c.items.some(function (i) { return i.id === id; })) { var m = mat(id); c.items.push({ id: id, role: m && m.type === "Core Rulebook" ? "core" : "supp" }); n++; } });
+    if (n) addLog("Assigned <b>" + n + "</b> materials to <b>" + esc(c.name) + "</b>");
+    if (c.site) await commitItems(c);
+    return n;
+  }
+  function bulkAssign(ids) {
+    var cs = camps().slice().sort(function (a, b) { return a.name.localeCompare(b.name); }), len = "Short";
+    open('<button type="button" class="x" data-close>×</button><h2>Assign ' + ids.length + " material" + (ids.length === 1 ? "" : "s") + " to…</h2>" +
+      '<input type="search" id="bf" placeholder="Filter campaigns and one-shots…" style="margin-bottom:8px"><div class="pl-bulklist">' +
+      cs.map(function (c) { return '<button type="button" class="pl-bulkrow" data-c="' + c.id + '" data-t="' + esc((c.name + " " + (c.sys || "")).toLowerCase()) + '"><span>' + esc(c.name) + "</span><small>" + esc(c.site ? (c.label || "campaign") : c.length) + " · " + c.items.length + "</small></button>"; }).join("") + "</div>" +
+      '<h3 style="margin:14px 0 6px">Or start a new one</h3><div class="pl-form"><label class="f full">Name<input type="text" id="bn" placeholder="Working title…"></label>' +
+      '<div class="full"><span class="lbl">Length</span><div class="pl-chips" id="bl">' + LENGTHS.map(function (l) { return '<button type="button" class="pl-chip ' + (len === l[0] ? "on" : "") + '" data-l="' + l[0] + '">' + l[0] + "</button>"; }).join("") + "</div></div></div>" +
+      '<div class="pl-foot-row"><button type="button" class="pl-btn ghost" data-close>Cancel</button><button type="button" class="pl-btn" id="bnew">Create + assign</button></div>');
+    $("#bf").oninput = function (e) { var q = e.target.value.toLowerCase(); $$(".pl-bulkrow").forEach(function (b) { b.style.display = b.dataset.t.indexOf(q) >= 0 ? "" : "none"; }); };
+    $("#bl").onclick = function (e) { var b = e.target.closest(".pl-chip"); if (!b) return; len = b.dataset.l; $$("#bl .pl-chip").forEach(function (x) { x.classList.toggle("on", x === b); }); };
+    $$(".pl-bulkrow").forEach(function (b) {
+      b.onclick = async function () {
+        var c = camps().find(function (x) { return x.id === b.dataset.c; });
+        close(); sel = {}; toast("Saving…");
+        var n = await bulkInto(c, ids); render(); saveSoon(); toast("Added " + n + " to " + c.name);
+      };
+    });
+    $("#bnew").onclick = async function () {
+      var name = $("#bn").value.trim(); if (!name) { $("#bn").focus(); toast("Give it a name"); return; }
+      var o = { id: uid(), added: Date.now(), name: name, length: len, status: "planned", pitch: "", items: [] };
+      db.campaigns.push(o); addLog("Planned <b>" + esc(name) + "</b> (" + len + ")");
+      close(); sel = {}; await bulkInto(o, ids); render(); saveSoon(); toast("Created " + name + " with " + ids.length);
+    };
+  }
+  /* ---------- assign: drag materials (left) onto campaigns (right) ---------- */
+  var asel = {};
+  function vAssign() {
+    var a = ui.a = Object.assign({ q: "", cq: "", ck: "", only: "un", type: "" }, ui.a || {});
+    var pl = $("#pl-al") ? $("#pl-al").scrollTop : 0, pr = $("#pl-ar") ? $("#pl-ar").scrollTop : 0;
+    var live = db.materials.filter(function (m) { return !m.pass; });
+    var left = live.filter(function (m) { return (a.only !== "un" || !hasCamp(m)) && (!a.type || m.type === a.type) && (!a.q || [m.title, m.system, m.engine].join(" ").toLowerCase().indexOf(a.q.toLowerCase()) >= 0); })
+      .sort(function (x, y) { return (x.system || "~").toLowerCase().localeCompare((y.system || "~").toLowerCase()) || x.title.localeCompare(y.title); });
+    var todo = live.filter(function (m) { return !hasCamp(m); }).length;
+    var right = camps().filter(function (c) { return (!a.ck || kindOf(c) === a.ck) && (!a.cq || (c.name + " " + (c.sys || "")).toLowerCase().indexOf(a.cq.toLowerCase()) >= 0); })
+      .sort(function (x, y) { return x.name.localeCompare(y.name); });
+    var nsel = Object.keys(asel).length;
+    $("#pl-view").innerHTML = '<div class="pl-head"><h2>Assign</h2><span class="pl-dim">' + todo + ' materials not in any campaign yet. Drag from the left onto the right.</span></div>' +
+      '<div class="pl-asg"><div class="pl-acol"><div class="pl-actl"><input type="search" id="pl-aq" placeholder="Search materials…" value="' + esc(a.q) + '"><select id="pl-at">' + opt("", "All types", a.type) + TYPES.map(function (t) { return opt(t, t, a.type); }).join("") + '</select><select id="pl-ao">' + opt("un", "Unassigned only", a.only) + opt("all", "Everything", a.only) + "</select></div>" +
+      '<div class="pl-anote">' + left.length + " shown" + (nsel ? " · " + nsel + " ticked (drag any one to move them all) · <a href=\"#\" id=\"pl-aclr\">clear</a>" : " · click rows to tick several, then drag") + '</div><div class="pl-alist" id="pl-al">' +
+      (left.length ? left.map(function (m) { return '<div class="pl-arow ' + (asel[m.id] ? "on" : "") + '" draggable="true" data-id="' + m.id + '"><b>' + esc(m.title) + (m.edition ? " " + esc(m.edition) : "") + "</b><small>" + esc([m.type, m.system].filter(Boolean).join(" · ")) + "</small></div>"; }).join("") : '<div class="pl-empty">Nothing left here.</div>') + "</div></div>" +
+      '<div class="pl-acol"><div class="pl-azones"><div class="pl-zone" data-new="campaign">+ New campaign<small>drop to create</small></div><div class="pl-zone" data-new="oneshot">+ New one-shot<small>drop to create</small></div></div>' +
+      '<div class="pl-actl"><input type="search" id="pl-acq" placeholder="Search campaigns and one-shots…" value="' + esc(a.cq) + '"><select id="pl-ack">' + KINDS.map(function (k) { return opt(k[0], k[1], a.ck); }).join("") + '</select></div><div class="pl-alist" id="pl-ar">' +
+      right.map(function (c) { return '<div class="pl-arow pl-drop" data-c="' + c.id + '"><b>' + esc(c.name) + "</b><small>" + esc(c.site ? (c.label || "campaign") : c.length + " · " + c.status) + " · " + c.items.length + " material" + (c.items.length === 1 ? "" : "s") + "</small></div>"; }).join("") + "</div></div></div>";
+    $("#pl-al").scrollTop = pl; $("#pl-ar").scrollTop = pr;
+    $("#pl-aq").oninput = function (e) { a.q = e.target.value; var p = e.target.selectionStart; vAssign(); var n = $("#pl-aq"); n.focus(); n.setSelectionRange(p, p); };
+    $("#pl-acq").oninput = function (e) { a.cq = e.target.value; var p = e.target.selectionStart; vAssign(); var n = $("#pl-acq"); n.focus(); n.setSelectionRange(p, p); };
+    $("#pl-at").onchange = function (e) { a.type = e.target.value; saveUI(); vAssign(); };
+    $("#pl-ao").onchange = function (e) { a.only = e.target.value; saveUI(); vAssign(); };
+    $("#pl-ack").onchange = function (e) { a.ck = e.target.value; saveUI(); vAssign(); };
+    if ($("#pl-aclr")) $("#pl-aclr").onclick = function (e) { e.preventDefault(); asel = {}; vAssign(); };
+    $$("#pl-al .pl-arow").forEach(function (r) {
+      r.onclick = function () { if (asel[r.dataset.id]) delete asel[r.dataset.id]; else asel[r.dataset.id] = 1; vAssign(); };
+      r.ondragstart = function (e) {
+        var ids = asel[r.dataset.id] ? Object.keys(asel) : [r.dataset.id];
+        e.dataTransfer.setData("text/plain", ids.join(",")); e.dataTransfer.effectAllowed = "move";
+        r.classList.add("drag");
+      };
+      r.ondragend = function () { r.classList.remove("drag"); };
+    });
+    $$("#pl-view .pl-drop, #pl-view .pl-zone").forEach(function (t) {
+      t.ondragover = function (e) { e.preventDefault(); t.classList.add("over"); };
+      t.ondragleave = function () { t.classList.remove("over"); };
+      t.ondrop = async function (e) {
+        e.preventDefault(); t.classList.remove("over");
+        var ids = (e.dataTransfer.getData("text/plain") || "").split(",").filter(function (id) { return mat(id); });
+        if (!ids.length) return;
+        var c;
+        if (t.dataset.new) {
+          var first = mat(ids[0]).title, one = t.dataset.new === "oneshot", len = one ? "One-Shot" : "Short";
+          c = { id: uid(), added: Date.now(), name: first, length: len, status: "planned", pitch: "", items: [] };
+          db.campaigns.push(c); addLog("Planned <b>" + esc(first) + "</b> (" + len + ")");
+        } else c = camps().find(function (x) { return x.id === t.dataset.c; });
+        asel = {};
+        var n = await bulkInto(c, ids); saveSoon(); vAssign();
+        toast((t.dataset.new ? "Created “" + c.name + "” with " : "Added ") + n + (t.dataset.new ? "" : " to “" + c.name + "”"));
+      };
     });
   }
   // Pile-only tables live in the pile file; real campaigns and one-shots keep their materials on the site itself,
