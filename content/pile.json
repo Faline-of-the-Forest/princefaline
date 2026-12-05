@@ -20193,9 +20193,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "ygc1s0s4cnar",
+      "added": 1796450679027,
+      "name": "Karanduun - Make God Bleed Edition",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "o4aryfcdqsjy",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Karanduun - Make God Bleed Edition</b>",
+      "at": 1796450679036
+    },
+    {
+      "t": "Planned <b>Karanduun - Make God Bleed Edition</b> (Short)",
+      "at": 1796450679027
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Into the Blind</b>",
       "at": 1796450665111
@@ -20507,14 +20529,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>Jehammed’s Will (campaign trilogy)</b>",
       "at": 1796450368637
-    },
-    {
-      "t": "Planned <b>Jehammed’s Will (campaign trilogy)</b> (Epic)",
-      "at": 1796450368625
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Last Sons</b>",
-      "at": 1796450361474
     }
   ]
 }
