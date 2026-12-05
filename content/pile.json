@@ -19417,9 +19417,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "dqhsumm03rnp",
+      "added": 1796450264773,
+      "name": "Nights of Payne Town",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "b5t4dyu9517k",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Nights of Payne Town</b>",
+      "at": 1796450264792
+    },
+    {
+      "t": "Planned <b>Nights of Payne Town</b> (Long)",
+      "at": 1796450264773
+    },
     {
       "t": "Assigned <b>Fortitude: The Glass-Maker’s Dragon</b> to <b>Fortitude: The Glass-Maker&#39;s Dragon</b>",
       "at": 1796450251426
@@ -19731,14 +19753,6 @@
     {
       "t": "Edited <b>Chill: Adventures Into the Unknown</b>",
       "at": 1796404775191
-    },
-    {
-      "t": "Passed on <b>BASILISK</b> — Enough CBR+PNK",
-      "at": 1796404747433
-    },
-    {
-      "t": "Assigned <b>PRDTR</b> to <b>PRDTR</b>",
-      "at": 1796404741135
     }
   ]
 }
