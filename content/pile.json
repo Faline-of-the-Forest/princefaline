@@ -21723,9 +21723,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "bc9k8y6zp0j7",
+      "added": 1796451256051,
+      "name": "The Dark of Hot Springs Island",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "ona0rfmipllf",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Dark of Hot Springs Island</b>",
+      "at": 1796451256062
+    },
+    {
+      "t": "Planned <b>The Dark of Hot Springs Island</b> (Long)",
+      "at": 1796451256051
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Swineheart Motel</b>",
       "at": 1796451251945
@@ -22037,14 +22059,6 @@
     {
       "t": "Assigned <b>2</b> materials to <b>The Great Pendragon Campaign</b>",
       "at": 1796451034136
-    },
-    {
-      "t": "Planned <b>The Great Pendragon Campaign</b> (Epic)",
-      "at": 1796451034127
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Strength of Thousands</b>",
-      "at": 1796451028997
     }
   ]
 }
