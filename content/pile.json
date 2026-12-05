@@ -22135,9 +22135,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "kd7t89n3qzkh",
+      "added": 1796451348113,
+      "name": "Cthulhu City",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "2ka09uf47btc",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Cthulhu City</b>",
+      "at": 1796451348119
+    },
+    {
+      "t": "Planned <b>Cthulhu City</b> (Long)",
+      "at": 1796451348113
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Torg: Roleplaying the Possibility Wars</b>",
       "at": 1796451343889
@@ -22449,14 +22471,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Operation: Elrood</b>",
       "at": 1796451166652
-    },
-    {
-      "t": "Planned <b>Operation: Elrood</b> (Long)",
-      "at": 1796451166644
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Star Trek Adventures</b>",
-      "at": 1796451162441
     }
   ]
 }
