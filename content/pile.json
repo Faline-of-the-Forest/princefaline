@@ -20987,9 +20987,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "xrmmy728jdna",
+      "added": 1796450993110,
+      "name": "Carrion Crown",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "awqa0t6lhanp",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Carrion Crown</b>",
+      "at": 1796450993120
+    },
+    {
+      "t": "Planned <b>Carrion Crown</b> (Epic)",
+      "at": 1796450993110
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Abomination Vaults</b>",
       "at": 1796450990268
@@ -21301,14 +21323,6 @@
     {
       "t": "Planned <b>The Bloom</b> (Long)",
       "at": 1796450781806
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Lilancholy</b>",
-      "at": 1796450776283
-    },
-    {
-      "t": "Planned <b>Lilancholy</b> (One-Shot)",
-      "at": 1796450776283
     }
   ]
 }
