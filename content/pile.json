@@ -19639,9 +19639,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "i30n9rd86v85",
+      "added": 1796450409365,
+      "name": "DIE: The Roleplaying Game",
+      "length": "Short",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "w213mvzh9cdr",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>DIE: The Roleplaying Game</b>",
+      "at": 1796450409379
+    },
+    {
+      "t": "Planned <b>DIE: The Roleplaying Game</b> (Short)",
+      "at": 1796450409365
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Despair Dilemma</b>",
       "at": 1796450404899
@@ -19953,14 +19975,6 @@
     {
       "t": "Planned <b>Rules to the Game of Dungeon</b> (One-Shot)",
       "at": 1796405230612
-    },
-    {
-      "t": "Planned <b>Foul Play</b> (One-Shot)",
-      "at": 1796405224267
-    },
-    {
-      "t": "Edited <b>Foul Play</b>",
-      "at": 1796405216362
     }
   ]
 }
