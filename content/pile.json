@@ -20751,9 +20751,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "hd4thqqfh3ow",
+      "added": 1796450886896,
+      "name": "Elysium",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "i6sczqz579lj",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Elysium</b>",
+      "at": 1796450886903
+    },
+    {
+      "t": "Planned <b>Elysium</b> (Long)",
+      "at": 1796450886896
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Mutant: Year Zero</b>",
       "at": 1796450882501
@@ -21065,14 +21087,6 @@
     {
       "t": "Planned <b>In the Light of a Ghost Star</b> (One-Shot)",
       "at": 1796450662410
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Magna Veritas / In Nomine Satanis</b>",
-      "at": 1796450656913
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Sins of the Past</b>",
-      "at": 1796450644278
     }
   ]
 }
