@@ -20825,9 +20825,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "bygdlkg7hmko",
+      "added": 1796450911368,
+      "name": "The Persephone Extraction",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "czw9wdwzu8yt",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Persephone Extraction</b>",
+      "at": 1796450911376
+    },
+    {
+      "t": "Planned <b>The Persephone Extraction</b> (Long)",
+      "at": 1796450911368
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Necronautilus</b>",
       "at": 1796450904892
@@ -21139,14 +21161,6 @@
     {
       "t": "Planned <b>KULT: Divinity Lost</b> (Long)",
       "at": 1796450702996
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Koriko: A Magical Year</b>",
-      "at": 1796450687541
-    },
-    {
-      "t": "Planned <b>Koriko: A Magical Year</b> (Medium)",
-      "at": 1796450687531
     }
   ]
 }
