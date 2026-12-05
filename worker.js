@@ -88,7 +88,14 @@ async function getFile(path, env) {
   const res = await ghRequest(`/contents/${path}?ref=${BRANCH}`, env);
   if (!res.ok) return null;
   const data = await res.json();
-  return { content: JSON.parse(b64DecodeUtf8(data.content)), sha: data.sha };
+  let b64 = data.content;
+  if (!b64) {
+    // The contents API returns an empty body for files over 1 MB; the blob API has no such limit.
+    const bres = await ghRequest(`/git/blobs/${data.sha}`, env);
+    if (!bres.ok) return null;
+    b64 = (await bres.json()).content;
+  }
+  return { content: JSON.parse(b64DecodeUtf8(b64)), sha: data.sha };
 }
 
 async function putFile(path, content, sha, message, env) {
