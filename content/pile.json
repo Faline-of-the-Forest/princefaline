@@ -21233,9 +21233,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "zsjb7z7ekrki",
+      "added": 1796451057810,
+      "name": "Ritual",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "lucx6qpljqtd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ritual</b>",
+      "at": 1796451057810
+    },
+    {
+      "t": "Planned <b>Ritual</b> (One-Shot)",
+      "at": 1796451057810
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Rosewood Abbey</b>",
       "at": 1796451055941
@@ -21547,14 +21569,6 @@
     {
       "t": "Planned <b>Moonlight on Roseville Beach</b> (Medium)",
       "at": 1796450837532
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Mooncroft Manor</b>",
-      "at": 1796450834992
-    },
-    {
-      "t": "Planned <b>Mooncroft Manor</b> (One-Shot)",
-      "at": 1796450834992
     }
   ]
 }
