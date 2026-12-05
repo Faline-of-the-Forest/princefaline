@@ -22047,9 +22047,53 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "y78lrgn7qis3",
+      "added": 1796451326355,
+      "name": "The Wildsea: Ship-Gardens Expansion",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "j6k03yamjbjp",
+          "role": "supp"
+        }
+      ]
+    },
+    {
+      "id": "m738x08qqjxw",
+      "added": 1796451327860,
+      "name": "The Witch Is Dead",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "hnra9b7ilsqd",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Witch Is Dead</b>",
+      "at": 1796451327860
+    },
+    {
+      "t": "Planned <b>The Witch Is Dead</b> (One-Shot)",
+      "at": 1796451327860
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Wildsea: Ship-Gardens Expansion</b>",
+      "at": 1796451326364
+    },
+    {
+      "t": "Planned <b>The Wildsea: Ship-Gardens Expansion</b> (Long)",
+      "at": 1796451326356
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>The Thunder Perfect Mind</b>",
       "at": 1796451322992
@@ -22353,22 +22397,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Spirit of the Century</b>",
       "at": 1796451148390
-    },
-    {
-      "t": "Planned <b>Spirit of the Century</b> (One-Shot)",
-      "at": 1796451148390
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Nine Lives in the Fast Lane</b>",
-      "at": 1796451146488
-    },
-    {
-      "t": "Planned <b>Nine Lives in the Fast Lane</b> (One-Shot)",
-      "at": 1796451146488
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Songbirds</b>",
-      "at": 1796451143316
     }
   ]
 }
