@@ -22231,9 +22231,119 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "4di4rzp0rrc6",
+      "added": 1796451384102,
+      "name": "Trollbabe",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "k9az8farntlk",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "15ankawmrsjj",
+      "added": 1796451385663,
+      "name": "Tunnel Goons",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "05lxan83i5v4",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "5r9cqb04rtjb",
+      "added": 1796451386951,
+      "name": "Deluxe Tunnels & Trolls",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "g6dcs4db5wzg",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "4rp02xtdrud5",
+      "added": 1796451388025,
+      "name": "Tunnels & Trolls",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "tsm9bixtl56g",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "vdfroegsrvc4",
+      "added": 1796451389284,
+      "name": "Under the Neighborhood",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "aac2djutovjw",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Under the Neighborhood</b>",
+      "at": 1796451389284
+    },
+    {
+      "t": "Planned <b>Under the Neighborhood</b> (One-Shot)",
+      "at": 1796451389284
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tunnels &amp; Trolls</b>",
+      "at": 1796451388025
+    },
+    {
+      "t": "Planned <b>Tunnels &amp; Trolls</b> (One-Shot)",
+      "at": 1796451388025
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Deluxe Tunnels &amp; Trolls</b>",
+      "at": 1796451386952
+    },
+    {
+      "t": "Planned <b>Deluxe Tunnels &amp; Trolls</b> (One-Shot)",
+      "at": 1796451386952
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Tunnel Goons</b>",
+      "at": 1796451385663
+    },
+    {
+      "t": "Planned <b>Tunnel Goons</b> (One-Shot)",
+      "at": 1796451385663
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Trollbabe</b>",
+      "at": 1796451384102
+    },
+    {
+      "t": "Planned <b>Trollbabe</b> (One-Shot)",
+      "at": 1796451384102
+    },
     {
       "t": "Assigned <b>3</b> materials to <b>Children of Lilith</b>",
       "at": 1796451379778
@@ -22513,46 +22623,6 @@
     {
       "t": "Planned <b>Swineheart Motel</b> (One-Shot)",
       "at": 1796451251945
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Into the Wyrd and Wild</b>",
-      "at": 1796451248295
-    },
-    {
-      "t": "Planned <b>Into the Wyrd and Wild</b> (Long)",
-      "at": 1796451248288
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Symbaroum</b>",
-      "at": 1796451244045
-    },
-    {
-      "t": "Planned <b>Symbaroum</b> (Epic)",
-      "at": 1796451244036
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Substratum Protocol</b>",
-      "at": 1796451240394
-    },
-    {
-      "t": "Planned <b>Substratum Protocol</b> (One-Shot)",
-      "at": 1796451240394
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Stormbringer</b>",
-      "at": 1796451236207
-    },
-    {
-      "t": "Planned <b>Stormbringer</b> (Long)",
-      "at": 1796451236199
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Starfinder Adventure Path: Scoured Stars</b>",
-      "at": 1796451228092
-    },
-    {
-      "t": "Planned <b>Starfinder Adventure Path: Scoured Stars</b> (Long)",
-      "at": 1796451228084
     }
   ]
 }
