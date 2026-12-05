@@ -19597,9 +19597,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "6q36yjqq6fd4",
+      "added": 1796450388808,
+      "name": "God's Teeth",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "dw1fiyqbhr3l",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>God&#39;s Teeth</b>",
+      "at": 1796450388820
+    },
+    {
+      "t": "Planned <b>God&#39;s Teeth</b> (Long)",
+      "at": 1796450388808
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Jehammed’s Will (campaign trilogy)</b>",
       "at": 1796450368637
@@ -19911,14 +19933,6 @@
     {
       "t": "Planned <b>Don&#39;t Rest Your Head</b> (Short)",
       "at": 1796405088263
-    },
-    {
-      "t": "Edited <b>Don’t Rest Your Head</b>",
-      "at": 1796405074170
-    },
-    {
-      "t": "Planned <b>DINOCAR</b> (One-Shot)",
-      "at": 1796405067352
     }
   ]
 }
