@@ -21505,9 +21505,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "whl22vvvmsvm",
+      "added": 1796451152818,
+      "name": "Spycraft 2.0",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "uxwc9jnotm58",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Spycraft 2.0</b>",
+      "at": 1796451152818
+    },
+    {
+      "t": "Planned <b>Spycraft 2.0</b> (One-Shot)",
+      "at": 1796451152818
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>SPROUTS ~ RPG</b>",
       "at": 1796451149480
@@ -21819,14 +21841,6 @@
     {
       "t": "Planned <b>The Seversen Convocation</b> (Medium)",
       "at": 1796450942913
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Our Haunt</b>",
-      "at": 1796450936399
-    },
-    {
-      "t": "Planned <b>Our Haunt</b> (One-Shot)",
-      "at": 1796450936399
     }
   ]
 }
