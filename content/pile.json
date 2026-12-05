@@ -20511,9 +20511,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "uvn7dqpgfcze",
+      "added": 1796450805626,
+      "name": "The Vitacernis",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "x00p0qp0b49i",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Vitacernis</b>",
+      "at": 1796450805634
+    },
+    {
+      "t": "Planned <b>The Vitacernis</b> (Long)",
+      "at": 1796450805626
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Mausritter: The Estate Adventure Collection</b>",
       "at": 1796450802425
@@ -20825,14 +20847,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>going rogue 2e</b>",
       "at": 1796450554546
-    },
-    {
-      "t": "Planned <b>going rogue 2e</b> (One-Shot)",
-      "at": 1796450554546
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>The Collectors: The Burning House</b>",
-      "at": 1796450552079
     }
   ]
 }
