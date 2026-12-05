@@ -22005,9 +22005,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "hkcjw2yfqcyq",
+      "added": 1796451318818,
+      "name": "The Darkening of Mirkwood",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "o7ginlhck1fh",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>The Darkening of Mirkwood</b>",
+      "at": 1796451318827
+    },
+    {
+      "t": "Planned <b>The Darkening of Mirkwood</b> (Epic)",
+      "at": 1796451318818
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Tales from Wilderland</b>",
       "at": 1796451315753
@@ -22319,14 +22341,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Solstice 1 &amp; 2</b>",
       "at": 1796451133640
-    },
-    {
-      "t": "Planned <b>Solstice 1 &amp; 2</b> (One-Shot)",
-      "at": 1796451133640
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Sock Puppets</b>",
-      "at": 1796451132433
     }
   ]
 }
