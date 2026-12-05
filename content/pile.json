@@ -21071,9 +21071,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "boy2gi67jy0m",
+      "added": 1796451019510,
+      "name": "Strange Aeons",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "vvu7ii720pqp",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Strange Aeons</b>",
+      "at": 1796451019517
+    },
+    {
+      "t": "Planned <b>Strange Aeons</b> (Epic)",
+      "at": 1796451019510
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Rappan Athuk</b>",
       "at": 1796451015866
@@ -21385,14 +21407,6 @@
     {
       "t": "Planned <b>Mausritter: The Estate Adventure Collection</b> (Long)",
       "at": 1796450802416
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>MASHED: A Korean War MASH RPG</b>",
-      "at": 1796450798737
-    },
-    {
-      "t": "Planned <b>MASHED: A Korean War MASH RPG</b> (One-Shot)",
-      "at": 1796450798737
     }
   ]
 }
