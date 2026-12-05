@@ -21029,9 +21029,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "jk7rnyxijnge",
+      "added": 1796451005822,
+      "name": "Rise of the Runelords",
+      "length": "Epic",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "e6xl104sp8gu",
+          "role": "supp"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Rise of the Runelords</b>",
+      "at": 1796451005830
+    },
+    {
+      "t": "Planned <b>Rise of the Runelords</b> (Epic)",
+      "at": 1796451005822
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Kingmaker</b>",
       "at": 1796450999798
@@ -21343,14 +21365,6 @@
     {
       "t": "Planned <b>Mall Kids</b> (One-Shot)",
       "at": 1796450790689
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Little Wolves: A Realm of Folk and Fae</b>",
-      "at": 1796450788972
-    },
-    {
-      "t": "Planned <b>Little Wolves: A Realm of Folk and Fae</b> (One-Shot)",
-      "at": 1796450788972
     }
   ]
 }
