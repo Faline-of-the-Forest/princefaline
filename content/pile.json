@@ -21477,9 +21477,53 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "lze8xrrxmpgm",
+      "added": 1796451148390,
+      "name": "Spirit of the Century",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "d05glo0ops78",
+          "role": "core"
+        }
+      ]
+    },
+    {
+      "id": "txekmjuamqaw",
+      "added": 1796451149480,
+      "name": "SPROUTS ~ RPG",
+      "length": "One-Shot",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "mh877l0pnyqn",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>SPROUTS ~ RPG</b>",
+      "at": 1796451149480
+    },
+    {
+      "t": "Planned <b>SPROUTS ~ RPG</b> (One-Shot)",
+      "at": 1796451149480
+    },
+    {
+      "t": "Assigned <b>1</b> materials to <b>Spirit of the Century</b>",
+      "at": 1796451148390
+    },
+    {
+      "t": "Planned <b>Spirit of the Century</b> (One-Shot)",
+      "at": 1796451148390
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>Nine Lives in the Fast Lane</b>",
       "at": 1796451146488
@@ -21783,22 +21827,6 @@
     {
       "t": "Planned <b>Our Haunt</b> (One-Shot)",
       "at": 1796450936399
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Orpheus</b>",
-      "at": 1796450934745
-    },
-    {
-      "t": "Planned <b>Orpheus</b> (Long)",
-      "at": 1796450934738
-    },
-    {
-      "t": "Assigned <b>2</b> materials to <b>Normality: A Guide for Prospective GMs</b>",
-      "at": 1796450923004
-    },
-    {
-      "t": "Planned <b>Normality: A Guide for Prospective GMs</b> (One-Shot)",
-      "at": 1796450923004
     }
   ]
 }
