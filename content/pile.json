@@ -21283,9 +21283,31 @@
           "role": "supp"
         }
       ]
+    },
+    {
+      "id": "tmo8p1t8l7v0",
+      "added": 1796451078924,
+      "name": "Ryuutama: Natural Fantasy Roleplay",
+      "length": "Medium",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "t5t2u9k41fw6",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Ryuutama: Natural Fantasy Roleplay</b>",
+      "at": 1796451078937
+    },
+    {
+      "t": "Planned <b>Ryuutama: Natural Fantasy Roleplay</b> (Medium)",
+      "at": 1796451078924
+    },
     {
       "t": "Assigned <b>2</b> materials to <b>RuneQuest: First Edition</b>",
       "at": 1796451072656
@@ -21597,14 +21619,6 @@
     {
       "t": "Planned <b>Genlab Alpha</b> (Long)",
       "at": 1796450875060
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ad Astra</b>",
-      "at": 1796450871949
-    },
-    {
-      "t": "Planned <b>Ad Astra</b> (Long)",
-      "at": 1796450871941
     }
   ]
 }
