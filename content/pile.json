@@ -19763,9 +19763,31 @@
           "role": "core"
         }
       ]
+    },
+    {
+      "id": "xjiqcbiq8tfn",
+      "added": 1796450500355,
+      "name": "Fabula Ultima: TTJRPG",
+      "length": "Long",
+      "status": "planned",
+      "pitch": "",
+      "items": [
+        {
+          "id": "zbl9joi29nby",
+          "role": "core"
+        }
+      ]
     }
   ],
   "log": [
+    {
+      "t": "Assigned <b>1</b> materials to <b>Fabula Ultima: TTJRPG</b>",
+      "at": 1796450500373
+    },
+    {
+      "t": "Planned <b>Fabula Ultima: TTJRPG</b> (Long)",
+      "at": 1796450500355
+    },
     {
       "t": "Assigned <b>1</b> materials to <b>Eyes on the Prize</b>",
       "at": 1796450492394
@@ -20077,14 +20099,6 @@
     {
       "t": "Planned <b>THE GAS STATION</b> (One-Shot)",
       "at": 1796405439200
-    },
-    {
-      "t": "Planned <b>Lasers &amp; Feelings</b> (One-Shot)",
-      "at": 1796405432188
-    },
-    {
-      "t": "Planned <b>Magna Veritas / In Nomine Satanis</b> (Epic)",
-      "at": 1796405402420
     }
   ]
 }
