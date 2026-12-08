@@ -19818,15 +19818,15 @@
       "name": "The Fiasco Companion",
       "length": "One-Shot",
       "status": "planned",
-      "pitch": "",
+      "pitch": "IRL",
       "items": [
-        {
-          "id": "nzuyna2fmtxl",
-          "role": "supp"
-        },
         {
           "id": "dcdw158r8h20",
           "role": "core"
+        },
+        {
+          "id": "nzuyna2fmtxl",
+          "role": "supp"
         }
       ]
     },
