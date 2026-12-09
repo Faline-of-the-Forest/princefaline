@@ -15527,6 +15527,21 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "f55pvf4sy16f",
+      "added": 1796832949623,
+      "title": "MemoryCore",
+      "type": "Core Rulebook",
+      "system": "MemoryCore",
+      "engine": "MemoryCore",
+      "edition": "",
+      "link": "",
+      "desc": "",
+      "img": "/uploads/1796832949943-pile-memorycore.jpg",
+      "own": [],
+      "ownLinks": {},
+      "read": false
     }
   ],
   "campaigns": [
@@ -22575,6 +22590,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>MemoryCore</b>",
+      "at": 1796832951610
+    },
+    {
       "t": "Assigned <b>1</b> materials to <b>You Will Die In This Place</b>",
       "at": 1796451460616
     },
@@ -22889,10 +22908,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Moria: Through the Doors of Durin</b>",
       "at": 1796451308888
-    },
-    {
-      "t": "Planned <b>Moria: Through the Doors of Durin</b> (Long)",
-      "at": 1796451308881
     }
   ]
 }
