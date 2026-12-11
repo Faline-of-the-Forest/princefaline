@@ -145,6 +145,8 @@ function editAttr(type, id, name) { return ` data-edit="${type}:${esc(id)}" data
 
 // ---------- derived model ----------
 const reviewBySys = sys => reviews.find(r => r.type === "System" && same(r.t, sys)) || reviews.find(r => r.type === "System" && same(r.sys, sys));
+// A campaign's `sys` is its rulebook's title; this is the game that book belongs to.
+const gameName = sys => (reviewBySys(sys) || {}).sys || sys;
 // Every session, newest first, with its image and write-up resolved.
 const S = sessions.map(s => {
   const camp = s.campaignSlug ? campaignBySlug[s.campaignSlug] : null;
@@ -353,12 +355,14 @@ function renderCampaignDetail(c) {
   const rev = reviewBySys(c.sys);
   const paras = (c.summary && c.summary.length ? c.summary : c.premise && c.premise.length ? c.premise : [blurb(c)]);
   const cast = c.cast || [];
-  const others = campaigns.filter(o => o.sys === c.sys && o !== c);
+  const game = gameName(c.sys);
+  const others = campaigns.filter(o => o !== c && same(gameName(o.sys), game));
+  const shots = OS.filter(s => same(gameName(s.sys), game));
   const body = `<section class="c-hero band"${editAttr("campaign", c.slug, c.name)}>${c.banner ? `<img class="c-banner" src="${esc(c.banner)}" alt="" onerror="this.remove()">` : ""}<div class="c-shade"></div>
    <div class="wrap c-hero-in"><a class="back" href="/campaigns/">Campaigns</a>
     <h1${c.logo ? ' class="has-logo"' : ""}>${c.logo ? `<img class="c-logo" src="${esc(c.logo)}" alt="${esc(c.name)}">` : esc(c.name)}</h1><p class="c-tag">${esc(c.tagline || blurb(c))}</p></div></section>
   <div class="facts"><div class="wrap facts-in">
-    <div><dt>Game</dt><dd>${rev ? `<a href="/reviews/${rev.slug}/">${esc(c.sys)}</a>` : esc(c.sys)}${edTag(c.ed)}</dd></div>${rev && rev.engine ? `<div><dt>Engine</dt><dd>${esc(rev.engine)}</dd></div>` : ""}
+    <div><dt>Game</dt><dd>${rev ? `<a href="/reviews/${rev.slug}/">${esc(gameName(c.sys))}</a>` : esc(gameName(c.sys))}${edTag(c.ed)}</dd></div>${rev && rev.engine ? `<div><dt>Engine</dt><dd>${esc(rev.engine)}</dd></div>` : ""}
     <div><dt>Sessions</dt><dd>${c.S.length}</dd></div><div><dt>Played</dt><dd>${dur(c.min)}</dd></div>
     <div><dt>Ran</dt><dd>${fMY(c.first)} to ${c.status === "running" ? "now" : fMY(c.last)} <span class="status ${c.status === "concluded" ? "concluded" : "running"}">${STATUS[c.status] || "Concluded"}</span></dd></div>
     <nav class="jump">${cast.length ? `<a href="#cast">Cast</a>` : ""}<a href="#episodes">Episodes</a></nav></div></div>
@@ -366,15 +370,15 @@ function renderCampaignDetail(c) {
    <div class="c-main">
     <section class="prose">${paras.map(p => `<p>${esc(p)}</p>`).join("")}</section>
     ${cast.length ? `<section id="cast"><header class="sec-h"><h2>Cast</h2></header>
-      <div class="cast">${cast.map(p => `<article>${pic(p.portrait, String(p.name).replace(/"[^"]+" /, ""), "sq")}<h3>${esc(p.name)}</h3>${p.role ? `<p class="sub">${esc(p.role)}</p>` : ""}<p class="by">Played by <a href="${playerHref(p.player)}">${esc(p.player)}</a></p><p>${esc(p.bio)}</p></article>`).join("")}</div></section>` : ""}
+      <div class="cast${cast.length <= 2 ? " duo" : ""}">${cast.map(p => `<article>${pic(p.portrait, String(p.name).replace(/"[^"]+" /, ""), "sq")}<div><h3>${esc(p.name)}</h3>${p.role ? `<p class="sub">${esc(p.role)}</p>` : ""}<p class="by">Played by <a href="${playerHref(p.player)}">${esc(p.player)}</a></p><p>${esc(p.bio)}</p></div></article>`).join("")}</div></section>` : ""}
     <section id="episodes"><header class="sec-h"><h2>Episodes</h2><span class="note">${plural(c.S.length, "session")}</span>${addBtn("session", "Log session", c.slug)}</header>
       <ol class="eps">${c.S.map(s => { const full = s.recap || s.img; return `<li id="ep-${s.ep}" class="${full ? "full" : "bare"}"${editAttr("session", s.n, s.title)}>${full ? pic(s.img, s.epTitle, "sq") : ""}
         <div><p class="ep-n">Episode ${s.ep}</p><h3>${esc(s.epTitle)}</h3><p class="sub ep-when">${fDate(s.date)}, ${dur(s.min)}${songBtn(s.song)}</p>${s.recap ? paraHtml(s.recap, "ep-recap") : ""}</div></li>`; }).join("")}</ol></section>
    </div>
    <aside class="c-side">
     ${c.influences ? `<h3>Influences</h3><ul>${influenceList(c.influences).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
-    ${(c.materials || []).length ? `<h3>Materials</h3><ul>${c.materials.map(x => { const r = reviews.find(r => r.t === x); return `<li>${r ? `<a href="/reviews/${r.slug}/">${esc(x)}</a> ${starsHtml(r.stars)}` : esc(x)}</li>`; }).join("")}</ul>` : ""}
-    <h3>More in ${esc(c.sys)}</h3><ul>${others.map(o => `<li><a href="/campaigns/${o.slug}/">${esc(o.name)}</a></li>`).join("")}${(SYS[c.sys] || []).map(s => `<li><a href="${s.href}">${esc(s.title)}</a></li>`).join("")}${!others.length && !SYS[c.sys] ? '<li class="quiet">Nothing else yet</li>' : ""}</ul>
+    ${(c.materials || []).length ? `<h3>Materials</h3><ul class="c-mats">${c.materials.map(x => { const r = reviews.find(r => r.t === x); return `<li>${r ? `<a href="/reviews/${r.slug}/">${pic(bookCover(r), r.t, "p34 tiny contain")}<span>${esc(x)} ${starsHtml(r.stars)}</span></a>` : `${pic("", x, "p34 tiny")}<span>${esc(x)}</span>`}</li>`; }).join("")}</ul>` : ""}
+    <h3>More in ${esc(game)}</h3><ul>${others.map(o => `<li><a href="/campaigns/${o.slug}/">${esc(o.name)}</a></li>`).join("")}${shots.map(s => `<li><a href="${s.href}">${esc(s.title)}</a></li>`).join("")}${!others.length && !shots.length ? '<li class="quiet">Nothing else yet</li>' : ""}</ul>
    </aside></div>`;
   write(`campaigns/${c.slug}/index.html`, layout({ title: c.name + " — Prince Faline's RPG Diaries", active: "Campaigns", body, description: blurb(c) }));
 }

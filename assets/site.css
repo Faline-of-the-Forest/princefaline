@@ -578,3 +578,14 @@ dialog#pf-modal::backdrop{background:rgba(40,25,12,.72)}
 body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 body>main{flex:1 0 auto}
 body>footer{flex:none}
+
+/* campaign page: back link, material covers, one- or two-person cast */
+.c-hero .back{font-size:20px}
+.c-mats li>a,.c-mats li:not(:has(>a)){display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.c-mats .pic .pic-t{font-size:7px;padding:3px}
+.c-mats .stars{display:block}
+.cast.duo{--n:1;gap:36px}
+.cast.duo article{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;align-items:start}
+.cast.duo h3{margin-top:0}
+.cast.duo p{font-size:16px;line-height:1.6;max-width:62ch}
+@media(max-width:720px){.cast.duo article{grid-template-columns:1fr;gap:0}.cast.duo .pic{max-width:220px}.cast.duo h3{margin-top:12px}}
