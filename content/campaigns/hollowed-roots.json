@@ -3,9 +3,93 @@
   "name": "Hollowed Roots",
   "sys": "DC20",
   "status": "concluded",
-  "banner": "",
+  "banner": "/uploads/1796988225544-Untitled-Design.png",
   "covers": [],
+  "logo": "/uploads/1796988228427-Covers.png",
+  "poster": "/uploads/1796988230233-Hollowed-Roots.png",
   "materials": [
     "DC20 Core Rules"
+  ],
+  "cast": [
+    {
+      "name": "Fernovyr",
+      "role": "Androflora Fighter",
+      "player": "Tin Man",
+      "bio": "",
+      "portrait": "/uploads/1796988221151-unnamed.png"
+    },
+    {
+      "name": "Clementine Beckett",
+      "role": "Malcarn Warlock",
+      "player": "Captain Hook",
+      "bio": "",
+      "portrait": "/uploads/1796988222926-image.webp"
+    }
+  ],
+  "episodes": [
+    {
+      "n": "01",
+      "date": "2024-08-26",
+      "rt": "04:00",
+      "title": "EP00: Tutorial",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "02",
+      "date": "2024-09-09",
+      "rt": "04:00",
+      "title": "EP01: Leaving Blessed Hearts",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "03",
+      "date": "2024-09-16",
+      "rt": "04:00",
+      "title": "EP02: Meeting the Firbolgs",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "04",
+      "date": "2024-09-26",
+      "rt": "05:00",
+      "title": "EP03: Banthii and His Merry Boys",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "05",
+      "date": "2024-11-04",
+      "rt": "04:30",
+      "title": "EP04: The Church of Aurel",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "06",
+      "date": "2024-11-11",
+      "rt": "04:30",
+      "title": "EP05: The Malum Tree",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "07",
+      "date": "2024-11-18",
+      "rt": "03:30",
+      "title": "EP06: The Titan's Mouth",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "08",
+      "date": "2024-11-25",
+      "rt": "04:30",
+      "title": "EP07: Elrin's Grave",
+      "hook": "",
+      "img": ""
+    }
   ]
 }
