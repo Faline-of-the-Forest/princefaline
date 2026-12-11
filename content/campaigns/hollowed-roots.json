@@ -1,28 +1,37 @@
 {
   "slug": "hollowed-roots",
   "name": "Hollowed Roots",
-  "sys": "DC20",
+  "sys": "DC20 Core Rules",
   "status": "concluded",
   "banner": "/uploads/1796988225544-Untitled-Design.png",
   "covers": [],
   "logo": "/uploads/1796988228427-Covers.png",
-  "poster": "/uploads/1796988230233-Hollowed-Roots.png",
+  "poster": "/uploads/1796990262887-Hollowed-Roots--1-.png",
+  "ed": "Beta",
+  "summary": [
+    "For millennia, mankind and the Malcarn have been at war. According to the Sacred Writ, the Malcarn are the embodiment of the Evil Flesh, born from the first betrayal against the Radiant. Throughout the Kingdom of Elrindor, holy orders of Sentinels hunt these creatures in the name of their divine protector.",
+    "In the City of Blessed Hearts, Patron Theophilus is revered for the miracles that once saved his people from famine. Yet beneath the walls of his Cathedral lies a secret that could destroy everything he has built: his seventeen-year-old daughter, Clementine, was born Malcarn.",
+    "Upon discovering her father's intentions to send her away to be purged of her Evil Flesh or, should that fail, confined for the rest of her life,  Clementine flees the city with her tutor and only friend, Fernovyr, an Androflora warrior and scholar from a distant land. Their destination is the Witmeny Woods, a beautiful but notoriously dangerous forest that has captivated Clementine's imagination ever since she first heard her tutor's tales of his adventures there.",
+    "With the Order of the Sparrows, led by her own uncle, in pursuit, the two venture into the wilderness, unaware that their paths may have been intertwined long before they first met."
+  ],
+  "influences": "- Book of Genesis (Religious Text) - Lilith (Jewish Folklore) - Princess Mononoke (1997, Hayao Miyazaki, Film)",
   "materials": [
-    "DC20 Core Rules"
+    "DC20 Core Rules",
+    "The Forest Oracle"
   ],
   "cast": [
     {
       "name": "Fernovyr",
       "role": "Androflora Fighter",
       "player": "Tin Man",
-      "bio": "",
+      "bio": "A warrior from a realm far beyond the Kingdom of Elrindor, Fernovyr spent a century competing in the Harvest, a ritualistic gladiatorial competition among his people. After claiming his hundredth victory, he earned the opportunity to become a scholar and study the flora and fauna of distant lands.\n\nHis research led him to the Witmeny Woods, where a mysterious creature cost him his leg and drove him into exile in the City of Blessed Hearts. There, he established himself as an apothecary before eventually becoming Clementine's tutor and closest friend. ",
       "portrait": "/uploads/1796988221151-unnamed.png"
     },
     {
       "name": "Clementine Beckett",
       "role": "Malcarn Warlock",
       "player": "Captain Hook",
-      "bio": "",
+      "bio": "Born Malcarn in a kingdom that considers her kind inherently evil, Clementine spent her childhood hidden within the Cathedral of Blessed Hearts. Following her mother's murder at the hands of religious zealots, her father's increasingly restrictive protection left her with little hope of ever experiencing freedom.\n\nWhen mysterious dark powers begin to manifest and she discovers her father's plans to send her away, Clementine turns to the only person she truly trusts, Fernovyr. Together, they escape the city in pursuit of a life beyond the Cathedral's walls.",
       "portrait": "/uploads/1796988222926-image.webp"
     }
   ],
@@ -32,7 +41,7 @@
       "date": "2024-08-26",
       "rt": "04:00",
       "title": "EP00: Tutorial",
-      "hook": "",
+      "hook": "In a dreamlike prologue, Clementine imagines herself exploring the Witmeny Woods alongside Fernovyr. Their journey leads them to a mysterious tree bearing a partially eaten apple. Unable to resist consuming the fruit, Clementine attracts the attention of a monstrous millipede. Following a gruesome encounter, she receives visions of a possible future in which she is crowned a dark monarch and watches the world crumble before being rebuilt in her image.\n\nAnd then, she wakes up.",
       "img": ""
     },
     {
