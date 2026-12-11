@@ -37,7 +37,7 @@ if (!sid) { sid = "s-" + Math.random().toString(36).slice(2, 10); sessionStorage
 const ref = (code) => doc(db, "rooms", "dryh-" + code);
 const eref = (code) => doc(db, "rooms", "dryh-" + code + "-events");
 // Bump when a release changes behaviour: the GM's health check flags screens on an older build.
-const BUILD = "2026-11-20a";
+const BUILD = "2026-12-06a";
 const B_KEY = "dryh-backups";
 
 const Net = {

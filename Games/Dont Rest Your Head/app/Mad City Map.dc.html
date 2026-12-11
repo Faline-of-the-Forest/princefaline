@@ -204,6 +204,8 @@ class Component extends DCLogic {
     window.addEventListener('mouseup', this.onUp);
     window.addEventListener('keydown', this.onKey);
     window.addEventListener('dryh-city-edit', this.onExtEdit);
+    window.addEventListener('storage', this.onStorage);
+    this._seen = { nodes: this.state.nodes, edges: this.state.edges };
     this.attachWheel();
     this.measure();
   }
@@ -212,6 +214,7 @@ class Component extends DCLogic {
     window.removeEventListener('mouseup', this.onUp);
     window.removeEventListener('keydown', this.onKey);
     window.removeEventListener('dryh-city-edit', this.onExtEdit);
+    window.removeEventListener('storage', this.onStorage);
     clearTimeout(this._saveT); this.save();
     if (this._wheelEl) this._wheelEl.removeEventListener('wheel', this.onWheel);
   }
@@ -231,8 +234,22 @@ class Component extends DCLogic {
     }, 250);
   }
 
-  save(){ const { nodes, edges, view, party } = this.state; try { localStorage.setItem(this.KEY, JSON.stringify({ nodes, edges, view, party })); } catch (e) {} window.dispatchEvent(new Event('dryh-map-saved')); }
-  onExtEdit = () => { try { const p = JSON.parse(localStorage.getItem(this.KEY) || 'null'); if (p && p.nodes) { this._ext = true; this.setState({ nodes: p.nodes, edges: p.edges || [] }); } } catch (e) {} };
+  // Notes are only written when THIS map changed them; otherwise the stored ones are kept,
+  // so an older open map can't put its copy back over newer notes.
+  save(){
+    const { nodes, edges, view, party } = this.state;
+    try {
+      const old = localStorage.getItem(this.KEY), p = JSON.parse(old || 'null');
+      const same = p && p.nodes && this._seen && this._seen.nodes === nodes && this._seen.edges === edges;
+      const out = JSON.stringify({ nodes: same ? p.nodes : nodes, edges: same ? p.edges : edges, view, party });
+      this._seen = { nodes, edges };
+      if (out === old) return;
+      localStorage.setItem(this.KEY, out);
+    } catch (e) {}
+    window.dispatchEvent(new Event('dryh-map-saved'));
+  }
+  onExtEdit = () => { try { const p = JSON.parse(localStorage.getItem(this.KEY) || 'null'); if (p && p.nodes) { const edges = p.edges || []; this._seen = { nodes: p.nodes, edges }; this._ext = true; this.setState({ nodes: p.nodes, edges, party: p.party || this.state.party }); } } catch (e) {} };
+  onStorage = (e) => { if (e.key === this.KEY) this.onExtEdit(); };   // another tab saved
   attachWheel(){
     const el = this.canvasRef.current;
     if (el && this._wheelEl !== el) {
