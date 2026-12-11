@@ -1,11 +1,36 @@
 {
   "slug": "dont-rest-your-head",
-  "name": "Don't Rest Your head",
+  "name": "Don't Rest Your Head",
   "sys": "Don't Rest Your Head",
   "status": "running",
   "banner": "",
   "covers": [],
   "materials": [],
   "cast": [],
-  "episodes": []
+  "episodes": [
+    {
+      "n": "01",
+      "date": "2026-10-18",
+      "rt": "4:30",
+      "title": "Chapter 1: The Crack House, The Theater, The Safe House, The Chop Shop",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "02",
+      "date": "2026-11-08",
+      "rt": "02:52",
+      "title": "Chapter 2: The Theater, The Safe House, The Bizarre Bazaar",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "03",
+      "date": "2026-12-06",
+      "rt": "3:43",
+      "title": "The Theater, The Wild Wood, The Warrens, The Wax Works",
+      "hook": "",
+      "img": ""
+    }
+  ]
 }
