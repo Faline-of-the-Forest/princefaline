@@ -15543,6 +15543,22 @@
       "own": [],
       "ownLinks": {},
       "read": false
+    },
+    {
+      "id": "r93haem15661",
+      "added": 1796989486969,
+      "title": "The Forest Oracle",
+      "type": "Core Rulebook",
+      "system": "Dungeons & Dragons",
+      "engine": "",
+      "edition": "AD&D1e",
+      "link": "",
+      "desc": "The Downs, a lush valley on the edge of the Greate Olde Woode, are dying. Livestock and crops simply rot and drop to the parched ground. The druids who have protected the area have retreated into the thick forest, and the party must find them to undo the evil that's happening in the Downs.",
+      "img": "https://m.media-amazon.com/images/I/61kHPNcYw3L._AC_UF1000,1000_QL80_.jpg",
+      "own": [],
+      "ownLinks": {},
+      "read": true,
+      "shelf": "the-forest-oracle-ad-d1e"
     }
   ],
   "campaigns": [
@@ -22605,6 +22621,10 @@
   ],
   "log": [
     {
+      "t": "Added <b>The Forest Oracle</b> (on the Shelf)",
+      "at": 1796989489740
+    },
+    {
       "t": "Edited <b>DC20 Core Rules</b> (on the Shelf)",
       "at": 1796988999527
     },
@@ -22919,10 +22939,6 @@
     {
       "t": "Planned <b>Tales from Wilderland</b> (Epic)",
       "at": 1796451315744
-    },
-    {
-      "t": "Assigned <b>1</b> materials to <b>Ruins of the Lost Realm</b>",
-      "at": 1796451311920
     }
   ]
 }
