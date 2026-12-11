@@ -24,7 +24,7 @@
       "system": "DC20",
       "edition": "Beta",
       "link": "https://www.drivethrurpg.com/en/product/486716/dc20-core-rules-beta-0-10-5",
-      "desc": "Innovating on the best parts of modern heroic fantasy RPGs, DC20 forges a new path forward with reimagined rules designed to give players more agency in play, more customization over their characters, and empower Social Maneuvering, Combat and Exploration with cinematic systems.",
+      "desc": "DC20 is a modern heroic fantasy RPG that reimagines familiar tabletop mechanics with a focus on character customization, fast-paced action and cinematic adventures. It aims to give players more agency while introducing innovative approaches to combat, exploration and social maneuvering. This beta version currently includes character options up to level 2.",
       "img": "https://d1vzi28wh99zvq.cloudfront.net/images/18768/486716.webp",
       "own": [
         "DriveThruRPG"
@@ -33,7 +33,8 @@
         "DriveThruRPG": "https://www.drivethrurpg.com/en/product/486716/dc20-core-rules-beta-0-10-5"
       },
       "read": true,
-      "engine": ""
+      "engine": "",
+      "shelf": "dc20-core-rules-beta"
     },
     {
       "id": "vmvfpx4b6xm1",
@@ -22604,6 +22605,10 @@
   ],
   "log": [
     {
+      "t": "Edited <b>DC20 Core Rules</b> (on the Shelf)",
+      "at": 1796988999527
+    },
+    {
       "t": "Planned <b>MemoryCore</b> (One-Shot)",
       "at": 1796832976773
     },
@@ -22918,10 +22923,6 @@
     {
       "t": "Assigned <b>1</b> materials to <b>Ruins of the Lost Realm</b>",
       "at": 1796451311920
-    },
-    {
-      "t": "Planned <b>Ruins of the Lost Realm</b> (Epic)",
-      "at": 1796451311911
     }
   ]
 }
