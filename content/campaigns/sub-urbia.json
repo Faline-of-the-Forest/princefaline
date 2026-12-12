@@ -3,7 +3,38 @@
   "name": "SUB_URBIA",
   "sys": "Kids on Bikes",
   "status": "concluded",
-  "banner": "",
+  "banner": "/uploads/1797084634393-Untitled-Design--1-.png",
   "covers": [],
-  "ed": "1e"
+  "logo": "/uploads/1797084638816-SUB_URBIA.png",
+  "poster": "/uploads/1797084640373-SUB_URBIA--1-.png",
+  "ed": "1e",
+  "tagline": "You're right, this is too good to be true. Why is that so wrong?",
+  "materials": [],
+  "cast": [],
+  "episodes": [
+    {
+      "n": "01",
+      "date": "2024-12-02",
+      "rt": "05:30",
+      "title": "S0: Town",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "02",
+      "date": "2024-12-09",
+      "rt": "05:11",
+      "title": "S1: Milk",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "03",
+      "date": "2024-12-30",
+      "rt": "04:23",
+      "title": "S2: Meat",
+      "hook": "",
+      "img": ""
+    }
+  ]
 }
