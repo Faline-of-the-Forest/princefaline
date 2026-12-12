@@ -19,7 +19,36 @@
   "materials": [
     "Kids on Bikes"
   ],
-  "cast": [],
+  "cast": [
+    {
+      "name": "Jolilou Corkle",
+      "role": "The Overbearing Mother",
+      "player": "Tin Man",
+      "bio": "A widowed nurse who became Head of the Maternity Ward just as the women of Town stopped getting pregnant, Jolilou struggles to connect with her teenage daughter and can't shake the feeling that there's something terribly wrong with her life.",
+      "portrait": ""
+    },
+    {
+      "name": "Sophialyn Corkle",
+      "role": "The Brutish Jock",
+      "player": "Captain Hook",
+      "bio": "The hot-headed Captain of the Blue Team, Sophialyn cares little about her future beyond winning the Zorb Ball Championship. Outside of sports, the only person she really cares to spend time with is her childhood best friend, Chestrick.",
+      "portrait": ""
+    },
+    {
+      "name": "Chestrick \"Decker\" Zornick",
+      "role": "The Obsessed Gamer",
+      "player": "Tin Man",
+      "bio": "A local RipStick legend and pioneer of Town's drone music scene, Chestrick has become obsessed with SUPEREGO, a bizarre arcade game nobody else seems to understand. He's convinced something extraordinary will happen if he beats Level 99.",
+      "portrait": ""
+    },
+    {
+      "name": "Noah-Jack Gubble",
+      "role": "The Spoiled Brat",
+      "player": "Captain Hook",
+      "bio": "The twelve-year-old son of the Head Nurse of the Nursery, Noah-Jack is a spoiled, oversized toddler who still drinks breastmilk from his Polly Pigeon sippy cup. Thanks to his mother's influence, he's used to getting whatever he wants.",
+      "portrait": ""
+    }
+  ],
   "episodes": [
     {
       "n": "01",
