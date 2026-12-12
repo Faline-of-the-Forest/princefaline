@@ -589,7 +589,10 @@ body>footer{flex:none}
 .cast.duo h3{margin-top:0}
 .cast.duo p{font-size:16px;line-height:1.6;max-width:62ch}
 @media(max-width:720px){.cast.duo article{grid-template-columns:1fr;gap:0}.cast.duo .pic{max-width:220px}.cast.duo h3{margin-top:12px}}
-/* cast without a portrait: a text card instead of an empty square */
-.cast article.nopic{align-self:start;padding:16px 18px 18px;background:var(--bone);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:6px}
-.cast article.nopic h3{margin-top:0}
+/* cast without a portrait: plain text (no box); a cast with no portraits at all runs two columns */
+.cast article.nopic{align-self:start}
+.cast article.nopic h3{margin-top:0;font-size:21px}
+.cast.textonly{--n:2;gap:34px 56px}
+.cast.textonly article.nopic p{font-size:16px;line-height:1.6}
 .cast.duo article.nopic{grid-template-columns:1fr}
+@media(max-width:720px){.cast.textonly{--n:1}}
