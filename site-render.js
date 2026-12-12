@@ -355,7 +355,7 @@ function renderCampaignDetail(c) {
    <div class="c-main">
     <section class="prose">${paras.map(p => `<p>${esc(p)}</p>`).join("")}</section>
     ${cast.length ? `<section id="cast"><header class="sec-h"><h2>Cast</h2></header>
-      <div class="cast${cast.length <= 2 ? " duo" : ""}">${cast.map(p => `<article>${pic(p.portrait, String(p.name).replace(/"[^"]+" /, ""), "sq")}<div><h3>${esc(p.name)}</h3>${p.role ? `<p class="sub">${esc(p.role)}</p>` : ""}<p class="by">Played by <a href="${playerHref(p.player)}">${esc(p.player)}</a></p><p>${esc(p.bio)}</p></div></article>`).join("")}</div></section>` : ""}
+      <div class="cast${cast.length <= 2 ? " duo" : ""}">${cast.map(p => `<article${p.portrait ? "" : " class=\"nopic\""}>${p.portrait ? pic(p.portrait, String(p.name).replace(/"[^"]+" /, ""), "sq") : ""}<div><h3>${esc(p.name)}</h3>${p.role ? `<p class="sub">${esc(p.role)}</p>` : ""}<p class="by">Played by <a href="${playerHref(p.player)}">${esc(p.player)}</a></p><p>${esc(p.bio)}</p></div></article>`).join("")}</div></section>` : ""}
     <section id="episodes"><header class="sec-h"><h2>Episodes</h2><span class="note">${plural(c.S.length, "session")}</span>${addBtn("session", "Log session", c.slug)}</header>
       <ol class="eps">${c.S.map(s => { const full = s.recap || s.img; return `<li id="ep-${s.ep}" class="${full ? "full" : "bare"}"${editAttr("session", s.n, s.title)}>${full ? pic(s.img, s.epTitle, "sq") : ""}
         <div><p class="ep-n">Episode ${s.ep}</p><h3>${esc(s.epTitle)}</h3><p class="sub ep-when">${fDate(s.date)}, ${dur(s.min)}${songBtn(s.song)}</p>${s.recap ? paraHtml(s.recap, "ep-recap") : ""}</div></li>`; }).join("")}</ol></section>

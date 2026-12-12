@@ -37,10 +37,35 @@
       r.readAsDataURL(file);
     });
   }
-  async function upload(input) {
+  // Logos often come with a wide transparent margin that makes them render small.
+  // This crops it off (pixels with alpha <= 8 count as empty) and returns { name, base64 };
+  // anything that isn't a transparent bitmap, or has no margin, comes back unchanged.
+  async function trimTransparent(file) {
+    var plain = async function () { return { name: file.name, base64: await fileToBase64(file) }; };
+    if (!/^image\/(png|webp|gif|avif)$/.test(file.type)) return plain();
+    try {
+      var bmp = await createImageBitmap(file);
+      var w = bmp.width, h = bmp.height;
+      if (w * h > 36e6) return plain();
+      var c = document.createElement("canvas"); c.width = w; c.height = h;
+      var ctx = c.getContext("2d"); ctx.drawImage(bmp, 0, 0);
+      var d = ctx.getImageData(0, 0, w, h).data, x0 = w, y0 = h, x1 = -1, y1 = -1;
+      for (var y = 0; y < h; y++) for (var x = 0; x < w; x++) {
+        if (d[(y * w + x) * 4 + 3] > 8) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      }
+      if (x1 < 0 || (x0 === 0 && y0 === 0 && x1 === w - 1 && y1 === h - 1)) return plain();
+      var o = document.createElement("canvas"); o.width = x1 - x0 + 1; o.height = y1 - y0 + 1;
+      o.getContext("2d").drawImage(c, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+      var data = o.toDataURL("image/png").split(",")[1];
+      if (!data) return plain();
+      return { name: file.name.replace(/\.[^.]+$/, "") + ".png", base64: data };
+    } catch (e) { return plain(); }
+  }
+  async function upload(input, opts) {
     if (!input || !input.files || !input.files[0]) return null;
     var f = input.files[0];
-    var up = await api("POST", "/api/upload-image", { filename: f.name, base64: await fileToBase64(f) });
+    var img = opts && opts.trim ? await trimTransparent(f) : { name: f.name, base64: await fileToBase64(f) };
+    var up = await api("POST", "/api/upload-image", { filename: img.name, base64: img.base64 });
     return up.path;
   }
   var cache = {};
@@ -238,7 +263,7 @@
       fld("Influences", inp("influences")) +
       fld("Materials", '<input id="pf-mat-q" placeholder="Search the Shelf…" autocomplete="off"><span class="pf-chips" id="pf-mat"></span><span class="pf-results" id="pf-mat-r"></span>') +
       imgField("Banner", "bannerFile", item.banner, "wide image") +
-      '<div class="two-up">' + imgField("Title logo", "logoFile", item.logo, "replaces the title on the banner; transparent PNG") +
+      '<div class="two-up">' + imgField("Title logo", "logoFile", item.logo, "replaces the title on the banner; transparent PNG, empty margins are cropped automatically") +
       imgField("Cover", "posterFile", item.poster, "portrait, used on cards across the site") + "</div>" +
       '<div class="pf-sub"><p class="kicker">Cast</p><div id="pf-cast"></div><button type="button" id="pf-add-cast">+ Add character</button></div>' +
       '<div class="pf-sub"><p class="kicker">Episodes</p><p class="meta">Date, number and runtime come from the logged sessions. Add a title, summary and image for each.</p><div id="pf-eps"></div></div>' +
@@ -267,7 +292,7 @@
         tagline: val("tagline"), summary: val("summary"), influences: val("influences"),
         materials: JSON.stringify(materials), cast: JSON.stringify(cast), episodes: JSON.stringify(eps),
         banner: (await upload(form.elements.bannerFile)) || item.banner || "",
-        logo: (await upload(form.elements.logoFile)) || item.logo || "",
+        logo: (await upload(form.elements.logoFile, { trim: true })) || item.logo || "",
         poster: (await upload(form.elements.posterFile)) || item.poster || ""
       };
       await api("POST", "/api/campaign", data);
