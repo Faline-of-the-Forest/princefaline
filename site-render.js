@@ -126,8 +126,7 @@ function spotifyUri(url) {
   const m = spotifyEmbed(url).match(/embed\/(track|album|playlist)\/([A-Za-z0-9]+)/);
   return m ? "spotify:" + m[1] + ":" + m[2] : "";
 }
-// The pill plays the song through the floating player (assets/player.js), which finds
-// the song again in playlists.json by campaign + episode.
+// The pill is picked up by the theme-song player (assets/player.js).
 function songBtn(song, campSlug, ep) {
   const src = song && spotifyEmbed(song.spotifyUrl);
   if (!src) return "";
@@ -508,14 +507,6 @@ function renderNotFound() {
 }
 
 // ---------- playlists (fetched by player.js): every campaign with episode songs ----------
-function writePlaylists() {
-  const out = campaigns.map(c => ({
-    slug: c.slug, name: c.name, art: cover(c) || "", href: `/campaigns/${c.slug}/`, last: c.last || "",
-    tracks: c.S.filter(s => s.song && spotifyUri(s.song.spotifyUrl)).map(s => ({ ep: s.ep, img: s.img || "", epTitle: s.epTitle, title: s.song.title || "", artist: s.song.artist || "", uri: spotifyUri(s.song.spotifyUrl), href: `/campaigns/${c.slug}/#ep-${s.ep}` })),
-  })).filter(c => c.tracks.length).sort((a, b) => b.last.localeCompare(a.last)).map(({ last, ...c }) => c);
-  write("playlists.json", JSON.stringify(out));
-}
-
 // ---------- search index (fetched by site.js the first time someone types) ----------
 function writeSearchIndex() {
   const out = [];
@@ -556,7 +547,6 @@ function renderAll() {
   Object.keys(PLAYERS).forEach(renderPlayer);
   renderNotFound();
   writeSearchIndex();
-  writePlaylists();
   return OUT;
 }
 
