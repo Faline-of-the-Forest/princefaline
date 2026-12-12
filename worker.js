@@ -2,6 +2,9 @@
 // panel at /admin that commits content changes straight to GitHub via a
 // Personal Access Token (no OAuth dance — just one password, one token).
 
+import siteRender from "./site-render.js";
+const { createSite } = siteRender;
+
 const REPO_OWNER = "Faline-of-the-Forest";
 const REPO_NAME = "princefaline";
 const BRANCH = "main";
@@ -165,6 +168,47 @@ async function loadCampaignsIndex(env) {
   }));
 }
 
+// ---------- live preview ----------
+// The static site only changes after GitHub is rebuilt and deployed. For a signed-in
+// admin we instead render the page on demand from the newest content on GitHub, with
+// the same code the build uses (site-render.js), so a save shows up straight away.
+const blobText = new Map(); // git blob sha -> file text (blobs never change, so safe to keep)
+async function liveSite(env) {
+  const tr = await ghRequest(`/git/trees/${BRANCH}?recursive=1`, env);
+  if (!tr.ok) throw new Error("GitHub tree read failed (" + tr.status + ")");
+  const { tree, truncated } = await tr.json();
+  if (truncated) throw new Error("GitHub tree too large to read in one go");
+  const want = tree.filter(e => e.type === "blob" && /^content\/(campaigns\/[^/]+\.json|reviews\/[^/]+\.json|sessions\.json|dashboards\.json)$/.test(e.path));
+  await Promise.all(want.filter(e => !blobText.has(e.sha)).map(async e => {
+    const r = await ghRequest(`/git/blobs/${e.sha}`, env);
+    if (!r.ok) throw new Error("GitHub blob read failed for " + e.path);
+    blobText.set(e.sha, b64DecodeUtf8((await r.json()).content));
+  }));
+  const keep = new Set(want.map(e => e.sha));
+  for (const k of blobText.keys()) if (!keep.has(k)) blobText.delete(k);
+  const parse = e => JSON.parse(blobText.get(e.sha));
+  const dir = d => want.filter(e => e.path.startsWith(d + "/")).map(parse);
+  const one = p => parse(want.find(e => e.path === p));
+  return createSite({
+    sessions: one("content/sessions.json").sessions,
+    dashboards: one("content/dashboards.json").dashboards,
+    campaigns: dir("content/campaigns"),
+    reviews: dir("content/reviews"),
+  });
+}
+
+const IMG_TYPES = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", gif: "image/gif", svg: "image/svg+xml", avif: "image/avif" };
+// An image saved in admin mode is on GitHub before the deploy puts it on the site.
+async function liveUpload(urlPath, env) {
+  if (!/^\/uploads\/[^/]+$/.test(urlPath)) return null;
+  let name; try { name = decodeURIComponent(urlPath.slice(1)); } catch (e) { return null; }
+  if (name.includes("..")) return null;
+  const r = await ghRequest(`/contents/${name.split("/").map(encodeURIComponent).join("/")}?ref=${BRANCH}`, env, { headers: { accept: "application/vnd.github.raw" } });
+  if (!r.ok) return null;
+  const ext = name.split(".").pop().toLowerCase();
+  return new Response(r.body, { headers: { "content-type": IMG_TYPES[ext] || "application/octet-stream", "cache-control": "public, max-age=60" } });
+}
+
 async function handleApi(request, env, url) {
   const path = url.pathname;
   const q = url.searchParams;
@@ -187,6 +231,15 @@ async function handleApi(request, env, url) {
     return unauthorized();
   }
   if (path === "/api/whoami") return json({ ok: true });
+
+  // The page at ?path=, rendered from the newest content on GitHub (signed-in only).
+  if (path === "/api/render" && request.method === "GET") {
+    try {
+      const page = (await liveSite(env)).renderPath(q.get("path") || "/");
+      if (page == null) return json({ error: "no such page" }, 404);
+      return new Response(page.replace("</head>", '<meta name="pf-live" content="1"></head>'), { headers: { "content-type": "text/html;charset=utf-8", "cache-control": "no-store" } });
+    } catch (e) { return json({ error: String(e && e.message || e) }, 502); }
+  }
 
   try {
     // ---------- LIST ----------
@@ -1158,6 +1211,10 @@ export default {
     // Everything else: serve the static site build, but cap edge-cache
     // lifetime short so admin edits show up without needing a manual purge.
     const res = await env.ASSETS.fetch(request);
+    if (res.status === 404 && url.pathname.startsWith("/uploads/")) {
+      const up = await liveUpload(url.pathname, env).catch(() => null);
+      if (up) return up;
+    }
     const headers = new Headers(res.headers);
     headers.set("Cache-Control", "public, max-age=60, s-maxage=60, must-revalidate");
     return new Response(res.body, { status: res.status, statusText: res.statusText, headers });

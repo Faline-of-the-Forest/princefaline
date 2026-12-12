@@ -90,7 +90,9 @@
   }
   function saved(what) {
     modal.close();
-    toast(what + " saved. It's committed to GitHub; the page updates in a minute or two once the site rebuilds.", 9000);
+    goLive(what + " saved. Showing it now; the public site catches up after the next rebuild.").then(function (ok) {
+      if (!ok) toast(what + " saved. It's committed to GitHub; the page updates in a minute or two once the site rebuilds.", 9000);
+    });
   }
   function val(name) { var f = form.elements[name]; return f ? f.value : ""; }
   function setVal(name, v) { var f = form.elements[name]; if (f) f.value = v == null ? "" : v; }
@@ -383,7 +385,10 @@
         e.preventDefault(); e.stopPropagation();
         var name = el.dataset.name || id;
         if (!confirm('Delete "' + name + '"?\n\nIt disappears from the site after the next rebuild (it stays recoverable in the GitHub history).')) return;
-        run(async function () { await api("DELETE", DELETE[type](id)); toast('"' + name + '" deleted. The page updates once the site rebuilds.', 9000); });
+        run(async function () {
+          await api("DELETE", DELETE[type](id));
+          if (!(await goLive('"' + name + '" deleted. The public site catches up after the next rebuild.'))) toast('"' + name + '" deleted. The page updates once the site rebuilds.', 9000);
+        });
       };
       el.appendChild(t);
     });
@@ -392,6 +397,29 @@
       b._pf = true;
       b.onclick = function (e) { e.preventDefault(); run(function () { return FORMS[b.dataset.add](null, { campaign: b.dataset.campaign }); }); };
     });
+  }
+
+  // ---------- live preview ----------
+  // A save is committed to GitHub at once, but the public site only changes after the
+  // next rebuild and deploy. For 15 minutes after a save (and only while signed in) each
+  // page is swapped for one the server renders from the newest content on GitHub.
+  var LIVE_KEY = "pf-live-until";
+  function liveActive() { try { return +localStorage.getItem(LIVE_KEY) > Date.now(); } catch (e) { return false; } }
+  async function goLive(message) {
+    try { localStorage.setItem(LIVE_KEY, String(Date.now() + 15 * 60000)); sessionStorage.setItem("pf-live-toast", message || ""); } catch (e) {}
+    return swapIn();
+  }
+  async function swapIn() {
+    try {
+      var res = await fetch("/api/render?path=" + encodeURIComponent(location.pathname), { headers: { authorization: "Bearer " + getToken() } });
+      if (!res.ok) return false;
+      var html = await res.text();
+      var y = window.scrollY;
+      document.open(); document.write(html); document.close();
+      var h = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (h) h.scrollIntoView(); else window.scrollTo(0, y);
+      return true;
+    } catch (e) { return false; }
   }
 
   // ---------- sign in / out ----------
@@ -425,6 +453,11 @@
     addEventListener("keydown", function (e) {
       if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "l") { e.preventDefault(); getToken() ? signOut() : loginForm(); }
     });
+    if (getToken() && !$('meta[name="pf-live"]') && liveActive()) swapIn();
+    if ($('meta[name="pf-live"]')) {
+      var m; try { m = sessionStorage.getItem("pf-live-toast"); sessionStorage.removeItem("pf-live-toast"); } catch (e) {}
+      if (m) setTimeout(function () { toast(m, 9000); }, 50);
+    }
     if (getToken()) {
       setAdmin(true);
       api("GET", "/api/whoami").catch(function () {}); // drops an expired token quietly
