@@ -17,7 +17,7 @@ const site = createSite({
   dashboards: readJson("dashboards.json").dashboards,
   campaigns: readDir("campaigns"),
   reviews: readDir("reviews"),
-  ver: Object.fromEntries(["site.css", "edit.js", "site.js", "pile.js", "pile.css"].map(f => [f, assetVer(f)])),
+  ver: Object.fromEntries(["site.css", "edit.js", "site.js", "player.js", "pile.js", "pile.css"].map(f => [f, assetVer(f)])),
 });
 const pages = site.renderAll();
 fs.rmSync(DIST, { recursive: true, force: true });

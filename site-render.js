@@ -122,12 +122,18 @@ function spotifyEmbed(url) {
   const m = String(url || "").match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(?:embed\/)?(track|album|playlist)\/([A-Za-z0-9]+)/);
   return m ? `https://open.spotify.com/embed/${m[1]}/${m[2]}` : "";
 }
-function songBtn(song) {
+function spotifyUri(url) {
+  const m = spotifyEmbed(url).match(/embed\/(track|album|playlist)\/([A-Za-z0-9]+)/);
+  return m ? "spotify:" + m[1] + ":" + m[2] : "";
+}
+// The pill plays the song through the floating player (assets/player.js), which finds
+// the song again in playlists.json by campaign + episode.
+function songBtn(song, campSlug, ep) {
   const src = song && spotifyEmbed(song.spotifyUrl);
   if (!src) return "";
   const label = [song.title, song.artist].filter(Boolean).join(" · ") || "Theme song";
   const aria = "Play theme song: " + (song.title || "theme song") + (song.artist ? " by " + song.artist : "");
-  return `<span class="song"><button type="button" class="song-btn" aria-expanded="false" aria-label="${esc(aria)}" data-embed="${esc(src)}"><i aria-hidden="true"></i><span>${esc(label)}</span></button></span>`;
+  return `<span class="song"><button type="button" class="song-btn" aria-pressed="false" aria-label="${esc(aria)}" data-embed="${esc(src)}" data-camp="${esc(campSlug || "")}" data-ep="${ep || ""}" data-title="${esc(song.title || "")}" data-artist="${esc(song.artist || "")}"><i aria-hidden="true"></i><span>${esc(label)}</span></button></span>`;
 }
 function editAttr(type, id, name) { return ` data-edit="${type}:${esc(id)}" data-name="${esc(name)}"`; }
 
@@ -178,7 +184,7 @@ function gameRange(p) { const m = String(p || "").match(/(\d+)\D+(\d+)/); const 
 // ---------- layout ----------
 const FONT_LINK = `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">`;
 const assetVer = f => ver[f] || "live";
-let CSS_VER, JS_VER, SITE_VER;
+let CSS_VER, JS_VER, SITE_VER, PLAYER_VER;
 function nav(active) {
   return [["Home", "/"], ["Campaigns", "/campaigns/"], ["One-shots", "/one-shots/"], ["Shelf", "/reviews/"], ["Games", "/games/"], ["Pile", "/pile/", "admin-only"]]
     .map(([l, href, cls]) => `<a href="${href}"${active === l || cls ? ` class="${[active === l ? "on" : "", cls || ""].join(" ").trim()}"` : ""}>${l}</a>`).join("");
@@ -197,6 +203,7 @@ ${head || ""}
 ${FONT_LINK}
 <link rel="stylesheet" href="/assets/site.css?v=${CSS_VER}">
 <script src="/assets/site.js?v=${SITE_VER}" defer></script>
+<script src="/assets/player.js?v=${PLAYER_VER}" defer></script>
 <script src="/assets/edit.js?v=${JS_VER}" defer></script>
 </head>
 <body>
@@ -358,7 +365,7 @@ function renderCampaignDetail(c) {
       <div class="cast${cast.length <= 2 ? " duo" : ""}${cast.every(p => !p.portrait) ? " textonly" : ""}">${cast.map(p => `<article${p.portrait ? "" : " class=\"nopic\""}>${p.portrait ? pic(p.portrait, String(p.name).replace(/"[^"]+" /, ""), "sq") : ""}<div><h3>${esc(p.name)}</h3>${p.role ? `<p class="sub">${esc(p.role)}</p>` : ""}<p class="by">Played by <a href="${playerHref(p.player)}">${esc(p.player)}</a></p><p>${esc(p.bio)}</p></div></article>`).join("")}</div></section>` : ""}
     <section id="episodes"><header class="sec-h"><h2>Episodes</h2><span class="note">${plural(c.S.length, "session")}</span>${addBtn("session", "Log session", c.slug)}</header>
       <ol class="eps">${c.S.map(s => { const full = s.recap || s.img; return `<li id="ep-${s.ep}" class="${full ? "full" : "bare"}"${editAttr("session", s.n, s.title)}>${full ? pic(s.img, s.epTitle, "sq") : ""}
-        <div><p class="ep-n">Episode ${s.ep}</p><h3>${esc(s.epTitle)}</h3><p class="sub ep-when">${fDate(s.date)}, ${dur(s.min)}${songBtn(s.song)}</p>${s.recap ? paraHtml(s.recap, "ep-recap") : ""}</div></li>`; }).join("")}</ol></section>
+        <div><p class="ep-n">Episode ${s.ep}</p><h3>${esc(s.epTitle)}</h3><p class="sub ep-when">${fDate(s.date)}, ${dur(s.min)}${songBtn(s.song, c.slug, s.ep)}</p>${s.recap ? paraHtml(s.recap, "ep-recap") : ""}</div></li>`; }).join("")}</ol></section>
    </div>
    <aside class="c-side">
     ${c.influences ? `<h3>Influences</h3><ul>${influenceList(c.influences).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
@@ -500,6 +507,15 @@ function renderNotFound() {
   write("404.html", layout({ title: "Page not found — Prince Faline's RPG Diaries", active: "", body }));
 }
 
+// ---------- playlists (fetched by player.js): every campaign with episode songs ----------
+function writePlaylists() {
+  const out = campaigns.map(c => ({
+    slug: c.slug, name: c.name, art: cover(c) || "", href: `/campaigns/${c.slug}/`, last: c.last || "",
+    tracks: c.S.filter(s => s.song && spotifyUri(s.song.spotifyUrl)).map(s => ({ ep: s.ep, img: s.img || "", epTitle: s.epTitle, title: s.song.title || "", artist: s.song.artist || "", uri: spotifyUri(s.song.spotifyUrl), href: `/campaigns/${c.slug}/#ep-${s.ep}` })),
+  })).filter(c => c.tracks.length).sort((a, b) => b.last.localeCompare(a.last)).map(({ last, ...c }) => c);
+  write("playlists.json", JSON.stringify(out));
+}
+
 // ---------- search index (fetched by site.js the first time someone types) ----------
 function writeSearchIndex() {
   const out = [];
@@ -521,7 +537,7 @@ function renderPile() {
 }
 
 const isStub = d => d.t !== "Tokyo Brain Pop!?" && d.t !== "Don't Rest Your Head" && /^\/games\//.test(d.url);
-CSS_VER = assetVer("site.css"); JS_VER = assetVer("edit.js"); SITE_VER = assetVer("site.js");
+CSS_VER = assetVer("site.css"); JS_VER = assetVer("edit.js"); SITE_VER = assetVer("site.js"); PLAYER_VER = assetVer("player.js");
 
 // Every page of the site, as { "path/index.html": html }.
 function renderAll() {
@@ -540,6 +556,7 @@ function renderAll() {
   Object.keys(PLAYERS).forEach(renderPlayer);
   renderNotFound();
   writeSearchIndex();
+  writePlaylists();
   return OUT;
 }
 

@@ -182,24 +182,27 @@
   }
 
   // ---------- home: calendar tips and top lists ----------
+  var tipData = null, tipBound = false;
   function initRecord() {
     var pick = document.getElementById("top-pick");
     if (pick) pick.addEventListener("change", function () { $$(".top-list").forEach(function (el) { el.hidden = el.dataset.top !== pick.value; }); });
     var dataEl = document.getElementById("tip-data"), tip = document.getElementById("tip");
-    if (!dataEl || !tip) return;
-    var data = JSON.parse(dataEl.textContent);
+    tipData = dataEl ? JSON.parse(dataEl.textContent) : null;
+    if (!tip || tipBound) return;
+    tipBound = true;
     var M = ["January","February","March","April","May","June","July","August","September","October","November","December"];
     function show(el) {
       var d = el.dataset.d;
-      tip.innerHTML = "<b>" + (+d.slice(8, 10)) + " " + M[+d.slice(5, 7) - 1] + " " + d.slice(0, 4) + "</b>" + (data[d] || []).map(function (x) { return "<span>" + esc(x[0]) + "<small>" + esc(x[1]) + ", " + esc(x[2]) + "</small></span>"; }).join("");
+      tip.innerHTML = "<b>" + (+d.slice(8, 10)) + " " + M[+d.slice(5, 7) - 1] + " " + d.slice(0, 4) + "</b>" + (tipData[d] || []).map(function (x) { return "<span>" + esc(x[0]) + "<small>" + esc(x[1]) + ", " + esc(x[2]) + "</small></span>"; }).join("");
       tip.hidden = false;
       var r = el.getBoundingClientRect(), w = tip.offsetWidth;
       tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + "px";
       tip.style.top = (r.top + scrollY - tip.offsetHeight - 8) + "px";
     }
-    document.addEventListener("mouseover", function (e) { if (e.target.dataset && e.target.dataset.d) show(e.target); else tip.hidden = true; });
-    document.addEventListener("focusin", function (e) { if (e.target.dataset && e.target.dataset.d) show(e.target); });
-    document.addEventListener("click", function (e) { if (e.target.dataset && e.target.dataset.d) show(e.target); });
+    var hit = function (e) { return tipData && e.target.dataset && e.target.dataset.d; };
+    document.addEventListener("mouseover", function (e) { if (hit(e)) show(e.target); else tip.hidden = true; });
+    document.addEventListener("focusin", function (e) { if (hit(e)) show(e.target); });
+    document.addEventListener("click", function (e) { if (hit(e)) show(e.target); });
   }
 
   // ---------- global search ----------
@@ -225,10 +228,13 @@
   }
 
   // ---------- the one-shot viewer ----------
+  var shotAll = [], shotBound = false;
   function initShots() {
     var dataEl = document.getElementById("shot-data");
-    if (!dataEl) return;
-    var all = JSON.parse(dataEl.textContent), list = all, idx = 0;
+    shotAll = dataEl ? JSON.parse(dataEl.textContent) : [];
+    if (shotBound) return;
+    shotBound = true;
+    var list = shotAll, idx = 0;
     var dlg = document.createElement("dialog");
     dlg.id = "shot";
     document.body.appendChild(dlg);
@@ -259,11 +265,11 @@
     function step(d) { idx = (idx + d + list.length) % list.length; draw(); }
     document.addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest("a.shot[data-shot]");
-      if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      if (!a || !shotAll.length || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
       e.preventDefault();
       // walk the cards currently visible, in their current order
       var visible = $$("a.shot[data-shot]").filter(function (el) { return !el.hidden && !(el.closest("[hidden]")); }).map(function (el) { return +el.dataset.shot; });
-      list = visible.map(function (n) { return all.find(function (x) { return x.n === n; }); }).filter(Boolean);
+      list = visible.map(function (n) { return shotAll.find(function (x) { return x.n === n; }); }).filter(Boolean);
       idx = Math.max(0, list.findIndex(function (x) { return x.n === +a.dataset.shot; }));
       draw();
       dlg.showModal();
@@ -272,122 +278,10 @@
   }
 
 
-  // Episode theme songs: each pill opens a popover with the Spotify embed.
-  // The player is only created on first open and kept afterwards so music
-  // carries on when the popover closes. With Spotify's iFrame API the pill
-  // also stays crimson while the song is actually playing.
-  function initSongs() {
-    var btns = $$(".song-btn[data-embed]");
-    if (!btns.length) return;
-    var openPop = null, api = null, apiWait = [];
-    var ALLOW = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
-    function loadApi(cb) {
-      if (api !== null) return cb(api);
-      apiWait.push(cb);
-      if (apiWait.length > 1) return;
-      var done = false;
-      var finish = function (a) { if (done) return; done = true; api = a; apiWait.splice(0).forEach(function (f) { f(a); }); };
-      window.onSpotifyIframeApiReady = function (IFrameAPI) { finish(IFrameAPI); };
-      var sc = document.createElement("script");
-      sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true;
-      sc.onerror = function () { finish(false); };
-      document.head.appendChild(sc);
-      setTimeout(function () { finish(false); }, 5000);
-    }
-    // Crimson + pause icon while the song plays (or is about to, on first click);
-    // without Spotify's API, while the player is open.
-    function paint(b) { b.classList.toggle("on", !!(b._playing || b._pending || (!b._ctl && b._open))); }
-    function place(b, pop) {
-      var li = b.closest("li") || b.parentNode, lr = li.getBoundingClientRect(), br = b.getBoundingClientRect();
-      pop.style.top = (br.bottom - lr.top + 6) + "px";
-      if (innerWidth < 600) { pop.style.left = "0"; pop.style.width = "100%"; }
-      else { pop.style.width = ""; pop.style.left = Math.max(0, Math.min(br.left - lr.left, lr.width - 340)) + "px"; }
-    }
-    function plainFrame(src) {
-      var f = document.createElement("iframe");
-      f.src = src; f.loading = "lazy"; f.title = "Spotify player";
-      f.setAttribute("allow", ALLOW);
-      return f;
-    }
-    function swap(slot, node) { slot.parentNode.insertBefore(node, slot); slot.parentNode.removeChild(slot); }
-    function build(b) {
-      var pop = document.createElement("div");
-      pop.className = "song-pop"; pop.id = "song-pop-" + Math.random().toString(36).slice(2, 8);
-      pop.setAttribute("role", "dialog"); pop.setAttribute("aria-label", b.getAttribute("aria-label"));
-      b.setAttribute("aria-controls", pop.id);
-      (b.closest("li") || b.parentNode).appendChild(pop);
-      var slot = document.createElement("div"); pop.appendChild(slot);
-      var src = b.dataset.embed, m = src.match(/embed\/(track|album|playlist)\/([A-Za-z0-9]+)/);
-      loadApi(function (A) {
-        var plain = function () { if (slot.parentNode) swap(slot, plainFrame(src)); b._pending = false; paint(b); };
-        setTimeout(function () { if (b._pending) { b._pending = false; paint(b); } }, 6000);
-        if (!A || !m) { plain(); return; }
-        try {
-          A.createController(slot, { uri: "spotify:" + m[1] + ":" + m[2], width: "100%", height: 152 }, function (ctl) {
-            var f = pop.querySelector("iframe");
-            if (f) { f.setAttribute("allow", ALLOW); f.setAttribute("loading", "lazy"); }
-            ctl.addListener("playback_update", function (e) {
-              var d = e.data || {};
-              b._playing = !d.isPaused && !(d.duration && d.position >= d.duration);
-              b._pending = false;
-              paint(b);
-            });
-            b._ctl = ctl;
-            ctl.addListener("ready", function () { if (b._wantPlay) { b._wantPlay = false; ctl.play(); } });
-          });
-        } catch (err) { plain(); }
-      });
-      return pop;
-    }
-    // The popover fades out after 5s left alone; hovering or focusing it
-    // holds it open, and leaving it starts the 5s again.
-    var IDLE = 5000;
-    function idle(b) {
-      clearTimeout(b._idle);
-      b._pop.classList.remove("fading");
-      if (b._hover) return;
-      b._idle = setTimeout(function () {
-        b._pop.classList.add("fading");
-        b._idle = setTimeout(function () { close(b); }, 400);
-      }, IDLE);
-    }
-    function close(b) {
-      if (!b || !b._pop) return;
-      clearTimeout(b._idle); b._pop.classList.remove("fading");
-      b._pop.hidden = true; b._open = false; b.setAttribute("aria-expanded", "false"); paint(b);
-      if (openPop === b) openPop = null;
-    }
-    function open(b) {
-      if (openPop && openPop !== b) close(openPop);
-      if (!b._pop) {
-        b._pop = build(b);
-        var hold = function () { b._hover = true; idle(b); }, release = function () { b._hover = false; idle(b); };
-        b._pop.addEventListener("mouseenter", hold); b._pop.addEventListener("mouseleave", release);
-        b._pop.addEventListener("focusin", hold); b._pop.addEventListener("focusout", release);
-      }
-      b._pop.hidden = false; b._open = true; b.setAttribute("aria-expanded", "true"); paint(b);
-      place(b, b._pop); openPop = b; idle(b);
-    }
-    // Clicking the pill plays or pauses its song (and shows the player).
-    // Starting one song pauses any other. Without Spotify's API there is no
-    // way to control playback, so the pill just opens and closes the player.
-    function toggle(b) {
-      btns.forEach(function (o) { if (o !== b && o._playing && o._ctl) o._ctl.pause(); });
-      if (!b._pop) { b._wantPlay = true; b._pending = true; open(b); return; }
-      if (b._ctl) { open(b); b._ctl.togglePlay(); return; }
-      if (api === false) { if (b._open) close(b); else open(b); return; }
-      open(b);
-    }
-    btns.forEach(function (b) {
-      b.addEventListener("click", function (e) { e.stopPropagation(); toggle(b); });
-    });
-    document.addEventListener("click", function (e) {
-      if (openPop && !openPop._pop.contains(e.target) && !openPop.contains(e.target)) close(openPop);
-    });
-    addEventListener("keydown", function (e) { if (e.key === "Escape" && openPop) { var b = openPop; close(b); b.focus(); } });
-    addEventListener("resize", function () { if (openPop) place(openPop, openPop._pop); });
-  }
-
-  function init() { initSearch(); initLedger(); initCampaigns(); initOneShots(); initShelf(); initGames(); initRecord(); initShots(); initSongs(); }
+  // Page-specific setup. player.js calls window.pfPageInit() again after it swaps a new
+  // page into <main>, so everything in here must be safe to run once per page.
+  function initPage() { initLedger(); initCampaigns(); initOneShots(); initShelf(); initGames(); initRecord(); initShots(); }
+  window.pfPageInit = initPage;
+  function init() { initSearch(); initPage(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
