@@ -15,7 +15,7 @@
     "Most people don't seem to notice these peculiarities, or at least, they choose not to talk about them. But once you notice that little thread sticking out of the fabric of your perfect and mundane life, it's difficult to resist the temptation to pull on it, but by the time you realize what you're unravelling, you might find yourself wishing you'd left it alone.",
     "Life is good in Town, so why ruin it?"
   ],
-  "influences": "The Sims (2000, Will Wright, Video Game), Soylent Green (1973, Richard Fleischer, Film), The Giver (1993, Lois Lowry, Novel), The Truman Show (1998, Peter Weir, Film), Never Let Me Go (2005, Kazuo Ishiguro, Novel), Greener Grass (2019, Jocelyn DeBoer & Dawn Luebbe, Film), Don't Worry Darling (2022, Olivia Wilde, Film), The Island (2005, Michael Bay, Film), Tender Is the Flesh (2017, Agustina Bazterrica, Novel)",
+  "influences": "The Sims (2000, Will Wright, Video Game), Soylent Green (1973, Richard Fleischer, Film), The Giver (1993, Lois Lowry, Novel), The Truman Show (1998, Peter Weir, Film), Never Let Me Go (2005, Kazuo Ishiguro, Novel), Greener Grass (2019, Jocelyn DeBoer & Dawn Luebbe, Film), Don't Worry Darling (2022, Olivia Wilde, Film), The Island (2005, Michael Bay, Film), Tender Is the Flesh (2017, Agustina Bazterrica, Novel), Polybius (Urban Legend), The Matrix (1999, The Wachowskis, Film)",
   "materials": [
     "Kids on Bikes"
   ],
@@ -54,17 +54,27 @@
       "n": "01",
       "date": "2024-12-09",
       "rt": "05:11",
-      "title": "S0: Town",
+      "title": "Milk",
       "hook": "For over a year, not a single woman in Town has given birth. Jolilou Corkle, Head of the Maternity Ward, is distressed when her sister-in-law, Paomy Gubble, informs her that the H&S Officers are abandoning their investigation into the infertility crisis. Meanwhile, the Nursery continues collecting breastmilk despite having no newborns to feed.\n\nAt the Arcade, Chestrick Zornick becomes increasingly obsessed with SUPEREGO, a seemingly nonsensical intelligence game that only he appears to understand. \n\nMeanwhile, Noah-Jack Gubble suffers a near-fatal beating after intervening on behalf of Rextin, a boy who claims a mysterious girl showed him a real pigeon. Though animals are believed to be fictional, Noah-Jack's obsession with  the cartoon character Polly Pigeon compels him to investigate.\n\nThat evening, Sophialyn and Chestrick discover a hidden crawlspace beneath the Mall, where a feral young girl hides alongside the disassembled body of an H&S Officer. To their astonishment, the Officer is entirely mechanical. Chestrick partially reactivates it, prompting the machine to identify them as an infohazard and attempt to contact the Office, prompting them to flee.\n\nOn the day of the Zorb Ball Championship, three opposing players have unexpectedly gone Out-of-Town. Sophialyn achieves her long-awaited victory, unaware that Chestrick, having failed the final level of SUPEREGO, has been taken aside by an Officer offering to reveal the game's true purpose.",
-      "img": ""
+      "img": "/uploads/1797089602549-cNCB6gyiLTc9uV7xnLnM6tw0hhLLGTDb7NA_UYqpRSEysYabx2eLcKAoo6nvRCBmOQ3um650jKDK4GpndrJ2JggpfEkMOy_Z5L1pZ6SuYlnyAV1qKr4JXOn096AFNXokVzpti490IZaqxozgxoyNtHbdMXJVrIeYTBJuRSW5UiZtq6YMK7HveA6rxUg9YhQf.jfif",
+      "song": {
+        "title": "Hands",
+        "artist": "Four Tet",
+        "spotifyUrl": "https://open.spotify.com/track/2UFR9rHVRKPVMC5DeZvO1P?si=7969822c824c4f25"
+      }
     },
     {
       "n": "02",
       "date": "2024-12-30",
       "rt": "04:23",
-      "title": "S1: Milk",
-      "hook": "",
-      "img": ""
+      "title": "Meat",
+      "hook": "Following her victory at the Zorb Ball Championship, Sophialyn receives an unexpected scholarship offer from a college Out-of-Town.\n\nAt the Health & Security Offices, Jolilou meets Fred, who agrees to answer her questions truthfully but warns her that knowing too much will make returning to her ordinary life impossible. To her regret, she asks for truth. She is subsequently apprehended by the Officers.\n\nLater that day, Chestrick also meets Fred, who reveals that Town is a human farm in a distant future where the Earth has become a barren wasteland. Its inhabitants are cattle, and their comfortable lives serve the purpose of raising healthy livestock. SUPEREGO was designed to identify a candidate worthy of becoming Town's next Executive Director, a position now offered to Chestrick.\n\nMeanwhile, Noah-Jack finally sees a real pigeon, finding it disappointingly unlike his beloved cartoon character. Apprehended by the H&S Officers and taken to a slaughterhouse, he narrowly escapes into the surrounding wastelands.\n\nBefore accepting Fred's offer, Chestrick asks to visit the cities Out-of-Town. There, he discovers an exhausted, overworked population whose lives are considerably more miserable than those of Town's inhabitants. Nevertheless, he can't accept a position where he will treat his former neighbors as livestock, and chooses to live a miserable life in the real world.\n\nSophialyn boards the ferry to pursue her scholarship, only to discover that the blue skies she's known her entire life are artificial. She later awakens naked and terrified, clinging to her weeping mother, unaware of what awaits them.\n\nIn the wastelands, Noah-Jack encounters a group of strangers who, after he fails to lead them back to Town, decide to roast him on a spit.\n\nMeanwhile, in Town, life goes on.",
+      "img": "/uploads/1797089603709-images.jfif",
+      "song": {
+        "title": "CXEMA",
+        "artist": "Kabutogami",
+        "spotifyUrl": "https://open.spotify.com/track/2tGtcI2h3uEEWupygFbIh4?si=78d1c0ee055e4134"
+      }
     }
   ]
 }
