@@ -20,6 +20,14 @@
         "8124"
       ],
       "port": 8124
+    },
+    {
+      "name": "live-preview",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "scripts/dev.js"
+      ],
+      "port": 8125
     }
   ]
 }
