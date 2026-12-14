@@ -4,12 +4,13 @@
       "n": 1,
       "d": "2024-07-12",
       "t": "The Haunting of Castle Ravenloft",
+      "campaignSlug": "",
       "s": "Knave",
       "h": 4,
       "rt": "04:00",
-      "campaignSlug": "",
-      "slug": "the-haunting-of-castle-ravenloft",
       "ed": "1e",
+      "slug": "the-haunting-of-castle-ravenloft",
+      "cover": "/uploads/1797262713972-7369.png",
       "materials": [
         "Knave"
       ]
