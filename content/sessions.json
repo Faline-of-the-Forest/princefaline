@@ -129,11 +129,12 @@
       "n": 13,
       "d": "2024-10-31",
       "t": "One Night at the Shelterwood Inn",
+      "campaignSlug": "",
       "s": "Liminal Horror",
       "h": 3.5,
       "rt": "03:30",
-      "campaignSlug": "",
       "slug": "one-night-at-the-shelterwood-inn",
+      "cover": "/uploads/1797262642141-7366.png",
       "materials": [
         "Liminal Horror Deluxe Edition",
         "One Night at the Shelterwood Inn"
