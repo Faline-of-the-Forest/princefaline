@@ -453,12 +453,13 @@
       "n": 44,
       "d": "2025-05-07",
       "t": "Mutantpocalypse: Are We Not Men?",
-      "s": "Monster of the Week",
-      "h": 5.867,
-      "rt": "05:52",
       "campaignSlug": "",
-      "slug": "mutantpocalypse-are-we-not-men",
+      "s": "Monster of the Week",
+      "h": 5.87,
+      "rt": "05:52",
       "ed": "2e",
+      "slug": "mutantpocalypse-are-we-not-men",
+      "cover": "/uploads/1797262388670-7362.png",
       "materials": [
         "Monster of the Week"
       ]
