@@ -5,8 +5,28 @@
   "status": "concluded",
   "banner": "",
   "covers": [],
+  "poster": "/uploads/1797262764847-7368.png",
   "materials": [
     "Dungeon Crawl Classics Role Playing Game",
     "Dungeon Crawl Classics #67: Sailors on the Starless Sea"
+  ],
+  "cast": [],
+  "episodes": [
+    {
+      "n": "01",
+      "date": "2025-01-29",
+      "rt": "04:20",
+      "title": "Les Marins de la Mer Éteinte",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "02",
+      "date": "2025-03-10",
+      "rt": "03:05",
+      "title": "Le Peuple de la Fosse, Chapitre 1",
+      "hook": "",
+      "img": ""
+    }
   ]
 }
