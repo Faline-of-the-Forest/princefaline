@@ -433,11 +433,12 @@
       "n": 42,
       "d": "2025-04-24",
       "t": "Greetings From Sunvale!",
+      "campaignSlug": "",
       "s": "They Feed on Fear",
       "h": 3.75,
       "rt": "03:45",
-      "campaignSlug": "",
       "slug": "greetings-from-sunvale",
+      "cover": "/uploads/1797262540076-7364.png",
       "materials": [
         "THEY FEED ON FEAR"
       ]
