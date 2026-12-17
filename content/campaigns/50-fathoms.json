@@ -2,11 +2,118 @@
   "slug": "50-fathoms",
   "name": "50 Fathoms",
   "sys": "Savage Worlds",
-  "status": "running",
+  "status": "concluded",
   "banner": "",
   "covers": [],
   "ed": "Deluxe",
   "materials": [
     "50 Fathoms"
+  ],
+  "cast": [],
+  "episodes": [
+    {
+      "n": "01",
+      "date": "2026-06-03",
+      "rt": "04:00",
+      "title": "L'Ollonaise's Treasure, Chapter 1",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "02",
+      "date": "2026-06-10",
+      "rt": "03:25",
+      "title": "L'Ollonaise's Treasure, Chapter 2",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "03",
+      "date": "2026-07-17",
+      "rt": "03:00",
+      "title": "L'Ollonaise's Treasure, Chapter 3",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "04",
+      "date": "2026-07-22",
+      "rt": "03:09",
+      "title": "L'Ollonaise's Treasure, Chapter 4",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "05",
+      "date": "2026-08-05",
+      "rt": "04:07",
+      "title": "L'Ollonaise's Treasure, Chapter 5",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "06",
+      "date": "2026-08-26",
+      "rt": "3:45",
+      "title": "L'Ollonaise's Treasure, Chapter 6",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "07",
+      "date": "2026-09-16",
+      "rt": "4:18",
+      "title": "L'Ollonaise's Treasure, Chapter 7",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "08",
+      "date": "2026-09-23",
+      "rt": "3:16",
+      "title": "L'Ollonaise's Treasure, Chapter 8",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "09",
+      "date": "2026-10-14",
+      "rt": "3:28",
+      "title": "Prison Break at Tidewell Gaol, Chapter 1",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "10",
+      "date": "2026-11-04",
+      "rt": "3:29",
+      "title": "Prison Break at Tidewell Gaol, Chapter 2",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "11",
+      "date": "2026-11-18",
+      "rt": "4:11",
+      "title": "Prison Break at Tidewell Gaol, Chapter 3",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "12",
+      "date": "2026-12-09",
+      "rt": "3:58",
+      "title": "The Liberation of Isla Penitencia, Chapter 1",
+      "hook": "",
+      "img": ""
+    },
+    {
+      "n": "13",
+      "date": "2026-12-16",
+      "rt": "5:44",
+      "title": "The Liberation of Isla Penitencia, Chapter 2",
+      "hook": "",
+      "img": ""
+    }
   ]
 }
