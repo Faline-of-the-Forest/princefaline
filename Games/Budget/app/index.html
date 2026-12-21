@@ -126,7 +126,8 @@ h2{font-size:18px;margin:0 0 6px}
 .cat .h span.o{text-decoration:underline}
 .bar{height:6px;background:var(--track);border-radius:4px;margin-top:6px;overflow:hidden}
 .bar i{display:block;height:100%;background:var(--mint);border-radius:4px}
-.bar i.o{background:var(--ink)}
+.bar i.o{background:#e5484d;width:100%!important}
+.tot i.o{background:#e5484d;width:100%!important}
 .cs{font-size:13px;color:var(--mut);margin-top:4px}
 .tgt{background:none;border:0;padding:0;color:inherit;text-decoration:underline dotted;min-height:24px}
 details{margin-top:18px}
@@ -315,6 +316,7 @@ function render(){
   $('left').textContent=left>=0?money(left)+' left':money(-left)+' over';
   $('leftsub').textContent=money(total)+' of '+money(budget)+' spent';
   $('totbar').style.width=Math.min(100,budget>0?total/budget*100:0)+'%';
+  $('totbar').classList.toggle('o',total>budget||budget<=0&&total>0);
   const day=cats.filter(c=>!c.fixed),fix=cats.filter(c=>c.fixed);
 
   // Weekly pacing (current month only, everyday categories; fixed costs excluded)
