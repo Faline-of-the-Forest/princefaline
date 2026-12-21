@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f4);--mut:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e8e8e8,#262626);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#152a1f);--track:light-dark(#eeeeee,#1f1f1f);--card:light-dark(#f6f6f6,#151515)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+.num,h1,h2{font-family:"Space Grotesk",Inter,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #2bbf6a;outline-offset:2px}
+input,select{font:16px Inter,sans-serif;color:inherit;background:var(--bg)}
+.sub{color:var(--mut);font-size:14px;margin:0}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--field);padding:10px 0 18px}
+.who{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;padding:4px 4px 0}.who button{background:none;border:0;min-height:40px;font-size:14px;text-decoration:underline;opacity:.75}
+.mrow{display:flex;align-items:center;justify-content:space-between}
+.mrow button{background:none;border:0;width:44px;height:44px;font-size:24px;border-radius:50%}
+.mrow h1{font-size:16px;margin:0;font-weight:500}
+.left{font-size:44px;line-height:1.05;font-weight:700;margin:6px 0 2px;letter-spacing:-1px;text-align:center}
+.top .sub{text-align:center;color:inherit;opacity:.7}
+.tot{height:8px;background:rgba(0,0,0,.12);border-radius:6px;margin-top:12px;overflow:hidden}
+.tot i{display:block;height:100%;background:var(--ink);border-radius:6px}
+</style>
+<style>
+.lock{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:24px}
+.lock .in{width:100%;max-width:340px;text-align:center}
+.lock h1{font-size:28px;margin:0 0 4px}
+.names{display:grid;gap:10px;margin-top:24px}
+.names button{height:60px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);font:600 20px "Space Grotesk",sans-serif}
+.dots{display:flex;justify-content:center;gap:14px;margin:22px 0}
+.dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink)}
+.dots i.f{background:var(--ink)}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pad button{height:64px;border-radius:50%;border:0;background:var(--card);font:500 24px "Space Grotesk",sans-serif;aspect-ratio:1;justify-self:center;width:64px}
+.pad .t{background:none;font-size:15px}
+.err{min-height:22px;color:var(--ink);font-weight:600;font-size:14px;margin-top:12px}
+</style>
+<div class="lock" id="lock"><div class="in">
+  <div id="pickStep"><h1>Budget</h1><p class="sub">Who's using it?</p><div class="names"><button type="button" data-pick="sam">Sam</button><button type="button" data-pick="melo">Melo</button></div></div>
+  <div id="pinStep" hidden><h1 id="pinTitle">Enter code</h1><p class="sub" id="pinSub"></p>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="pad" id="pad"></div>
+    <div class="err" id="pinErr" role="alert"></div></div>
+</div></div>
+<header class="top"><div class="wrap">
+  <div class="who"><span id="whoName"></span><button type="button" id="logout">Log out</button></div>
+  <div class="mrow"><button id="prev" aria-label="Previous month">‹</button><h1 id="mlabel">This month</h1><button id="next" aria-label="Next month">›</button></div>
+  <div class="left num" id="left">…</div>
+  <p class="sub" id="leftsub">Loading</p>
+  <div class="tot"><i id="totbar" style="width:0%"></i></div>
+</div></header>
+
+<style>
+.view{padding:18px 0}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border-radius:12px;padding:4px;margin-bottom:12px}.seg button{border:0;background:none;height:42px;border-radius:9px;font-weight:500;color:var(--mut)}.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.amt{display:flex;align-items:center;border:2px solid var(--ink);border-radius:16px;padding:0 16px;font-size:26px}
+.amt input{flex:1;border:0;background:none;font:600 30px "Space Grotesk",sans-serif;height:64px;outline:none;width:100%}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.grid button{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:48px;text-align:left;font-size:15px;display:flex;justify-content:space-between;gap:6px;align-items:center}
+.grid button small{color:var(--mut);font-size:12px;white-space:nowrap}
+.grid button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#0b0b0b;font-weight:600}
+.grid button[aria-pressed=true] small{color:#2e4a3a}
+.split{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}.split input{width:22px;height:22px;accent-color:#2bbf6a}
+.lnk{background:none;border:0;color:var(--mut);font-size:14px;padding:8px 0;min-height:44px;text-decoration:underline}
+.more{display:flex;gap:8px;margin-bottom:12px}
+.more input{flex:1;height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px}
+.more input[type=date]{flex:0 0 150px}
+.go{width:100%;height:56px;border:0;border-radius:16px;background:var(--ink);color:var(--bg);font-weight:600;font-size:17px}
+.go:disabled{opacity:.3}
+.msg{min-height:22px;font-size:14px;color:var(--mut);margin-top:10px;text-align:center}
+</style>
+<main class="wrap">
+<section class="view" id="v-add">
+  <div class="seg" role="tablist" aria-label="Type"><button type="button" id="tExp" aria-pressed="true">Expense</button><button type="button" id="tInc" aria-pressed="false">Income</button></div>
+  <form id="f" autocomplete="off">
+    <label class="amt">$<input id="amount" inputmode="decimal" placeholder="0.00" aria-label="Amount"></label>
+    <div class="grid" id="chips" role="group" aria-label="Category"></div>
+    <label class="split" id="splitWrap"><input type="checkbox" id="split"> Split</label>
+    <button type="button" class="lnk" id="moreBtn">Add a note or change the date</button>
+    <div class="more" id="more" hidden><input id="note" placeholder="Note" aria-label="Note"><input id="date" type="date" aria-label="Date"></div>
+    <button class="go" id="save" type="submit" disabled>Add expense</button>
+    <div class="msg" id="msg"></div>
+  </form>
+</section>
+
+<style>
+h2{font-size:18px;margin:0 0 6px}
+.cat{padding:12px 0;border-bottom:1px solid var(--line)}
+.cat .h{display:flex;justify-content:space-between;gap:10px;font-size:15px}
+.cat .h b{font-weight:600}
+.cat .h span{white-space:nowrap;font-weight:600}
+.cat .h span.o{text-decoration:underline}
+.bar{height:6px;background:var(--track);border-radius:4px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--mint);border-radius:4px}
+.bar i.o{background:var(--ink)}
+.cs{font-size:13px;color:var(--mut);margin-top:4px}
+.tgt{background:none;border:0;padding:0;color:inherit;text-decoration:underline dotted;min-height:24px}
+details{margin-top:18px}
+summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"＋";color:var(--mut)}
+details[open] summary::after{content:"－"}
+</style>
+<section class="view" id="v-cats" hidden>
+  <h2>Everyday</h2>
+  <p class="sub">Unspent money rolls over. Tap a monthly amount to edit it.</p>
+  <div id="cats"></div>
+  <details><summary>Fixed costs <span id="fixedTot" class="sub"></span></summary><div id="fixed"></div></details>
+</section>
+
+<style>
+.goal{background:var(--card);border-radius:16px;padding:14px;margin-bottom:10px}
+.goal .h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.goal .h b{font:600 17px "Space Grotesk",sans-serif}
+.goal .bar{height:10px;margin-top:10px}
+.box{border:1.5px solid var(--line);border-radius:16px;padding:14px;margin-top:18px}
+.box h2{margin:0}
+.row2{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.row2 input{flex:1 1 110px;height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px}
+.pool{background:var(--field);border-radius:16px;padding:16px;text-align:center}.pool span{font-size:14px}.pool b{display:block;font-size:38px;line-height:1.1;margin:4px 0}
+.row2{flex-direction:column;flex-wrap:nowrap}.row2>*{flex:none!important;width:100%}.owed{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:12px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 10px}.owed b{font-size:26px}.owed .sub{grid-column:1/-1}
+.fl{display:grid;gap:4px;font-size:13px;color:var(--mut)}.fl select{width:100%;height:48px;flex:none}
+.row2 select{flex:2 1 160px;height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 8px}
+.row2 button{flex:1 1 100%;height:48px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600}
+</style>
+<section class="view" id="v-goals" hidden>
+  <div class="pool"><span>Ready to assign</span><b class="num" id="pool">$0</b><p class="sub" id="poolsub">Income logged minus monthly budget</p></div>
+  <div class="owed"><span id="owedLbl">Balance</span><b class="num" id="owed">$0</b><p class="sub">Net of split expenses and paybacks between Sam and Melo.</p>
+    <form id="pf" class="row2" style="grid-column:1/-1"><input id="pamt" inputmode="decimal" placeholder="$ amount" aria-label="Payback amount"><select id="pdir" aria-label="Direction"></select><button type="submit">Record payback</button></form></div>
+  <div class="box">
+    <h2>Move money</h2>
+        <form id="xf" class="row2"><input id="xamt" inputmode="decimal" placeholder="$ amount" aria-label="Amount to move"><label class="fl">From<select id="xfrom" aria-label="From"></select></label><label class="fl">To<select id="xto" aria-label="To"></select></label><button type="submit">Move money</button></form>
+    <div class="msg" id="xmsg"></div>
+  </div>
+  <h2 style="margin-top:22px">Goals</h2>
+  <div id="goals"></div>
+  <details><summary>New goal</summary><form id="gf" class="row2"><input id="gname" placeholder="Goal name" aria-label="Goal name"><input id="gtarget" inputmode="decimal" placeholder="$ target" aria-label="Goal target"><button type="submit">Add goal</button></form></details>
+</section>
+
+<style>
+.row{width:100%;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row .d{flex:1;font-size:15px}
+.row .d small{display:block;color:var(--mut);font-size:13px}
+.ys{display:block;font:12px Inter,sans-serif;color:var(--mut);text-align:right}
+.row .a{font:600 16px "Space Grotesk",sans-serif;white-space:nowrap}
+.row button{background:none;border:0;min-width:44px;height:44px;color:var(--mut);font-size:16px}
+.row button[data-armed="1"]{color:var(--ink);font-weight:600;font-size:14px}
+</style>
+<section class="view" id="v-list" hidden>
+  <h2>This month</h2>
+  <div id="list"><p class="sub">Nothing logged yet.</p></div>
+  <p class="sub" style="margin-top:8px">Tap an entry to edit it.</p>
+  <p class="sub" style="margin-top:18px">Credit card payments aren't expenses. Record them as a money move to a goal.</p>
+</section>
+</main>
+
+<style>
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;z-index:9}
+.sheet form{background:var(--bg);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));display:grid;gap:10px}
+.sheet label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.sheet input,.sheet select{height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;width:100%}
+.sheet label.split{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink);min-height:44px}.sheet label.split input{width:22px;height:22px;padding:0;border:0}
+.sheet .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sheet .btns button{height:50px;border-radius:12px;font-weight:600;border:1.5px solid var(--ink);background:var(--bg)}
+.sheet .btns .pri{background:var(--ink);color:var(--bg);grid-column:1/-1}
+</style>
+<div class="sheet" id="sheet" hidden><form id="ef">
+  <h2 id="etitle">Edit entry</h2>
+  <label>Amount<input id="eamt" inputmode="decimal"></label>
+  <label>Category<select id="ecat"></select></label>
+  <label>Note<input id="enote"></label>
+  <label>Date<input id="edate" type="date"></label>
+  <label class="split" id="esplitWrap"><input type="checkbox" id="esplit"> Split</label>
+  <div class="btns"><button class="pri" type="submit">Save</button><button type="button" id="edel">Delete</button><button type="button" id="ecancel">Cancel</button></div>
+</form></div>
+
+<style>
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom)}
+nav button{background:none;border:0;height:62px;font-size:13px;color:var(--mut);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-current=page]{color:var(--ink);font-weight:600}
+</style>
+<nav aria-label="Sections">
+  <button data-v="add" aria-current="page"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Add</button>
+  <button data-v="cats"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg>Budget</button>
+  <button data-v="goals"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Money</button>
+  <button data-v="list"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>History</button>
+</nav>
+
+<script type="module" src="js/budget-db.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>(n<0?'-':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-CA');
+const money2=n=>'$'+Math.abs(n).toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pad=n=>String(n).padStart(2,'0');
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const num=v=>parseFloat(String(v||'').replace(',','.'));
+const r2=v=>Math.round(v*100)/100;
+const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const PEOPLE={sam:'Sam',melo:'Melo'};
+const base=p=>p==='sam'?'':'p/'+p+'/';
+const INC=[{id:'work',name:'Work'},{id:'gov',name:'Government'},{id:'otherinc',name:'Other income'}];
+const mine=e=>e.amount*(e.share??1);
+let who=null;try{who=localStorage.getItem('budget-session')}catch(e){}
+if(!PEOPLE[who])who=null;
+const other=()=>who==='sam'?'melo':'sam';
+let db=null,D={sam:{},melo:{}},paybacks=[],mode='exp',cat=null,icat='work',editing=null,subs=[];
+const S=p=>D[p];
+let ym=today().slice(0,7);
+$('date').value=today();
+
+document.querySelector('nav').addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;
+  document.querySelectorAll('nav button').forEach(x=>x===b?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current'));
+  ['add','cats','goals','list'].forEach(v=>$('v-'+v).hidden=v!==b.dataset.v);window.scrollTo(0,0)});
+$('moreBtn').onclick=()=>{$('more').hidden=false;$('moreBtn').hidden=true;$('note').focus()};
+function setMode(m){mode=m;$('tExp').setAttribute('aria-pressed',m==='exp');$('tInc').setAttribute('aria-pressed',m==='inc');$('save').textContent=m==='exp'?'Add expense':'Add income';render()}
+$('tExp').onclick=()=>setMode('exp');$('tInc').onclick=()=>setMode('inc');
+// lock
+let pickP=null,code='',first=null,auth={};
+const hash=async t=>{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('budget-v1:'+t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')};
+$('pad').innerHTML=[1,2,3,4,5,6,7,8,9].map(n=>`<button type="button" data-n="${n}">${n}</button>`).join('')+'<button type="button" class="t" data-back>Back</button><button type="button" data-n="0">0</button><button type="button" class="t" data-del>Delete</button>';
+function dots(){document.querySelectorAll('.dots i').forEach((d,i)=>d.classList.toggle('f',i<code.length))}
+function showLock(){$('lock').hidden=!!who;if(who){$('whoName').textContent=PEOPLE[who]}else{$('pickStep').hidden=false;$('pinStep').hidden=true}}
+function pinStep(){code='';first=null;dots();$('pinErr').textContent='';$('pickStep').hidden=true;$('pinStep').hidden=false;
+  const has=!!auth[pickP];$('pinTitle').textContent=PEOPLE[pickP];$('pinSub').textContent=has?'Enter your 4-digit code':'Create a 4-digit code'}
+document.querySelector('.names').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;pickP=b.dataset.pick;if(!db){$('pinErr').textContent='Still connecting…'}pinStep()});
+$('pad').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.hasAttribute('data-back')){$('pickStep').hidden=false;$('pinStep').hidden=true;return}
+  if(b.hasAttribute('data-del')){code=code.slice(0,-1);dots();return}
+  if(code.length>=4)return;code+=b.dataset.n;dots();$('pinErr').textContent='';
+  if(code.length<4)return;
+  const h=await hash(pickP+':'+code);
+  if(auth[pickP]){if(h===auth[pickP]){login(pickP)}else{$('pinErr').textContent='Wrong code';code='';setTimeout(dots,150)}}
+  else if(!first){first=h;code='';dots();$('pinSub').textContent='Enter it again to confirm'}
+  else if(first===h){try{await db.doc('auth/'+pickP).set({h});auth[pickP]=h;login(pickP)}catch(err){$('pinErr').textContent='Could not save the code'}}
+  else{first=null;code='';dots();$('pinSub').textContent='Codes did not match. Create a 4-digit code';}
+});
+function login(p){who=p;try{localStorage.setItem('budget-session',p)}catch(e){}cat=null;showLock();render()}
+$('logout').onclick=()=>{who=null;try{localStorage.removeItem('budget-session')}catch(e){}showLock()};
+showLock();
+
+function mlabel(){const [y,m]=ym.split('-').map(Number);return new Date(y,m-1,1).toLocaleDateString('en-CA',{month:'long',year:'numeric'})}
+function shift(d){let [y,m]=ym.split('-').map(Number);m+=d;if(m<1){m=12;y--}if(m>12){m=1;y++}ym=y+'-'+pad(m);render()}
+$('prev').onclick=()=>shift(-1);$('next').onclick=()=>shift(1);
+
+const aFrom=a=>a.from||'pool',aTo=a=>a.to||a.cat;
+function calc(){
+  const me=S(who),them=S(other()),cfg=me.cfg;
+  const cats=cfg.cats||[],start=cfg.start||ym;
+  const mi=s=>{const [y,m]=s.split('-').map(Number);return y*12+m};
+  const before=ym<start,n=Math.max(0,mi(ym)-mi(start))+1;
+  const spent={},prior={},moved={};
+  const add=(e,amt)=>{if(e.month===ym)spent[e.cat]=(spent[e.cat]||0)+amt;else if(e.month>=start&&e.month<ym)prior[e.cat]=(prior[e.cat]||0)+amt};
+  (me.exp||[]).forEach(e=>add(e,mine(e)));
+  (them.exp||[]).forEach(e=>{if((e.share??1)<1)add(e,e.amount-mine(e))});
+  (me.alloc||[]).forEach(a=>{if(a.month<=ym&&a.month>=start||a.month===ym){moved[aTo(a)]=(moved[aTo(a)]||0)+a.amount;moved[aFrom(a)]=(moved[aFrom(a)]||0)-a.amount}});
+  const avail={};cats.forEach(c=>{avail[c.id]=(+c.target||0)*n-(prior[c.id]||0)+(moved[c.id]||0)});
+  const income=(me.inc||[]).filter(i=>i.src!=='repay'&&i.month>=start&&i.month<=ym).reduce((s,i)=>s+i.amount,0);
+  const planned=before?0:cats.reduce((s,c)=>s+(+c.target||0),0)*n;
+  const pool=income-planned+(moved.pool||0);
+  const gsaved={};(cfg.goals||[]).forEach(g=>{gsaved[g.id]=(g.saved||0)});
+  (me.alloc||[]).forEach(a=>{if(aTo(a).startsWith('g:'))gsaved[aTo(a).slice(2)]=(gsaved[aTo(a).slice(2)]||0)+a.amount;if(aFrom(a).startsWith('g:'))gsaved[aFrom(a).slice(2)]=(gsaved[aFrom(a).slice(2)]||0)-a.amount});
+  // balance > 0: other person owes me
+  let bal=(me.exp||[]).reduce((s,e)=>s+e.amount-mine(e),0)-(them.exp||[]).reduce((s,e)=>s+e.amount-mine(e),0);
+  paybacks.forEach(p=>{if(p.from===other())bal-=p.amount;else if(p.from===who)bal+=p.amount});
+  return {cfg,cats,spent,avail,pool,gsaved,bal};
+}
+function catRow(c,s,a){const t=+c.target||0,o=s>a,pct=a>0?Math.min(100,s/a*100):(s>0?100:0),carry=a-t;
+  return `<div class="cat"><div class="h"><b>${esc(c.name)}</b><span class="${o?'o':''}">${o?money(s-a)+' over':money(a-s)+' left'}</span></div><div class="bar"><i class="${o?'o':''}" style="width:${pct}%"></i></div><div class="cs">${money(s)} spent · <button class="tgt" data-t="${esc(c.id)}">${money(t)}/mo</button>${Math.abs(carry)>=1?` · ${carry>0?'+':'−'}${money(Math.abs(carry))} rolled over/added`:''}</div></div>`}
+
+function render(){
+  if(!who)return;
+  $('mlabel').textContent=mlabel();
+  const me=S(who);
+  if(!me.cfg){$('left').textContent='…';$('leftsub').textContent=me.missing?'No budget set up for '+PEOPLE[who]+' yet':'Loading';return}
+  const {cfg,cats,spent,avail,pool,gsaved,bal}=calc();
+  const budget=cats.reduce((s,c)=>s+avail[c.id],0);
+  const total=cats.reduce((s,c)=>s+(spent[c.id]||0),0);
+  const left=budget-total;
+  $('left').textContent=left>=0?money(left)+' left':money(-left)+' over';
+  $('leftsub').textContent=money(total)+' of '+money(budget)+' spent';
+  $('totbar').style.width=Math.min(100,budget>0?total/budget*100:0)+'%';
+  const day=cats.filter(c=>!c.fixed),fix=cats.filter(c=>c.fixed);
+  if((!cat||!cats.find(c=>c.id===cat))&&cats.length){cat=cats[0].id;$('split').checked=!!cats[0].split}
+  $('splitWrap').hidden=mode!=='exp';
+  $('chips').innerHTML=mode==='exp'
+    ?cats.map(c=>`<button type="button" data-c="${esc(c.id)}" aria-pressed="${c.id===cat}">${esc(c.name)}<small>${money(avail[c.id]-(spent[c.id]||0))} left</small></button>`).join('')
+    :INC.map(c=>`<button type="button" data-i="${c.id}" aria-pressed="${c.id===icat}">${c.name}</button>`).join('');
+  $('cats').innerHTML=day.map(c=>catRow(c,spent[c.id]||0,avail[c.id])).join('');
+  $('fixed').innerHTML=fix.map(c=>catRow(c,spent[c.id]||0,avail[c.id])).join('');
+  $('fixedTot').textContent=money(fix.reduce((s,c)=>s+(+c.target||0),0))+'/mo';
+  $('pool').textContent=money(pool);
+  $('poolsub').textContent=pool<=-1?'Budget is higher than income logged so far':'Income logged minus monthly budget';
+  const o=PEOPLE[other()];
+  $('owedLbl').textContent=Math.abs(bal)<0.01?'Balance with '+o:bal>0?o+' owes you':'You owe '+o;
+  $('owed').textContent=money2(bal);
+  const pk=$('pdir').value;$('pdir').innerHTML=`<option value="${other()}">${o} paid you</option><option value="${who}">You paid ${o}</option>`;if(pk)$('pdir').value=pk;
+  const goals=cfg.goals||[];
+  $('goals').innerHTML=goals.length?goals.map(g=>{const sv=gsaved[g.id]||0,p=g.target?Math.min(100,sv/g.target*100):0;
+    return `<div class="goal"><div class="h"><b>${esc(g.name)}</b><span class="num">${money(sv)} / ${money(g.target)}</span></div><div class="bar"><i style="width:${p}%"></i></div><p class="sub" style="margin-top:6px">${p>=100?'Complete':money(g.target-sv)+' remaining'}</p></div>`}).join(''):'<p class="sub">No goals yet.</p>';
+  const opts=wp=>(wp?`<option value="pool">Ready to assign · ${money(pool)}</option>`:'')+goals.map(g=>`<option value="g:${esc(g.id)}">Goal: ${esc(g.name)}</option>`).join('')+cats.map(c=>`<option value="${esc(c.id)}">${esc(c.name)} · ${money(avail[c.id]-(spent[c.id]||0))}</option>`).join('');
+  const kf=$('xfrom').value,kt=$('xto').value;$('xfrom').innerHTML=opts(true);$('xto').innerHTML=opts(false);if(kf)$('xfrom').value=kf;if(kt)$('xto').value=kt;
+  const names=Object.fromEntries([...cats,...INC,{id:'repay',name:'Payback'}].map(c=>[c.id,c.name]));goals.forEach(g=>names['g:'+g.id]=g.name);names.pool='Ready to assign';
+  const them=S(other());
+  const rows=[
+    ...(me.exp||[]).filter(e=>e.month===ym).map(e=>({...e,k:'expenses'})),
+    ...(them.exp||[]).filter(e=>e.month===ym&&(e.share??1)<1).map(e=>({...e,k:'partner'})),
+    ...(me.inc||[]).filter(e=>e.month===ym).map(e=>({...e,k:'income'})),
+    ...(me.alloc||[]).filter(a=>a.month===ym).map(a=>({...a,k:'allocations'})),
+    ...paybacks.filter(p=>p.month===ym).map(p=>({...p,k:'paybacks'}))
+  ].sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.createdAt||0)-(a.createdAt||0));
+  $('list').innerHTML=rows.length?rows.map(e=>{
+    let t,sub,amt=money2(e.amount);
+    if(e.k==='expenses'){t=esc(e.note||names[e.cat]||e.cat);sub=esc(names[e.cat]||e.cat)+((e.share??1)<1?' · Split':'');if((e.share??1)<1)amt+=`<small class="ys">yours ${money2(mine(e))}</small>`}
+    else if(e.k==='partner'){t=esc(e.note||names[e.cat]||e.cat);sub=esc(names[e.cat]||e.cat)+' · Paid by '+o;amt+=`<small class="ys">yours ${money2(e.amount-mine(e))}</small>`}
+    else if(e.k==='income'){t=esc(e.note||'Income');sub='Income · '+esc(names[e.src]||e.src);amt='+'+amt}
+    else if(e.k==='paybacks'){t='Payback';sub=esc(PEOPLE[e.from])+' → '+esc(PEOPLE[e.to])}
+    else{t='Moved money';sub=esc(names[aFrom(e)]||aFrom(e))+' → '+esc(names[aTo(e)]||aTo(e))}
+    const ro=e.k==='partner';
+    return `<${ro?'div':'button'} class="row" ${ro?'':`data-k="${e.k}" data-id="${esc(e.id)}"`}><span class="d">${t}<small>${sub} · ${esc((e.date||'').slice(5))}</small></span><span class="a">${amt}</span></${ro?'div':'button'}>`}).join(''):'<p class="sub">Nothing logged yet.</p>';
+  validate();
+}
+function validate(){$('save').disabled=!(who&&num($('amount').value)>0&&(mode==='inc'||cat)&&db&&S(who).cfg)}
+$('amount').addEventListener('input',validate);
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c],[data-i]');if(!b)return;if(b.dataset.c){cat=b.dataset.c;$('split').checked=!!S(who).cfg.cats.find(c=>c.id===cat)?.split}else icat=b.dataset.i;
+  $('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));validate()});
+
+$('f').addEventListener('submit',async e=>{
+  e.preventDefault();const v=num($('amount').value);if(!(v>0)||!db)return;
+  const d=$('date').value||today(),B=base(who);$('save').disabled=true;
+  try{
+    if(mode==='exp'){await db.doc(B+'expenses/'+uid('e')).set({date:d,month:d.slice(0,7),amount:r2(v),cat,share:$('split').checked?0.5:1,note:$('note').value.trim(),source:'manual',createdAt:Date.now()});$('msg').textContent='Added '+money2(v)+' to '+(S(who).cfg.cats.find(c=>c.id===cat)?.name||'')}
+    else{await db.doc(B+'income/'+uid('i')).set({date:d,month:d.slice(0,7),amount:r2(v),src:icat,note:$('note').value.trim(),source:'manual',createdAt:Date.now()});$('msg').textContent='Logged '+money2(v)+' income'}
+    $('amount').value='';$('note').value='';$('split').checked=!!S(who).cfg.cats.find(c=>c.id===cat)?.split;$('date').value=today();$('more').hidden=true;$('moreBtn').hidden=false;
+    if(d.slice(0,7)!==ym){ym=d.slice(0,7);render()}
+  }catch(err){$('msg').textContent='Could not save. Try again.'}
+  validate();
+});
+
+const pathOf=k=>k==='paybacks'?'shared/data/paybacks/':base(who)+k+'/';
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const me=S(who);
+  const src={expenses:me.exp,income:me.inc,allocations:me.alloc,paybacks}[b.dataset.k]||[];const it=src.find(x=>x.id===b.dataset.id);if(!it)return;
+  editing={k:b.dataset.k,id:it.id};
+  const cats=me.cfg.cats||[];
+  $('etitle').textContent={expenses:'Edit expense',income:'Edit income',allocations:'Edit money move',paybacks:'Edit payback'}[editing.k];
+  $('eamt').value=it.amount;$('enote').value=it.note||'';$('edate').value=it.date||today();
+  const simple=editing.k==='allocations'||editing.k==='paybacks';
+  const sel=$('ecat');sel.parentElement.hidden=simple;$('enote').parentElement.hidden=simple;
+  sel.innerHTML=editing.k==='income'?INC.map(c=>`<option value="${c.id}">${c.name}</option>`).join(''):cats.map(c=>`<option value="${esc(c.id)}">${esc(c.name)}</option>`).join('');
+  sel.value=editing.k==='income'?it.src:it.cat;
+  $('esplitWrap').hidden=editing.k!=='expenses';$('esplit').checked=(it.share??1)<1;
+  $('sheet').hidden=false;$('eamt').focus()});
+const closeSheet=()=>{$('sheet').hidden=true;editing=null};
+$('ecancel').onclick=closeSheet;$('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))closeSheet()});
+$('ef').addEventListener('submit',async e=>{e.preventDefault();if(!editing)return;const v=num($('eamt').value);if(!(v>0))return;const d=$('edate').value||today();
+  const data={amount:r2(v),date:d,edited:true};
+  if(editing.k!=='allocations')data.month=d.slice(0,7);
+  if(editing.k==='expenses'||editing.k==='income'){data.note=$('enote').value.trim();if(editing.k==='income')data.src=$('ecat').value;else{data.cat=$('ecat').value;data.share=$('esplit').checked?0.5:1}}
+  try{await db.doc(pathOf(editing.k)+editing.id).update(data);closeSheet()}catch(err){$('etitle').textContent='Could not save. Try again.'}});
+$('edel').addEventListener('click',async()=>{if(!editing)return;const b=$('edel');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Tap again to delete';setTimeout(()=>{b.dataset.armed='';b.textContent='Delete'},3000);return}
+  try{await db.doc(pathOf(editing.k)+editing.id).delete();b.dataset.armed='';b.textContent='Delete';closeSheet()}catch(err){}});
+
+async function saveCfg(next){try{await db.doc(base(who)+'config/main').set(next);return true}catch(err){return false}}
+document.addEventListener('click',e=>{const b=e.target.closest('.tgt');if(!b)return;const cfg=S(who).cfg;
+  const c=cfg.cats.find(x=>x.id===b.dataset.t);const inp=document.createElement('input');inp.inputMode='decimal';inp.value=c.target;inp.setAttribute('aria-label','Monthly amount for '+c.name);inp.style.cssText='width:80px;height:34px;border:1.5px solid currentColor;border-radius:8px;padding:0 6px';
+  b.replaceWith(inp);inp.focus();inp.select();
+  inp.addEventListener('blur',()=>{const v=num(inp.value);if(v>=0&&v!==+c.target){const next=JSON.parse(JSON.stringify(cfg));next.cats.find(x=>x.id===c.id).target=Math.round(v);saveCfg(next)}else render()},{once:true});
+  inp.addEventListener('keydown',k=>{if(k.key==='Enter')inp.blur()})});
+
+$('xf').addEventListener('submit',async e=>{e.preventDefault();const v=num($('xamt').value),from=$('xfrom').value,to=$('xto').value;if(!(v>0)||!db)return;
+  if(from===to){$('xmsg').textContent='Choose two different accounts.';return}
+  try{await db.doc(base(who)+'allocations/'+uid('a')).set({date:today(),month:ym,from,to,amount:r2(v),createdAt:Date.now()});$('xmsg').textContent='Moved '+money2(v)+'.';$('xamt').value=''}catch(err){$('xmsg').textContent='Could not save.'}});
+$('pf').addEventListener('submit',async e=>{e.preventDefault();const v=num($('pamt').value);if(!(v>0)||!db)return;const from=$('pdir').value,to=from==='sam'?'melo':'sam';
+  try{await db.doc('shared/data/paybacks/'+uid('p')).set({date:today(),month:today().slice(0,7),from,to,amount:r2(v),createdAt:Date.now()});$('pamt').value=''}catch(err){}});
+$('gf').addEventListener('submit',async e=>{e.preventDefault();const n=$('gname').value.trim(),t=num($('gtarget').value);if(!n||!(t>0))return;
+  const next=JSON.parse(JSON.stringify(S(who).cfg));next.goals=next.goals||[];next.goals.push({id:uid('g'),name:n,target:Math.round(t),saved:0});if(await saveCfg(next)){$('gname').value='';$('gtarget').value=''}});
+
+(async()=>{
+  const t=setTimeout(()=>{if(who&&!S(who).cfg)$('leftsub').textContent='Still loading… check your connection.'},10000);
+  db=window.budgetDb||await new Promise(r=>{addEventListener('budget-db-ready',()=>r(window.budgetDb),{once:true});setTimeout(()=>r(null),8000)});
+  if(!db){clearTimeout(t);$('leftsub').textContent='Could not connect. Check your connection and reload.';return}
+  for(const p of Object.keys(PEOPLE)){const B=base(p);
+    db.doc(B+'config/main').onSnapshot(s=>{clearTimeout(t);if(s.exists)D[p].cfg=s.data();else if(!s.metadata?.fromCache)D[p].missing=true;render()});
+    db.collection(B+'expenses').onSnapshot(s=>{D[p].exp=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+    db.collection(B+'income').onSnapshot(s=>{D[p].inc=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+    db.collection(B+'allocations').onSnapshot(s=>{D[p].alloc=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+  }
+  for(const p of Object.keys(PEOPLE))db.doc('auth/'+p).onSnapshot(s=>{if(s.exists)auth[p]=s.data().h;else delete auth[p];if(pickP===p&&!$('pinStep').hidden&&!code&&!first)pinStep()});
+  db.collection('shared/data/paybacks').onSnapshot(s=>{paybacks=s.docs.map(d=>({id:d.id,...d.data()}));render()},()=>{});
+})();
+render();
+}
+</script>
+</body>
+</html>

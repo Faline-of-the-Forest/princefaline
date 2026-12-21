@@ -65,5 +65,6 @@ function copyDirAll(src, dest) {
 }
 copyDirAll(path.join(ROOT, "Games", "Tokyo Brain Pop", "app"), path.join(DIST, "games", "tokyo-brain-pop"));
 copyDirAll(path.join(ROOT, "Games", "Dont Rest Your Head", "app"), path.join(DIST, "games", "dont-rest-your-head"));
+copyDirAll(path.join(ROOT, "Games", "Budget", "app"), path.join(DIST, "budget"));
 
 console.log("Built", Object.keys(pages).filter(p => /^campaigns\/.+\//.test(p)).length + 1, "campaign pages,", Object.keys(pages).filter(p => /^reviews\/.+\//.test(p)).length + 1, "review pages, home, games.");

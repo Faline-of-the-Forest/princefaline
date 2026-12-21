@@ -1,0 +1,8 @@
+// LIVE since 2026-12-20: this block is already published in the Firebase console
+// (Firestore > Rules), inside `match /databases/{database}/documents { ... }`.
+// To add Melo, add their email to a list, e.g.:
+//   request.auth.token.email in ["theuncannybear@gmail.com", "MELO_EMAIL"]
+match /bud/{doc=**} {
+  allow read, write: if request.auth != null
+    && request.auth.token.email == "theuncannybear@gmail.com";
+}
