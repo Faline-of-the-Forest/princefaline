@@ -34,6 +34,12 @@ input,select{font:16px Inter,sans-serif;color:inherit;background:var(--bg)}
 .top .sub{text-align:center;color:inherit;opacity:.7}
 .tot{height:8px;background:rgba(0,0,0,.12);border-radius:6px;margin-top:12px;overflow:hidden}
 .tot i{display:block;height:100%;background:var(--ink);border-radius:6px}
+.wk{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.wk>div{background:rgba(255,255,255,.55);border-radius:14px;padding:12px;text-align:center}
+:root[data-theme=dark] .wk>div{background:rgba(0,0,0,.25)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .wk>div{background:rgba(0,0,0,.25)}}
+.wk small{display:block;font-size:13px;opacity:.7}
+.wk b{display:block;font-size:24px;line-height:1.2;margin:2px 0;font-family:"Space Grotesk",Inter,sans-serif}
 </style>
 <style>
 .lock{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;align-items:center;justify-content:center;padding:24px}
@@ -62,6 +68,10 @@ input,select{font:16px Inter,sans-serif;color:inherit;background:var(--bg)}
   <div class="left num" id="left">…</div>
   <p class="sub" id="leftsub">Loading</p>
   <div class="tot"><i id="totbar" style="width:0%"></i></div>
+  <div class="wk" id="wk" hidden>
+    <div id="wkCard"><small id="wkLbl">This week</small><b id="wkLeft"></b><small id="wkSub"></small></div>
+    <div><small id="moLbl">Rest of month</small><b id="moLeft"></b><small id="moSub"></small></div>
+  </div>
 </div></header>
 
 <style>
@@ -79,7 +89,18 @@ input,select{font:16px Inter,sans-serif;color:inherit;background:var(--bg)}
 .more{display:flex;gap:8px;margin-bottom:12px}
 .more input{flex:1;height:46px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px}
 .more input[type=date]{flex:0 0 150px}
-.go{width:100%;height:56px;border:0;border-radius:16px;background:var(--ink);color:var(--bg);font-weight:600;font-size:17px}
+.act{display:flex;gap:10px;margin-top:6px}
+.splitBtn{flex:0 0 124px;display:flex;align-items:center;justify-content:center;height:56px;padding:0;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font-weight:600;font-size:17px;cursor:pointer;position:relative}
+.splitBtn{flex-direction:column;gap:1px;line-height:1.15}
+.splitBtn .st{font-size:13px;font-weight:500;opacity:.65}
+.splitBtn .st::after{content:"Off"}
+.splitBtn:has(input:checked) .st{opacity:.85;font-weight:600}
+.splitBtn:has(input:checked) .st::after{content:"On"}
+.splitBtn[hidden]{display:none}
+.splitBtn input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.splitBtn:has(input:checked){background:var(--mint);border-color:#0b0b0b;color:#0b0b0b}
+.splitBtn:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.go{flex:1;width:auto;height:56px;border:0;border-radius:16px;background:var(--ink);color:var(--bg);font-weight:600;font-size:17px}
 .go:disabled{opacity:.3}
 .msg{min-height:22px;font-size:14px;color:var(--mut);margin-top:10px;text-align:center}
 </style>
@@ -89,10 +110,9 @@ input,select{font:16px Inter,sans-serif;color:inherit;background:var(--bg)}
   <form id="f" autocomplete="off">
     <label class="amt">$<input id="amount" inputmode="decimal" placeholder="0.00" aria-label="Amount"></label>
     <div class="grid" id="chips" role="group" aria-label="Category"></div>
-    <label class="split" id="splitWrap"><input type="checkbox" id="split"> Split</label>
     <button type="button" class="lnk" id="moreBtn">Add a note or change the date</button>
     <div class="more" id="more" hidden><input id="note" placeholder="Note" aria-label="Note"><input id="date" type="date" aria-label="Date"></div>
-    <button class="go" id="save" type="submit" disabled>Add expense</button>
+    <div class="act"><label class="splitBtn" id="splitWrap"><input type="checkbox" id="split"><span class="t">Split</span><span class="st"></span></label><button class="go" id="save" type="submit" disabled>Add expense</button></div>
     <div class="msg" id="msg"></div>
   </form>
 </section>
@@ -296,7 +316,32 @@ function render(){
   $('leftsub').textContent=money(total)+' of '+money(budget)+' spent';
   $('totbar').style.width=Math.min(100,budget>0?total/budget*100:0)+'%';
   const day=cats.filter(c=>!c.fixed),fix=cats.filter(c=>c.fixed);
-  if((!cat||!cats.find(c=>c.id===cat))&&cats.length){cat=cats[0].id;$('split').checked=!!cats[0].split}
+
+  // Weekly pacing (current month only, everyday categories; fixed costs excluded)
+  (()=>{
+    const wk=$('wk'),now=today();
+    if(ym!==now.slice(0,7)){wk.hidden=true;return}
+    wk.hidden=false;
+    const [y,m,d]=now.split('-').map(Number),dim=new Date(y,m,0).getDate();
+    const dow=(new Date(y,m-1,d).getDay()+6)%7;           // Monday = 0
+    const ws=Math.max(1,d-dow),weekDays=Math.min(dim,d-dow+6)-ws+1;   // this week's days inside the month
+    const sel=cat?cats.find(c=>c.id===cat):null,scope=sel?[sel]:day,dayIds=new Set(scope.map(c=>c.id)),pd=x=>+x.slice(8,10);
+    const inWk=e=>e.month===ym&&dayIds.has(e.cat)&&pd(e.date)>=ws&&pd(e.date)<=d;
+    const wkSpent=(me.exp||[]).filter(inWk).reduce((a,e)=>a+mine(e),0)
+      +(S(other()).exp||[]).filter(e=>(e.share??1)<1&&inWk(e)).reduce((a,e)=>a+e.amount-mine(e),0);
+    const E=scope.reduce((a,c)=>a+avail[c.id]-(spent[c.id]||0),0);   // money left in scope
+    const daysLeft=dim-d+1,perWeek=Math.max(0,E)*7/daysLeft;
+    const startDaysLeft=dim-ws+1,allow=Math.max(0,E+wkSpent)/startDaysLeft*weekDays;
+    const wl=allow-wkSpent;
+    const nm=sel?sel.name:'Everyday';
+    $('wkCard').hidden=!!(sel&&sel.fixed);wk.style.gridTemplateColumns=$('wkCard').hidden?'1fr':'';
+    $('wkLbl').textContent=nm+' · this week';$('moLbl').textContent=nm+' · rest of month';
+    $('wkLeft').textContent=wl>=0?money(wl)+' left':money(-wl)+' over';
+    $('wkSub').textContent='of '+money(allow)+' this week';
+    $('moLeft').textContent=E>=0?money(E)+' left':money(-E)+' over';
+    $('moSub').textContent=daysLeft+(daysLeft===1?' day':' days')+' to go'+(E>0&&daysLeft>3?' · about '+money(perWeek)+'/week':'');
+  })();
+  if(cat&&!cats.find(c=>c.id===cat))cat=null;
   $('splitWrap').hidden=mode!=='exp';
   $('chips').innerHTML=mode==='exp'
     ?cats.map(c=>`<button type="button" data-c="${esc(c.id)}" aria-pressed="${c.id===cat}">${esc(c.name)}<small>${money(avail[c.id]-(spent[c.id]||0))} left</small></button>`).join('')
@@ -335,10 +380,10 @@ function render(){
     return `<${ro?'div':'button'} class="row" ${ro?'':`data-k="${e.k}" data-id="${esc(e.id)}"`}><span class="d">${t}<small>${sub} · ${esc((e.date||'').slice(5))}</small></span><span class="a">${amt}</span></${ro?'div':'button'}>`}).join(''):'<p class="sub">Nothing logged yet.</p>';
   validate();
 }
-function validate(){$('save').disabled=!(who&&num($('amount').value)>0&&(mode==='inc'||cat)&&db&&S(who).cfg)}
+function validate(){const m=$('msg');if(mode==='exp'&&who&&num($('amount').value)>0&&!cat)m.textContent='Tap a category';else if(m.textContent==='Tap a category')m.textContent='';$('save').disabled=!(who&&num($('amount').value)>0&&(mode==='inc'||cat)&&db&&S(who).cfg)}
 $('amount').addEventListener('input',validate);
-$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c],[data-i]');if(!b)return;if(b.dataset.c){cat=b.dataset.c;$('split').checked=!!S(who).cfg.cats.find(c=>c.id===cat)?.split}else icat=b.dataset.i;
-  $('chips').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));validate()});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('[data-c],[data-i]');if(!b)return;if(b.dataset.c){cat=cat===b.dataset.c?null:b.dataset.c;if(cat)$('split').checked=!!S(who).cfg.cats.find(c=>c.id===cat)?.split}else icat=b.dataset.i;
+  render();validate()});
 
 $('f').addEventListener('submit',async e=>{
   e.preventDefault();const v=num($('amount').value);if(!(v>0)||!db)return;
