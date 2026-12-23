@@ -1208,6 +1208,18 @@ export default {
       return adminPage();
     }
 
+    // Nupedia lives in its own private Worker (no public address, articles never
+    // in this repo). Same password as /admin, through the browser's own prompt.
+    if (url.pathname === "/nupedia" || url.pathname.startsWith("/nupedia/")) {
+      if (!(await checkAuth(request, env))) return unauthorized();
+      if (url.pathname === "/nupedia") return Response.redirect(url.origin + "/nupedia/", 301);
+      url.pathname = url.pathname.slice("/nupedia".length);
+      const page = await env.NUPEDIA.fetch(new Request(url, request));
+      const private_ = new Response(page.body, page);
+      private_.headers.set("Cache-Control", "private, no-cache");
+      return private_;
+    }
+
     // Everything else: serve the static site build, but cap edge-cache
     // lifetime short so admin edits show up without needing a manual purge.
     const res = await env.ASSETS.fetch(request);

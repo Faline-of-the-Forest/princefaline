@@ -214,7 +214,7 @@ ${FONT_LINK}
 <main id="app">
 ${body}
 </main>
-<footer><div class="wrap"><b>Prince Faline's RPG Diaries</b><span>Kept since July 2024</span><span class="grow"></span><button type="button" id="pf-signin" class="signed-out">Sign in</button><span class="admin-only" style="gap:16px">Signed in <button type="button" id="pf-signout">Sign out</button></span></div></footer>
+<footer><div class="wrap"><b>Prince Faline's RPG Diaries</b><span>Kept since July 2024</span><span class="grow"></span><button type="button" id="pf-signin" class="signed-out">Sign in</button><span class="admin-only" style="gap:16px">Signed in <a href="/nupedia/">Nupedia</a> <button type="button" id="pf-signout">Sign out</button></span></div></footer>
 <div id="tip" hidden></div>
 </body>
 </html>`;
